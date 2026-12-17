@@ -1,0 +1,16 @@
+# Keep the tested byte sequences when checking out on Windows or Unix.
+# The offline bundle embeds CSS and JavaScript and is verified by SHA-256.
+* -text
+*.webp binary
+*.jpg binary
+*.png binary
+*.woff2 binary
+*.ttf binary
+*.blend binary
+*.zip binary
+*.mp4 binary
+game/images/** linguist-vendored
+qa/reports/*.json linguist-generated
+qa/tour/*.json linguist-generated
+qa/pet-art/*.html linguist-generated
+qa/sound-audit/*.html linguist-generated

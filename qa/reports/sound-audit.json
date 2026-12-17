@@ -1,0 +1,4546 @@
+{
+  "offline": {
+    "game": "5408e5f143fabb17",
+    "src": {
+      "performance": "e341e8a7b60f9a06",
+      "choreography": "46a76ca1a3cbe48f",
+      "forms": "a49b562812ade310",
+      "audio": "5ffba8815cdff488",
+      "voices": "51f5a7d4770282a6",
+      "combat": "940149f615f9e9fd",
+      "effects": "fd356ba29e18db39",
+      "vision": "fb62a17602d3c9da",
+      "main": "d90128fb94ffe3ab",
+      "stage": "b73f74d3c8672cc1",
+      "ui": "3fe64f4a070ec5a0",
+      "lore": "b340418bc3d6d145"
+    },
+    "maxPoseJump": 0.02383,
+    "rare": {
+      "count": 33,
+      "distinct": 33,
+      "scenes": [
+        {
+          "name": "泪成珠",
+          "species": "鲛人",
+          "items": 435,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_pearl",
+            "orb"
+          ],
+          "scene": "be9b38bde376e2eb"
+        },
+        {
+          "name": "回潮",
+          "species": "王六郎",
+          "items": 270,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_wave",
+            "boat",
+            "lotus"
+          ],
+          "scene": "34594718a477ad9f"
+        },
+        {
+          "name": "传书",
+          "species": "青鸟",
+          "items": 270,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_letter",
+            "ink_feather"
+          ],
+          "scene": "61ea9f7324770bf8"
+        },
+        {
+          "name": "青丘梦",
+          "species": "九尾狐",
+          "items": 195,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_moon",
+            "ink_flame"
+          ],
+          "scene": "ad1b404a19677237"
+        },
+        {
+          "name": "独角裁",
+          "species": "獬豸",
+          "items": 90,
+          "fx": [
+            "shadow",
+            "ink_fang"
+          ],
+          "scene": "babb33eb84e491ab"
+        },
+        {
+          "name": "赤羽烽",
+          "species": "毕方",
+          "items": 150,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_feather"
+          ],
+          "scene": "baeb7ec724c794d9"
+        },
+        {
+          "name": "赤鳞盾",
+          "species": "横公鱼",
+          "items": 120,
+          "fx": [
+            "shadow",
+            "gatefx",
+            "ink_pearl",
+            "ink_shell"
+          ],
+          "scene": "225cd79265748a46"
+        },
+        {
+          "name": "千帆幻",
+          "species": "蜃龙",
+          "items": 255,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_wave",
+            "ink_boat"
+          ],
+          "scene": "5650308ee28ddf32"
+        },
+        {
+          "name": "裂石",
+          "species": "驳",
+          "items": 165,
+          "fx": [
+            "shadow",
+            "ink_shard"
+          ],
+          "scene": "7947f18a126a3bba"
+        },
+        {
+          "name": "逆风刃",
+          "species": "穷奇",
+          "items": 75,
+          "fx": [
+            "shadow",
+            "ink_gust"
+          ],
+          "scene": "8263177a9d937146"
+        },
+        {
+          "name": "吞象",
+          "species": "巴蛇",
+          "items": 45,
+          "fx": [
+            "shadow",
+            "ink_fang"
+          ],
+          "scene": "23ebfa986de2a59d"
+        },
+        {
+          "name": "震山雷",
+          "species": "雷公",
+          "items": 120,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_bolt"
+          ],
+          "scene": "1bca805de51ab35c"
+        },
+        {
+          "name": "勾魂",
+          "species": "无常",
+          "items": 195,
+          "fx": [
+            "shadow",
+            "ink_chain"
+          ],
+          "scene": "cb505a65b3123259"
+        },
+        {
+          "name": "巡夜戟",
+          "species": "夜叉",
+          "items": 120,
+          "fx": [
+            "shadow",
+            "ink_spear"
+          ],
+          "scene": "fd194623172a5e77"
+        },
+        {
+          "name": "食月",
+          "species": "天狗",
+          "items": 90,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_moon",
+            "ink_fang"
+          ],
+          "scene": "021b7ab07c0e26d1"
+        },
+        {
+          "name": "北冥潮",
+          "species": "玄武",
+          "items": 285,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_wave",
+            "gatefx",
+            "ink_shell"
+          ],
+          "scene": "e54006c37d8ea7a1"
+        },
+        {
+          "name": "金乌坠",
+          "species": "火鸦",
+          "items": 60,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_sun"
+          ],
+          "scene": "1b21994caf411aea"
+        },
+        {
+          "name": "开天",
+          "species": "烛龙",
+          "items": 75,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_sun",
+            "orb"
+          ],
+          "scene": "97389c7909401ecb"
+        },
+        {
+          "name": "涅槃炎",
+          "species": "凤凰",
+          "items": 225,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_sun",
+            "ink_feather"
+          ],
+          "scene": "81f5321928fa260f"
+        },
+        {
+          "name": "翼雨破",
+          "species": "应龙",
+          "items": 780,
+          "fx": [
+            "shadow",
+            "halo",
+            "gatefx",
+            "door9",
+            "ink_feather",
+            "spark",
+            "orb",
+            "ink_spear"
+          ],
+          "scene": "d9c7ec00dfe2bde3"
+        },
+        {
+          "name": "漩涡印",
+          "species": "河伯",
+          "items": 330,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_wave",
+            "gatefx",
+            "ink_drop"
+          ],
+          "scene": "e64d5b1ecc24c676"
+        },
+        {
+          "name": "松间月",
+          "species": "白猿",
+          "items": 195,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_moon",
+            "ink_leaf"
+          ],
+          "scene": "f07a31cdc4ae78d1"
+        },
+        {
+          "name": "填海石",
+          "species": "精卫",
+          "items": 285,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_wave",
+            "ink_shard"
+          ],
+          "scene": "d177917feb95f557"
+        },
+        {
+          "name": "九川缚",
+          "species": "相柳",
+          "items": 300,
+          "fx": [
+            "shadow",
+            "halo",
+            "orb",
+            "ink_wave"
+          ],
+          "scene": "3a5cf905d9990cc8"
+        },
+        {
+          "name": "开明镇",
+          "species": "陆吾",
+          "items": 285,
+          "fx": [
+            "shadow",
+            "door4",
+            "spark"
+          ],
+          "scene": "b8a2321c8fbfea04"
+        },
+        {
+          "name": "卷云诀",
+          "species": "风伯",
+          "items": 90,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_gust"
+          ],
+          "scene": "f108fa1d5bf52dbb"
+        },
+        {
+          "name": "爆竹响",
+          "species": "年兽",
+          "items": 435,
+          "fx": [
+            "shadow",
+            "spark"
+          ],
+          "scene": "ccf9f0cf13174692"
+        },
+        {
+          "name": "桂子露",
+          "species": "月蟾",
+          "items": 225,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_moon",
+            "ink_drop",
+            "ink_petal"
+          ],
+          "scene": "4f65ebb45ff8c678"
+        },
+        {
+          "name": "日轮斩",
+          "species": "三足乌",
+          "items": 105,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_sun",
+            "ink_blade"
+          ],
+          "scene": "2ae4a9dd83ec0e0e"
+        },
+        {
+          "name": "垂天翼",
+          "species": "鲲鹏",
+          "items": 360,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_wave",
+            "ink_feather"
+          ],
+          "scene": "9909c00b62dce784"
+        },
+        {
+          "name": "太初环",
+          "species": "无相灵",
+          "items": 180,
+          "fx": [
+            "shadow",
+            "halo",
+            "gatefx",
+            "ink_jade",
+            "ink_comet"
+          ],
+          "scene": "e7e0f1f252d15338"
+        },
+        {
+          "name": "空桑回响",
+          "species": "空桑客",
+          "items": 525,
+          "fx": [
+            "shadow",
+            "halo",
+            "orb",
+            "ink_leaf",
+            "lotus"
+          ],
+          "scene": "526d071361062c55"
+        },
+        {
+          "name": "天游",
+          "species": "太虚鲸",
+          "items": 570,
+          "fx": [
+            "shadow",
+            "halo",
+            "ink_wave",
+            "spark",
+            "orb"
+          ],
+          "scene": "3a5f82b1e4472383"
+        }
+      ]
+    },
+    "demoTests": [
+      {
+        "name": "肥遗",
+        "a": "旱火",
+        "b": "破晓",
+        "ms": [
+          805,
+          560
+        ],
+        "px": 47.946,
+        "peak": 88.196,
+        "sameFrame": 1,
+        "pose": [
+          "rise",
+          "flash"
+        ],
+        "fx": [
+          "fork",
+          "lance"
+        ],
+        "voice": [
+          "fire",
+          "wind"
+        ]
+      },
+      {
+        "name": "鸣蛇",
+        "a": "磬音",
+        "b": "安魂铃",
+        "ms": [
+          805,
+          680
+        ],
+        "px": 50.105,
+        "peak": 79.628,
+        "sameFrame": 1,
+        "pose": [
+          "reel",
+          "bow"
+        ],
+        "fx": [
+          "echo",
+          "chime"
+        ],
+        "voice": [
+          "bell",
+          "bell"
+        ]
+      },
+      {
+        "name": "肥遗",
+        "a": "旱火",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 50.18,
+        "peak": 138.221,
+        "sameFrame": 0.767,
+        "pose": [
+          "rise",
+          "reel"
+        ],
+        "fx": [
+          "fork",
+          "shield"
+        ],
+        "voice": [
+          "fire",
+          "bell"
+        ]
+      },
+      {
+        "name": "蚌精",
+        "a": "明珠照",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 52.345,
+        "peak": 105.417,
+        "sameFrame": 1,
+        "pose": [
+          "float",
+          "reel"
+        ],
+        "fx": [
+          "orbit",
+          "shield"
+        ],
+        "voice": [
+          "glass",
+          "bell"
+        ]
+      },
+      {
+        "name": "麒麟",
+        "a": "麟角佑",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 57.424,
+        "peak": 116.026,
+        "sameFrame": 0.875,
+        "pose": [
+          "leap",
+          "reel"
+        ],
+        "fx": [
+          "constellation",
+          "shield"
+        ],
+        "voice": [
+          "bell",
+          "bell"
+        ]
+      },
+      {
+        "name": "朱厌",
+        "a": "兵燹",
+        "b": "留爪",
+        "ms": [
+          805,
+          575
+        ],
+        "px": 58.394,
+        "peak": 105.076,
+        "sameFrame": 0.783,
+        "pose": [
+          "pounce",
+          "pounce"
+        ],
+        "fx": [
+          "cut",
+          "cut"
+        ],
+        "voice": [
+          "steel",
+          "skin"
+        ]
+      },
+      {
+        "name": "麒麟",
+        "a": "麟角佑",
+        "b": "留爪",
+        "ms": [
+          805,
+          575
+        ],
+        "px": 60.525,
+        "peak": 127.358,
+        "sameFrame": 1,
+        "pose": [
+          "leap",
+          "pounce"
+        ],
+        "fx": [
+          "constellation",
+          "cut"
+        ],
+        "voice": [
+          "bell",
+          "skin"
+        ]
+      },
+      {
+        "name": "蚌精",
+        "a": "明珠照",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 63.132,
+        "peak": 112.542,
+        "sameFrame": 0.825,
+        "pose": [
+          "float",
+          "bow"
+        ],
+        "fx": [
+          "orbit",
+          "heal"
+        ],
+        "voice": [
+          "glass",
+          "flute"
+        ]
+      },
+      {
+        "name": "鸣蛇",
+        "a": "磬音",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 63.878,
+        "peak": 106.368,
+        "sameFrame": 0.742,
+        "pose": [
+          "reel",
+          "bow"
+        ],
+        "fx": [
+          "echo",
+          "heal"
+        ],
+        "voice": [
+          "bell",
+          "flute"
+        ]
+      },
+      {
+        "name": "麒麟",
+        "a": "麟角佑",
+        "b": "破晓",
+        "ms": [
+          805,
+          560
+        ],
+        "px": 73.148,
+        "peak": 146.441,
+        "sameFrame": 0.892,
+        "pose": [
+          "leap",
+          "flash"
+        ],
+        "fx": [
+          "constellation",
+          "lance"
+        ],
+        "voice": [
+          "bell",
+          "wind"
+        ]
+      },
+      {
+        "name": "蚌精",
+        "a": "明珠照",
+        "b": "安魂铃",
+        "ms": [
+          805,
+          680
+        ],
+        "px": 73.717,
+        "peak": 130.136,
+        "sameFrame": 0.683,
+        "pose": [
+          "float",
+          "bow"
+        ],
+        "fx": [
+          "orbit",
+          "chime"
+        ],
+        "voice": [
+          "glass",
+          "bell"
+        ]
+      },
+      {
+        "name": "肥遗",
+        "a": "旱火",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 75.57,
+        "peak": 205.691,
+        "sameFrame": 0.842,
+        "pose": [
+          "rise",
+          "bow"
+        ],
+        "fx": [
+          "fork",
+          "heal"
+        ],
+        "voice": [
+          "fire",
+          "flute"
+        ]
+      },
+      {
+        "name": "肥遗",
+        "a": "旱火",
+        "b": "燎原",
+        "ms": [
+          805,
+          875
+        ],
+        "px": 76.625,
+        "peak": 155.891,
+        "sameFrame": 0.842,
+        "pose": [
+          "rise",
+          "rise"
+        ],
+        "fx": [
+          "fork",
+          "flame"
+        ],
+        "voice": [
+          "fire",
+          "fire"
+        ]
+      },
+      {
+        "name": "肥遗",
+        "a": "旱火",
+        "b": "留爪",
+        "ms": [
+          805,
+          575
+        ],
+        "px": 78.256,
+        "peak": 158.713,
+        "sameFrame": 0.892,
+        "pose": [
+          "rise",
+          "pounce"
+        ],
+        "fx": [
+          "fork",
+          "cut"
+        ],
+        "voice": [
+          "fire",
+          "skin"
+        ]
+      },
+      {
+        "name": "鸣蛇",
+        "a": "磬音",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 79.429,
+        "peak": 144.014,
+        "sameFrame": 0.683,
+        "pose": [
+          "reel",
+          "reel"
+        ],
+        "fx": [
+          "echo",
+          "shield"
+        ],
+        "voice": [
+          "bell",
+          "bell"
+        ]
+      },
+      {
+        "name": "麒麟",
+        "a": "麟角佑",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 86.583,
+        "peak": 177.997,
+        "sameFrame": 0.917,
+        "pose": [
+          "leap",
+          "bow"
+        ],
+        "fx": [
+          "constellation",
+          "heal"
+        ],
+        "voice": [
+          "bell",
+          "flute"
+        ]
+      },
+      {
+        "name": "蚌精",
+        "a": "明珠照",
+        "b": "留爪",
+        "ms": [
+          805,
+          575
+        ],
+        "px": 88.062,
+        "peak": 198.243,
+        "sameFrame": 0.875,
+        "pose": [
+          "float",
+          "pounce"
+        ],
+        "fx": [
+          "orbit",
+          "cut"
+        ],
+        "voice": [
+          "glass",
+          "skin"
+        ]
+      },
+      {
+        "name": "乘黄",
+        "a": "驰风",
+        "b": "留爪",
+        "ms": [
+          805,
+          575
+        ],
+        "px": 88.535,
+        "peak": 128.139,
+        "sameFrame": 1,
+        "pose": [
+          "flash",
+          "pounce"
+        ],
+        "fx": [
+          "fly",
+          "cut"
+        ],
+        "voice": [
+          "wind",
+          "skin"
+        ]
+      },
+      {
+        "name": "蚌精",
+        "a": "明珠照",
+        "b": "破晓",
+        "ms": [
+          805,
+          560
+        ],
+        "px": 93.758,
+        "peak": 237.393,
+        "sameFrame": 0.767,
+        "pose": [
+          "float",
+          "flash"
+        ],
+        "fx": [
+          "orbit",
+          "lance"
+        ],
+        "voice": [
+          "glass",
+          "wind"
+        ]
+      },
+      {
+        "name": "肥遗",
+        "a": "旱火",
+        "b": "安魂铃",
+        "ms": [
+          805,
+          680
+        ],
+        "px": 100.354,
+        "peak": 206.009,
+        "sameFrame": 0.8,
+        "pose": [
+          "rise",
+          "bow"
+        ],
+        "fx": [
+          "fork",
+          "chime"
+        ],
+        "voice": [
+          "fire",
+          "bell"
+        ]
+      },
+      {
+        "name": "麒麟",
+        "a": "麟角佑",
+        "b": "安魂铃",
+        "ms": [
+          805,
+          680
+        ],
+        "px": 101.895,
+        "peak": 219.193,
+        "sameFrame": 0.792,
+        "pose": [
+          "leap",
+          "bow"
+        ],
+        "fx": [
+          "constellation",
+          "chime"
+        ],
+        "voice": [
+          "bell",
+          "bell"
+        ]
+      },
+      {
+        "name": "朱厌",
+        "a": "兵燹",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 108.221,
+        "peak": 201.56,
+        "sameFrame": 0.725,
+        "pose": [
+          "pounce",
+          "reel"
+        ],
+        "fx": [
+          "cut",
+          "shield"
+        ],
+        "voice": [
+          "steel",
+          "bell"
+        ]
+      },
+      {
+        "name": "鸣蛇",
+        "a": "磬音",
+        "b": "破晓",
+        "ms": [
+          805,
+          560
+        ],
+        "px": 110.196,
+        "peak": 274.728,
+        "sameFrame": 0.8,
+        "pose": [
+          "reel",
+          "flash"
+        ],
+        "fx": [
+          "echo",
+          "lance"
+        ],
+        "voice": [
+          "bell",
+          "wind"
+        ]
+      },
+      {
+        "name": "朱厌",
+        "a": "兵燹",
+        "b": "破晓",
+        "ms": [
+          805,
+          560
+        ],
+        "px": 115.557,
+        "peak": 229.185,
+        "sameFrame": 0.7,
+        "pose": [
+          "pounce",
+          "flash"
+        ],
+        "fx": [
+          "cut",
+          "lance"
+        ],
+        "voice": [
+          "steel",
+          "wind"
+        ]
+      },
+      {
+        "name": "鸣蛇",
+        "a": "磬音",
+        "b": "留爪",
+        "ms": [
+          805,
+          575
+        ],
+        "px": 139.982,
+        "peak": 280.497,
+        "sameFrame": 0.792,
+        "pose": [
+          "reel",
+          "pounce"
+        ],
+        "fx": [
+          "echo",
+          "cut"
+        ],
+        "voice": [
+          "bell",
+          "skin"
+        ]
+      },
+      {
+        "name": "朱厌",
+        "a": "兵燹",
+        "b": "安魂铃",
+        "ms": [
+          805,
+          680
+        ],
+        "px": 143.561,
+        "peak": 330.019,
+        "sameFrame": 0.592,
+        "pose": [
+          "pounce",
+          "bow"
+        ],
+        "fx": [
+          "cut",
+          "chime"
+        ],
+        "voice": [
+          "steel",
+          "bell"
+        ]
+      },
+      {
+        "name": "乘黄",
+        "a": "驰风",
+        "b": "破晓",
+        "ms": [
+          805,
+          560
+        ],
+        "px": 143.578,
+        "peak": 246.375,
+        "sameFrame": 0.892,
+        "pose": [
+          "flash",
+          "flash"
+        ],
+        "fx": [
+          "fly",
+          "lance"
+        ],
+        "voice": [
+          "wind",
+          "wind"
+        ]
+      },
+      {
+        "name": "乘黄",
+        "a": "驰风",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 147.137,
+        "peak": 249.002,
+        "sameFrame": 0.875,
+        "pose": [
+          "flash",
+          "reel"
+        ],
+        "fx": [
+          "fly",
+          "shield"
+        ],
+        "voice": [
+          "wind",
+          "bell"
+        ]
+      },
+      {
+        "name": "朱厌",
+        "a": "兵燹",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 147.467,
+        "peak": 280.614,
+        "sameFrame": 0.85,
+        "pose": [
+          "pounce",
+          "bow"
+        ],
+        "fx": [
+          "cut",
+          "heal"
+        ],
+        "voice": [
+          "steel",
+          "flute"
+        ]
+      },
+      {
+        "name": "乘黄",
+        "a": "驰风",
+        "b": "安魂铃",
+        "ms": [
+          805,
+          680
+        ],
+        "px": 182.62,
+        "peak": 357.586,
+        "sameFrame": 0.792,
+        "pose": [
+          "flash",
+          "bow"
+        ],
+        "fx": [
+          "fly",
+          "chime"
+        ],
+        "voice": [
+          "wind",
+          "bell"
+        ]
+      },
+      {
+        "name": "乘黄",
+        "a": "驰风",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 183.148,
+        "peak": 319.647,
+        "sameFrame": 0.917,
+        "pose": [
+          "flash",
+          "bow"
+        ],
+        "fx": [
+          "fly",
+          "heal"
+        ],
+        "voice": [
+          "wind",
+          "flute"
+        ]
+      }
+    ],
+    "mechanics": {
+      "species": 64,
+      "neutralPets": [
+        "无相灵",
+        "空桑客",
+        "太虚鲸"
+      ],
+      "attributes": [
+        "木",
+        "土",
+        "水",
+        "火",
+        "金",
+        "无相"
+      ],
+      "damageCases": 36864,
+      "neutralDamageCases": 3375,
+      "skills": 91
+    },
+    "motion": {
+      "samples": 120,
+      "pairs": 4992,
+      "min": 32.622,
+      "median": 86.487,
+      "nearest": [
+        {
+          "name": "耳鼠",
+          "a": "飞叶斩",
+          "b": "蚀骨",
+          "ms": [
+            805,
+            745
+          ],
+          "px": 32.622,
+          "peak": 47.448,
+          "sameFrame": 1,
+          "pose": [
+            "sweep",
+            "dive"
+          ],
+          "fx": [
+            "cut",
+            "cut"
+          ],
+          "voice": [
+            "bamboo",
+            "steel"
+          ]
+        },
+        {
+          "name": "讙",
+          "a": "留爪",
+          "b": "蚀骨",
+          "ms": [
+            575,
+            745
+          ],
+          "px": 32.648,
+          "peak": 55.419,
+          "sameFrame": 1,
+          "pose": [
+            "pounce",
+            "dive"
+          ],
+          "fx": [
+            "cut",
+            "cut"
+          ],
+          "voice": [
+            "skin",
+            "steel"
+          ]
+        },
+        {
+          "name": "空桑客",
+          "a": "空桑回响",
+          "b": "安魂铃",
+          "ms": [
+            1140,
+            752
+          ],
+          "px": 34.867,
+          "peak": 59.018,
+          "sameFrame": 1,
+          "pose": [
+            "chant",
+            "bow"
+          ],
+          "fx": [
+            "echo",
+            "chime"
+          ],
+          "voice": [
+            "bamboo",
+            "bell"
+          ]
+        },
+        {
+          "name": "耳鼠",
+          "a": "飞叶斩",
+          "b": "留爪",
+          "ms": [
+            805,
+            575
+          ],
+          "px": 35.939,
+          "peak": 67.54,
+          "sameFrame": 1,
+          "pose": [
+            "sweep",
+            "pounce"
+          ],
+          "fx": [
+            "cut",
+            "cut"
+          ],
+          "voice": [
+            "bamboo",
+            "skin"
+          ]
+        },
+        {
+          "name": "当康",
+          "a": "丰年",
+          "b": "护铃",
+          "ms": [
+            805,
+            660
+          ],
+          "px": 36.534,
+          "peak": 65.934,
+          "sameFrame": 0.725,
+          "pose": [
+            "stamp",
+            "reel"
+          ],
+          "fx": [
+            "vine",
+            "shield"
+          ],
+          "voice": [
+            "bamboo",
+            "bell"
+          ]
+        },
+        {
+          "name": "讙",
+          "a": "百声啸",
+          "b": "回春",
+          "ms": [
+            805,
+            730
+          ],
+          "px": 36.851,
+          "peak": 78.735,
+          "sameFrame": 0.708,
+          "pose": [
+            "rear",
+            "bow"
+          ],
+          "fx": [
+            "echo",
+            "heal"
+          ],
+          "voice": [
+            "flute",
+            "flute"
+          ]
+        },
+        {
+          "name": "毕方",
+          "a": "赤羽烽",
+          "b": "万灵归一",
+          "ms": [
+            1140,
+            1080
+          ],
+          "px": 37.094,
+          "peak": 78.467,
+          "sameFrame": 0.708,
+          "pose": [
+            "rise",
+            "ascend"
+          ],
+          "fx": [
+            "rain",
+            "nova"
+          ],
+          "voice": [
+            "fire",
+            "gong"
+          ]
+        },
+        {
+          "name": "山魈",
+          "a": "萤火",
+          "b": "断念",
+          "ms": [
+            665,
+            720
+          ],
+          "px": 37.249,
+          "peak": 58.25,
+          "sameFrame": 1,
+          "pose": [
+            "wind",
+            "chant"
+          ],
+          "fx": [
+            "fly",
+            "echo"
+          ],
+          "voice": [
+            "fire",
+            "flute"
+          ]
+        },
+        {
+          "name": "当康",
+          "a": "丰年",
+          "b": "回春",
+          "ms": [
+            805,
+            730
+          ],
+          "px": 37.311,
+          "peak": 97.84,
+          "sameFrame": 0.85,
+          "pose": [
+            "stamp",
+            "bow"
+          ],
+          "fx": [
+            "vine",
+            "heal"
+          ],
+          "voice": [
+            "bamboo",
+            "flute"
+          ]
+        },
+        {
+          "name": "烛龙",
+          "a": "开天",
+          "b": "回春",
+          "ms": [
+            1140,
+            730
+          ],
+          "px": 37.57,
+          "peak": 53.966,
+          "sameFrame": 1,
+          "pose": [
+            "ascend",
+            "bow"
+          ],
+          "fx": [
+            "beam",
+            "heal"
+          ],
+          "voice": [
+            "gong",
+            "flute"
+          ]
+        },
+        {
+          "name": "陆吾",
+          "a": "开明镇",
+          "b": "地崩",
+          "ms": [
+            1140,
+            947
+          ],
+          "px": 37.602,
+          "peak": 60.504,
+          "sameFrame": 1,
+          "pose": [
+            "stamp",
+            "leap"
+          ],
+          "fx": [
+            "crack",
+            "crack"
+          ],
+          "voice": [
+            "gong",
+            "drum"
+          ]
+        },
+        {
+          "name": "山魈",
+          "a": "碎岩",
+          "b": "断念",
+          "ms": [
+            550,
+            720
+          ],
+          "px": 38.912,
+          "peak": 85.498,
+          "sameFrame": 0.592,
+          "pose": [
+            "stamp",
+            "chant"
+          ],
+          "fx": [
+            "fall",
+            "echo"
+          ],
+          "voice": [
+            "drum",
+            "flute"
+          ]
+        },
+        {
+          "name": "迷谷",
+          "a": "迷花",
+          "b": "避凶",
+          "ms": [
+            805,
+            535
+          ],
+          "px": 40.117,
+          "peak": 62.159,
+          "sameFrame": 0.592,
+          "pose": [
+            "bow",
+            "brace"
+          ],
+          "fx": [
+            "vine",
+            "shield"
+          ],
+          "voice": [
+            "bamboo",
+            "gong"
+          ]
+        },
+        {
+          "name": "陆吾",
+          "a": "开明镇",
+          "b": "蚀骨",
+          "ms": [
+            1140,
+            817
+          ],
+          "px": 40.346,
+          "peak": 89.213,
+          "sameFrame": 0.692,
+          "pose": [
+            "stamp",
+            "dive"
+          ],
+          "fx": [
+            "crack",
+            "cut"
+          ],
+          "voice": [
+            "gong",
+            "steel"
+          ]
+        },
+        {
+          "name": "纸人",
+          "a": "藤刺",
+          "b": "剪影",
+          "ms": [
+            550,
+            805
+          ],
+          "px": 41.175,
+          "peak": 82.989,
+          "sameFrame": 1,
+          "pose": [
+            "spring",
+            "flick"
+          ],
+          "fx": [
+            "lance",
+            "cut"
+          ],
+          "voice": [
+            "bamboo",
+            "bamboo"
+          ]
+        },
+        {
+          "name": "灯花鬼",
+          "a": "流火",
+          "b": "断念",
+          "ms": [
+            550,
+            720
+          ],
+          "px": 41.327,
+          "peak": 85.011,
+          "sameFrame": 0.8,
+          "pose": [
+            "flick",
+            "chant"
+          ],
+          "fx": [
+            "flame",
+            "echo"
+          ],
+          "voice": [
+            "fire",
+            "flute"
+          ]
+        },
+        {
+          "name": "讙",
+          "a": "百声啸",
+          "b": "断念",
+          "ms": [
+            805,
+            720
+          ],
+          "px": 41.369,
+          "peak": 76.175,
+          "sameFrame": 1,
+          "pose": [
+            "rear",
+            "chant"
+          ],
+          "fx": [
+            "echo",
+            "echo"
+          ],
+          "voice": [
+            "flute",
+            "flute"
+          ]
+        },
+        {
+          "name": "鹿蜀",
+          "a": "白首谣",
+          "b": "护铃",
+          "ms": [
+            805,
+            660
+          ],
+          "px": 41.389,
+          "peak": 68.336,
+          "sameFrame": 1,
+          "pose": [
+            "spring",
+            "reel"
+          ],
+          "fx": [
+            "fly",
+            "shield"
+          ],
+          "voice": [
+            "flute",
+            "bell"
+          ]
+        }
+      ]
+    },
+    "audio": {
+      "standard": {
+        "fast": false,
+        "unique": 91,
+        "pairs": 4095,
+        "rms": [
+          0.091,
+          0.124
+        ],
+        "peak": 0.94,
+        "median": 0.38525,
+        "max": 0.82316,
+        "closest": [
+          {
+            "a": "驰风",
+            "b": "游圃",
+            "voices": [
+              "wind",
+              "wind"
+            ],
+            "ms": [
+              995.042,
+              995.042
+            ],
+            "cosine": 0.82316
+          },
+          {
+            "a": "避凶",
+            "b": "震山雷",
+            "voices": [
+              "gong",
+              "gong"
+            ],
+            "ms": [
+              725.042,
+              1460
+            ],
+            "cosine": 0.77629
+          },
+          {
+            "a": "千锋",
+            "b": "破阵",
+            "voices": [
+              "steel",
+              "steel"
+            ],
+            "ms": [
+              1065,
+              855
+            ],
+            "cosine": 0.76047
+          },
+          {
+            "a": "吞象",
+            "b": "食月",
+            "voices": [
+              "skin",
+              "skin"
+            ],
+            "ms": [
+              1460,
+              1460
+            ],
+            "cosine": 0.73967
+          },
+          {
+            "a": "垒石",
+            "b": "地崩",
+            "voices": [
+              "drum",
+              "drum"
+            ],
+            "ms": [
+              995.042,
+              1065
+            ],
+            "cosine": 0.7318
+          },
+          {
+            "a": "翼雨破",
+            "b": "填海石",
+            "voices": [
+              "steel",
+              "bamboo"
+            ],
+            "ms": [
+              1460,
+              1460
+            ],
+            "cosine": 0.73088
+          },
+          {
+            "a": "赤鳞盾",
+            "b": "卷云诀",
+            "voices": [
+              "gong",
+              "wind"
+            ],
+            "ms": [
+              1460,
+              1460
+            ],
+            "cosine": 0.72709
+          },
+          {
+            "a": "勾魂",
+            "b": "巡夜戟",
+            "voices": [
+              "steel",
+              "steel"
+            ],
+            "ms": [
+              1460,
+              1460
+            ],
+            "cosine": 0.72609
+          },
+          {
+            "a": "蚀骨",
+            "b": "勾魂",
+            "voices": [
+              "steel",
+              "steel"
+            ],
+            "ms": [
+              935,
+              1460
+            ],
+            "cosine": 0.72405
+          },
+          {
+            "a": "破阵",
+            "b": "勾魂",
+            "voices": [
+              "steel",
+              "steel"
+            ],
+            "ms": [
+              855,
+              1460
+            ],
+            "cosine": 0.71668
+          },
+          {
+            "a": "垒石",
+            "b": "裂地",
+            "voices": [
+              "drum",
+              "drum"
+            ],
+            "ms": [
+              995.042,
+              995.042
+            ],
+            "cosine": 0.71645
+          },
+          {
+            "a": "燃芯",
+            "b": "萤火",
+            "voices": [
+              "fire",
+              "fire"
+            ],
+            "ms": [
+              995.042,
+              855
+            ],
+            "cosine": 0.71348
+          }
+        ]
+      },
+      "fast": {
+        "fast": true,
+        "unique": 91,
+        "pairs": 4095,
+        "rms": [
+          0.107,
+          0.124
+        ],
+        "peak": 0.94,
+        "median": 0.43031,
+        "max": 0.84131,
+        "closest": [
+          {
+            "a": "驰风",
+            "b": "游圃",
+            "voices": [
+              "wind",
+              "wind"
+            ],
+            "ms": [
+              404,
+              404
+            ],
+            "cosine": 0.84131
+          },
+          {
+            "a": "蚀骨",
+            "b": "勾魂",
+            "voices": [
+              "steel",
+              "steel"
+            ],
+            "ms": [
+              381,
+              535
+            ],
+            "cosine": 0.82212
+          },
+          {
+            "a": "千锋",
+            "b": "破阵",
+            "voices": [
+              "steel",
+              "steel"
+            ],
+            "ms": [
+              431.042,
+              349
+            ],
+            "cosine": 0.81072
+          },
+          {
+            "a": "吞象",
+            "b": "食月",
+            "voices": [
+              "skin",
+              "skin"
+            ],
+            "ms": [
+              535,
+              535
+            ],
+            "cosine": 0.79387
+          },
+          {
+            "a": "燃芯",
+            "b": "萤火",
+            "voices": [
+              "fire",
+              "fire"
+            ],
+            "ms": [
+              404,
+              349
+            ],
+            "cosine": 0.79326
+          },
+          {
+            "a": "燎原",
+            "b": "赤羽烽",
+            "voices": [
+              "fire",
+              "fire"
+            ],
+            "ms": [
+              431.042,
+              535
+            ],
+            "cosine": 0.78017
+          },
+          {
+            "a": "地崩",
+            "b": "雷鼓",
+            "voices": [
+              "drum",
+              "drum"
+            ],
+            "ms": [
+              431.042,
+              404
+            ],
+            "cosine": 0.77679
+          },
+          {
+            "a": "避凶",
+            "b": "震山雷",
+            "voices": [
+              "gong",
+              "gong"
+            ],
+            "ms": [
+              299,
+              535
+            ],
+            "cosine": 0.77577
+          },
+          {
+            "a": "燎原",
+            "b": "千帆幻",
+            "voices": [
+              "fire",
+              "wind"
+            ],
+            "ms": [
+              431.042,
+              535
+            ],
+            "cosine": 0.7659
+          },
+          {
+            "a": "磬音",
+            "b": "万灵图",
+            "voices": [
+              "bell",
+              "bell"
+            ],
+            "ms": [
+              404,
+              404
+            ],
+            "cosine": 0.76483
+          },
+          {
+            "a": "流沙",
+            "b": "雷鼓",
+            "voices": [
+              "drum",
+              "drum"
+            ],
+            "ms": [
+              349,
+              404
+            ],
+            "cosine": 0.76352
+          },
+          {
+            "a": "垒石",
+            "b": "地崩",
+            "voices": [
+              "drum",
+              "drum"
+            ],
+            "ms": [
+              404,
+              431.042
+            ],
+            "cosine": 0.76236
+          }
+        ]
+      }
+    }
+  },
+  "canvas": {
+    "game": "5408e5f143fabb17",
+    "src": {
+      "performance": "e341e8a7b60f9a06",
+      "choreography": "46a76ca1a3cbe48f",
+      "forms": "a49b562812ade310",
+      "audio": "5ffba8815cdff488",
+      "voices": "51f5a7d4770282a6",
+      "combat": "940149f615f9e9fd",
+      "effects": "fd356ba29e18db39",
+      "vision": "fb62a17602d3c9da",
+      "main": "d90128fb94ffe3ab",
+      "stage": "b73f74d3c8672cc1",
+      "ui": "3fe64f4a070ec5a0",
+      "lore": "b340418bc3d6d145"
+    },
+    "runtime": {
+      "browser": "158.0.8127.89",
+      "mode": "canvas",
+      "errors": [],
+      "casts": [
+        {
+          "name": "百声啸",
+          "caster": 0,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 26,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0p1",
+            "mot00s0a0",
+            "mot00s0a1",
+            "mot00s0a2"
+          ],
+          "expectedHit": 409.745,
+          "actualHit": 414.3,
+          "hitOffset": 4.555,
+          "soundOffset": -0.3,
+          "renderOffset": 2.655,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.721,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 84,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 37,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2",
+            "mot04s0w1"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 659.1,
+          "hitOffset": 12.72,
+          "soundOffset": -0.3,
+          "renderOffset": 10.32,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 54,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 43
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 28,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2",
+            "mot04s0w2"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 654.9,
+          "hitOffset": 8.52,
+          "soundOffset": -0.2,
+          "renderOffset": 6.32,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 47,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "漩涡印",
+          "caster": 51,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 41,
+          "keys": [
+            "mot51s0p0",
+            "mot51s0p1",
+            "mot51s0a0",
+            "mot51s0a1",
+            "mot51s0a2",
+            "mot51s0w2"
+          ],
+          "expectedHit": 580.26,
+          "actualHit": 585.7,
+          "hitOffset": 5.44,
+          "soundOffset": -0.2,
+          "renderOffset": 3.84,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.716,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "太初环",
+          "caster": 61,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 43,
+          "keys": [
+            "mot61s0p0",
+            "mot61s0p1",
+            "mot61s0a0",
+            "mot61s0a1",
+            "mot61s0a2",
+            "mot61s0w6"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 651.1,
+          "hitOffset": 4.72,
+          "soundOffset": -0.2,
+          "renderOffset": 2.02,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.641,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 98,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 51,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2",
+            "mot04s0w6"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 658.6,
+          "hitOffset": 12.22,
+          "soundOffset": -0.2,
+          "renderOffset": 8.82,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 42,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 39
+        },
+        {
+          "name": "空桑回响",
+          "caster": 62,
+          "actor": 0,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 17,
+          "keys": [
+            "mot62s0p0",
+            "mot62s0p1",
+            "mot62s0a0",
+            "mot62s0a1",
+            "mot62s0a2",
+            "mot62s0w1"
+          ],
+          "expectedHit": 226.505,
+          "actualHit": 246.5,
+          "hitOffset": 19.995,
+          "soundOffset": -0.2,
+          "renderOffset": 17.495,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.762,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 74,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 1,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 14,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0a0",
+            "mot63s0a2",
+            "mot63s0a1"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 258.1,
+          "hitOffset": 5.785,
+          "soundOffset": 0,
+          "renderOffset": 4.085,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.585,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 51,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "太初环",
+          "caster": 61,
+          "actor": 1,
+          "fast": false,
+          "low": true,
+          "ms": 1140,
+          "frames": 33,
+          "keys": [
+            "mot61s0p0",
+            "mot61s0p1",
+            "mot61s0a0",
+            "mot61s0a1",
+            "mot61s0a2",
+            "mot61s0w5"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 653.4,
+          "hitOffset": 7.02,
+          "soundOffset": -0.1,
+          "renderOffset": 5.42,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.641,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 76,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 0,
+          "fast": false,
+          "low": true,
+          "ms": 1140,
+          "frames": 33,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a1",
+            "mot63s0a2"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 649.3,
+          "hitOffset": 2.92,
+          "soundOffset": -0.3,
+          "renderOffset": 2.32,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.602,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 46,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "空桑回响",
+          "caster": 62,
+          "actor": 1,
+          "fast": true,
+          "low": true,
+          "ms": 445,
+          "frames": 14,
+          "keys": [
+            "mot62s0p0",
+            "mot62s0p1",
+            "mot62s0a0",
+            "mot62s0a1",
+            "mot62s0a2"
+          ],
+          "expectedHit": 226.505,
+          "actualHit": 230.1,
+          "hitOffset": 3.595,
+          "soundOffset": -0.1,
+          "renderOffset": 2.395,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.762,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "素光",
+          "caster": 63,
+          "actor": 0,
+          "fast": true,
+          "low": true,
+          "ms": 243,
+          "frames": 9,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a1",
+            "mot63s0a2"
+          ],
+          "expectedHit": 149.445,
+          "actualHit": 158,
+          "hitOffset": 8.555,
+          "soundOffset": -0.1,
+          "renderOffset": 7.755,
+          "baseLatency": 40,
+          "soundMs": 333,
+          "peak": 0.636,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 50,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "留爪",
+          "caster": 0,
+          "actor": 0,
+          "fast": true,
+          "low": true,
+          "ms": 224,
+          "frames": 8,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0p1",
+            "mot00s0a2",
+            "mot00s0a1",
+            "mot00s0a0"
+          ],
+          "expectedHit": 109.76,
+          "actualHit": 112,
+          "hitOffset": 2.24,
+          "soundOffset": 0,
+          "renderOffset": 1.54,
+          "baseLatency": 40,
+          "soundMs": 314,
+          "peak": 0.76,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 22,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "太初环",
+          "caster": 61,
+          "actor": 1,
+          "fast": true,
+          "low": true,
+          "ms": 445,
+          "frames": 12,
+          "keys": [
+            "mot61s0p0",
+            "mot61s0p1",
+            "mot61s0a0",
+            "mot61s0a1",
+            "mot61s0a2"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 269.7,
+          "hitOffset": 17.385,
+          "soundOffset": -0.2,
+          "renderOffset": 16.085,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.542,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 86,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "安魂铃",
+          "caster": 0,
+          "actor": 0,
+          "fast": true,
+          "low": false,
+          "ms": 265,
+          "frames": 9,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0p1",
+            "mot00s0a1",
+            "mot00s0a2",
+            "mot00s0a0"
+          ],
+          "expectedHit": 134.885,
+          "actualHit": 142.1,
+          "hitOffset": 7.215,
+          "soundOffset": 0,
+          "renderOffset": 6.615,
+          "baseLatency": 40,
+          "soundMs": 355,
+          "peak": 0.602,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 0,
+          "buff": 1,
+          "tip": "安魂已生效 · 落符率 36%",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 1,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 16,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a1",
+            "mot63s0a2"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 264.4,
+          "hitOffset": 12.085,
+          "soundOffset": -0.2,
+          "renderOffset": 10.185,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.585,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "安魂已生效 · 落符率 36%",
+          "healed": 0
+        },
+        {
+          "name": "藤刺",
+          "caster": 0,
+          "actor": 0,
+          "fast": true,
+          "low": false,
+          "ms": 215,
+          "frames": 7,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0a0",
+            "mot00s0a2",
+            "mot00s0a1"
+          ],
+          "expectedHit": 105.35,
+          "actualHit": 113.9,
+          "hitOffset": 8.55,
+          "soundOffset": -0.1,
+          "renderOffset": 7.35,
+          "baseLatency": 40,
+          "soundMs": 305,
+          "peak": 0.925,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 60,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 1,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 20,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a1",
+            "mot63s0a2"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 255.2,
+          "hitOffset": 2.885,
+          "soundOffset": -0.1,
+          "renderOffset": 2.085,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.585,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "空桑回响",
+          "caster": 62,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 51,
+          "keys": [
+            "mot62s0p0",
+            "mot62s0p1",
+            "mot62s0a0",
+            "mot62s0a1",
+            "mot62s0a2",
+            "mot62s0w1"
+          ],
+          "expectedHit": 580.26,
+          "actualHit": 589.1,
+          "hitOffset": 8.84,
+          "soundOffset": -0.3,
+          "renderOffset": 7.34,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.94,
+          "rms": 0.122,
+          "soundState": "running",
+          "damage": 84,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 46,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2",
+            "mot04s0w1"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 649.2,
+          "hitOffset": 2.82,
+          "soundOffset": 0,
+          "renderOffset": 1.92,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 54,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 43
+        },
+        {
+          "name": "翼雨破",
+          "caster": 50,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 49,
+          "keys": [
+            "mot50s0p0",
+            "mot50s0p1",
+            "mot50s0a0",
+            "mot50s0a1",
+            "mot50s0a2",
+            "mot50s0w3"
+          ],
+          "expectedHit": 558.6,
+          "actualHit": 565.9,
+          "hitOffset": 7.3,
+          "soundOffset": -0.1,
+          "renderOffset": 5.6,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.66,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 76,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "麟角佑",
+          "caster": 48,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 34,
+          "keys": [
+            "mot48s0p0",
+            "mot48s0p1",
+            "mot48s0a0",
+            "mot48s0a1"
+          ],
+          "expectedHit": 394.45,
+          "actualHit": 400.9,
+          "hitOffset": 6.45,
+          "soundOffset": -0.2,
+          "renderOffset": 5.35,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.865,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "旱火",
+          "caster": 26,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 26,
+          "keys": [
+            "mot26s0p0",
+            "mot26s0p1",
+            "mot26s0a0",
+            "mot26s0a1"
+          ],
+          "expectedHit": 361.445,
+          "actualHit": 370.8,
+          "hitOffset": 9.355,
+          "soundOffset": -0.1,
+          "renderOffset": 8.355,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.94,
+          "rms": 0.123,
+          "soundState": "running",
+          "damage": 109,
+          "buff": 1.45,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "明珠照",
+          "caster": 1,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 28,
+          "keys": [
+            "mot01s0p0",
+            "mot01s0p1",
+            "mot01s0a0",
+            "mot01s0a1"
+          ],
+          "expectedHit": 456.435,
+          "actualHit": 468.6,
+          "hitOffset": 12.165,
+          "soundOffset": -0.2,
+          "renderOffset": 10.765,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.875,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 48,
+          "buff": 0.73,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        }
+      ],
+      "measurements": {
+        "hitOffset": [
+          2.24,
+          7.3,
+          19.995
+        ],
+        "renderOffset": [
+          1.54,
+          6.32,
+          17.495
+        ],
+        "soundOffset": [
+          -0.3,
+          -0.2,
+          0
+        ],
+        "frames": [
+          7,
+          28,
+          51
+        ],
+        "baseLatency": [
+          40,
+          40,
+          40
+        ]
+      },
+      "skipped": [],
+      "noWindup": [],
+      "noAttack": []
+    }
+  },
+  "webgl": {
+    "game": "5408e5f143fabb17",
+    "src": {
+      "performance": "e341e8a7b60f9a06",
+      "choreography": "46a76ca1a3cbe48f",
+      "forms": "a49b562812ade310",
+      "audio": "5ffba8815cdff488",
+      "voices": "51f5a7d4770282a6",
+      "combat": "940149f615f9e9fd",
+      "effects": "fd356ba29e18db39",
+      "vision": "fb62a17602d3c9da",
+      "main": "d90128fb94ffe3ab",
+      "stage": "b73f74d3c8672cc1",
+      "ui": "3fe64f4a070ec5a0",
+      "lore": "b340418bc3d6d145"
+    },
+    "runtime": {
+      "browser": "158.0.8127.89",
+      "mode": "webgl",
+      "errors": [],
+      "casts": [
+        {
+          "name": "百声啸",
+          "caster": 0,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 19,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0p1",
+            "mot00s0a0",
+            "mot00s0a2",
+            "mot00s0a1"
+          ],
+          "expectedHit": 409.745,
+          "actualHit": 430.9,
+          "hitOffset": 21.155,
+          "soundOffset": -0.2,
+          "renderOffset": 16.855,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.721,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 84,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 51,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2",
+            "mot04s0w7"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 650.6,
+          "hitOffset": 4.22,
+          "soundOffset": -0.2,
+          "renderOffset": 2.62,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 54,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 43
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 31,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2",
+            "mot04s0w7"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 650.7,
+          "hitOffset": 4.32,
+          "soundOffset": -0.1,
+          "renderOffset": 3.52,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 47,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "漩涡印",
+          "caster": 51,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 42,
+          "keys": [
+            "mot51s0p0",
+            "mot51s0p1",
+            "mot51s0a0",
+            "mot51s0a1",
+            "mot51s0a2",
+            "mot51s0w7",
+            "mot51s0w0"
+          ],
+          "expectedHit": 580.26,
+          "actualHit": 584.9,
+          "hitOffset": 4.64,
+          "soundOffset": 0,
+          "renderOffset": 2.84,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.716,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "太初环",
+          "caster": 61,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 44,
+          "keys": [
+            "mot61s0p0",
+            "mot61s0p1",
+            "mot61s0a0",
+            "mot61s0a1",
+            "mot61s0a2",
+            "mot61s0w1"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 652.9,
+          "hitOffset": 6.52,
+          "soundOffset": 0,
+          "renderOffset": 4.72,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.641,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 98,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 42,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 649.7,
+          "hitOffset": 3.32,
+          "soundOffset": -0.1,
+          "renderOffset": 2.02,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 42,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 39
+        },
+        {
+          "name": "空桑回响",
+          "caster": 62,
+          "actor": 0,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 16,
+          "keys": [
+            "mot62s0p0",
+            "mot62s0p1",
+            "mot62s0a0",
+            "mot62s0a2",
+            "mot62s0a1"
+          ],
+          "expectedHit": 226.505,
+          "actualHit": 230.3,
+          "hitOffset": 3.795,
+          "soundOffset": 0,
+          "renderOffset": 2.695,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.762,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 74,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 1,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 13,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a2",
+            "mot63s0a1"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 263.3,
+          "hitOffset": 10.985,
+          "soundOffset": 0,
+          "renderOffset": 8.685,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.585,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 51,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "太初环",
+          "caster": 61,
+          "actor": 1,
+          "fast": false,
+          "low": true,
+          "ms": 1140,
+          "frames": 32,
+          "keys": [
+            "mot61s0p0",
+            "mot61s0p1",
+            "mot61s0a0",
+            "mot61s0a1",
+            "mot61s0a2",
+            "mot61s0w5"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 654.8,
+          "hitOffset": 8.42,
+          "soundOffset": -0.1,
+          "renderOffset": 6.52,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.641,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 76,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 0,
+          "fast": false,
+          "low": true,
+          "ms": 1140,
+          "frames": 33,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a1",
+            "mot63s0a2",
+            "mot63s0w6"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 650.5,
+          "hitOffset": 4.12,
+          "soundOffset": -0.2,
+          "renderOffset": 2.92,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.602,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 46,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "空桑回响",
+          "caster": 62,
+          "actor": 1,
+          "fast": true,
+          "low": true,
+          "ms": 445,
+          "frames": 13,
+          "keys": [
+            "mot62s0p0",
+            "mot62s0p1",
+            "mot62s0a0",
+            "mot62s0a1",
+            "mot62s0a2"
+          ],
+          "expectedHit": 226.505,
+          "actualHit": 236.5,
+          "hitOffset": 9.995,
+          "soundOffset": -0.1,
+          "renderOffset": 8.495,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.762,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "素光",
+          "caster": 63,
+          "actor": 0,
+          "fast": true,
+          "low": true,
+          "ms": 243,
+          "frames": 9,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a1",
+            "mot63s0a2",
+            "mot63s0a0"
+          ],
+          "expectedHit": 149.445,
+          "actualHit": 155.3,
+          "hitOffset": 5.855,
+          "soundOffset": -0.1,
+          "renderOffset": 5.155,
+          "baseLatency": 40,
+          "soundMs": 333,
+          "peak": 0.636,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 50,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "留爪",
+          "caster": 0,
+          "actor": 0,
+          "fast": true,
+          "low": true,
+          "ms": 224,
+          "frames": 8,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0p1",
+            "mot00s0a2",
+            "mot00s0a1",
+            "mot00s0a0"
+          ],
+          "expectedHit": 109.76,
+          "actualHit": 122.6,
+          "hitOffset": 12.84,
+          "soundOffset": 0,
+          "renderOffset": 6.94,
+          "baseLatency": 40,
+          "soundMs": 314,
+          "peak": 0.76,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 22,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "太初环",
+          "caster": 61,
+          "actor": 1,
+          "fast": true,
+          "low": true,
+          "ms": 445,
+          "frames": 14,
+          "keys": [
+            "mot61s0p0",
+            "mot61s0p1",
+            "mot61s0a0",
+            "mot61s0a1",
+            "mot61s0a2"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 261.9,
+          "hitOffset": 9.585,
+          "soundOffset": -0.2,
+          "renderOffset": 8.285,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.542,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 86,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "安魂铃",
+          "caster": 0,
+          "actor": 0,
+          "fast": true,
+          "low": false,
+          "ms": 265,
+          "frames": 9,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0p1",
+            "mot00s0a0",
+            "mot00s0a2",
+            "mot00s0a1"
+          ],
+          "expectedHit": 134.885,
+          "actualHit": 146.9,
+          "hitOffset": 12.015,
+          "soundOffset": -0.3,
+          "renderOffset": 7.115,
+          "baseLatency": 40,
+          "soundMs": 355,
+          "peak": 0.602,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 0,
+          "buff": 1,
+          "tip": "安魂已生效 · 落符率 36%",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 1,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 17,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a1",
+            "mot63s0a2"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 267.2,
+          "hitOffset": 14.885,
+          "soundOffset": 0,
+          "renderOffset": 11.885,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.585,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "安魂已生效 · 落符率 36%",
+          "healed": 0
+        },
+        {
+          "name": "藤刺",
+          "caster": 0,
+          "actor": 0,
+          "fast": true,
+          "low": false,
+          "ms": 215,
+          "frames": 8,
+          "keys": [
+            "mot00s0p0",
+            "mot00s0p1",
+            "mot00s0a0",
+            "mot00s0a2",
+            "mot00s0a1"
+          ],
+          "expectedHit": 105.35,
+          "actualHit": 111.8,
+          "hitOffset": 6.45,
+          "soundOffset": 0,
+          "renderOffset": 1.35,
+          "baseLatency": 40,
+          "soundMs": 305,
+          "peak": 0.925,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 60,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "天游",
+          "caster": 63,
+          "actor": 1,
+          "fast": true,
+          "low": false,
+          "ms": 445,
+          "frames": 16,
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1",
+            "mot63s0a0",
+            "mot63s0a1",
+            "mot63s0a2"
+          ],
+          "expectedHit": 252.315,
+          "actualHit": 261.1,
+          "hitOffset": 8.785,
+          "soundOffset": -0.2,
+          "renderOffset": 7.085,
+          "baseLatency": 40,
+          "soundMs": 535,
+          "peak": 0.585,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "留爪至少留一点气血，安魂铃可提高落符率",
+          "healed": 0
+        },
+        {
+          "name": "空桑回响",
+          "caster": 62,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 47,
+          "keys": [
+            "mot62s0p0",
+            "mot62s0p1",
+            "mot62s0a0",
+            "mot62s0a1",
+            "mot62s0a2",
+            "mot62s0w1"
+          ],
+          "expectedHit": 580.26,
+          "actualHit": 587.6,
+          "hitOffset": 7.34,
+          "soundOffset": 0,
+          "renderOffset": 5.14,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.94,
+          "rms": 0.122,
+          "soundState": "running",
+          "damage": 84,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "泪成珠",
+          "caster": 4,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 49,
+          "keys": [
+            "mot04s0p0",
+            "mot04s0p1",
+            "mot04s0a0",
+            "mot04s0a1",
+            "mot04s0a2"
+          ],
+          "expectedHit": 646.38,
+          "actualHit": 655.9,
+          "hitOffset": 9.52,
+          "soundOffset": -0.1,
+          "renderOffset": 7.52,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.847,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 54,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 43
+        },
+        {
+          "name": "翼雨破",
+          "caster": 50,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 1140,
+          "frames": 37,
+          "keys": [
+            "mot50s0p0",
+            "mot50s0p1",
+            "mot50s0a0",
+            "mot50s0a1",
+            "mot50s0a2",
+            "mot50s0w3"
+          ],
+          "expectedHit": 558.6,
+          "actualHit": 572.3,
+          "hitOffset": 13.7,
+          "soundOffset": -0.1,
+          "renderOffset": 12.4,
+          "baseLatency": 40,
+          "soundMs": 1460,
+          "peak": 0.66,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 76,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "麟角佑",
+          "caster": 48,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 26,
+          "keys": [
+            "mot48s0p0",
+            "mot48s0p1",
+            "mot48s0a0",
+            "mot48s0a1"
+          ],
+          "expectedHit": 394.45,
+          "actualHit": 400.5,
+          "hitOffset": 6.05,
+          "soundOffset": 0,
+          "renderOffset": 4.35,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.865,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 65,
+          "buff": 1,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "旱火",
+          "caster": 26,
+          "actor": 0,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 26,
+          "keys": [
+            "mot26s0p0",
+            "mot26s0p1",
+            "mot26s0a0",
+            "mot26s0a1"
+          ],
+          "expectedHit": 361.445,
+          "actualHit": 369,
+          "hitOffset": 7.555,
+          "soundOffset": -0.1,
+          "renderOffset": 6.355,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.94,
+          "rms": 0.123,
+          "soundState": "running",
+          "damage": 109,
+          "buff": 1.45,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        },
+        {
+          "name": "明珠照",
+          "caster": 1,
+          "actor": 1,
+          "fast": false,
+          "low": false,
+          "ms": 805,
+          "frames": 30,
+          "keys": [
+            "mot01s0p0",
+            "mot01s0p1",
+            "mot01s0a0",
+            "mot01s0a1"
+          ],
+          "expectedHit": 456.435,
+          "actualHit": 459.4,
+          "hitOffset": 2.965,
+          "soundOffset": -0.1,
+          "renderOffset": 1.365,
+          "baseLatency": 40,
+          "soundMs": 995.042,
+          "peak": 0.875,
+          "rms": 0.124,
+          "soundState": "running",
+          "damage": 48,
+          "buff": 0.73,
+          "tip": "先压低气血，再尝试落符",
+          "healed": 0
+        }
+      ],
+      "measurements": {
+        "hitOffset": [
+          2.965,
+          7.555,
+          21.155
+        ],
+        "renderOffset": [
+          1.35,
+          6.355,
+          16.855
+        ],
+        "soundOffset": [
+          -0.3,
+          -0.1,
+          0
+        ],
+        "frames": [
+          8,
+          26,
+          51
+        ],
+        "baseLatency": [
+          40,
+          40,
+          40
+        ]
+      },
+      "skipped": [],
+      "noWindup": [],
+      "noAttack": []
+    }
+  },
+  "visibility": {
+    "game": "5408e5f143fabb17",
+    "media": "26fdc116edef4015",
+    "css": "3142bb216fc0b907",
+    "results": [
+      {
+        "id": 1,
+        "name": "蚌精",
+        "trial": false,
+        "skill": "明珠照",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot01s0p0"
+      },
+      {
+        "id": 2,
+        "name": "旋龟",
+        "trial": false,
+        "skill": "旋甲击",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot02s0p0"
+      },
+      {
+        "id": 3,
+        "name": "灯花鬼",
+        "trial": false,
+        "skill": "燃芯",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot03s0p0"
+      },
+      {
+        "id": 4,
+        "name": "鲛人",
+        "trial": false,
+        "skill": "泪成珠",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot04s0p0"
+      },
+      {
+        "id": 5,
+        "name": "王六郎",
+        "trial": false,
+        "skill": "回潮",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot05s0p0"
+      },
+      {
+        "id": 6,
+        "name": "山魈",
+        "trial": false,
+        "skill": "垒石",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot06s0p0"
+      },
+      {
+        "id": 7,
+        "name": "迷谷",
+        "trial": false,
+        "skill": "迷花",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot07s0p0"
+      },
+      {
+        "id": 8,
+        "name": "乘黄",
+        "trial": false,
+        "skill": "驰风",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot08s0p0"
+      },
+      {
+        "id": 9,
+        "name": "青鸟",
+        "trial": false,
+        "skill": "传书",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot09s0p0"
+      },
+      {
+        "id": 10,
+        "name": "九尾狐",
+        "trial": false,
+        "skill": "青丘梦",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot10s0p0"
+      },
+      {
+        "id": 11,
+        "name": "火鼠",
+        "trial": false,
+        "skill": "赤砂滚",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot11s0p0"
+      },
+      {
+        "id": 12,
+        "name": "耳鼠",
+        "trial": false,
+        "skill": "飞叶斩",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot12s0p0"
+      },
+      {
+        "id": 13,
+        "name": "狰",
+        "trial": false,
+        "skill": "五尾鸣",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot13s0p0"
+      },
+      {
+        "id": 14,
+        "name": "獬豸",
+        "trial": false,
+        "skill": "独角裁",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot14s0p0"
+      },
+      {
+        "id": 15,
+        "name": "毕方",
+        "trial": false,
+        "skill": "赤羽烽",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot15s0p0"
+      },
+      {
+        "id": 16,
+        "name": "文鳐鱼",
+        "trial": false,
+        "skill": "凌波",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot16s0p0"
+      },
+      {
+        "id": 17,
+        "name": "蛊雕",
+        "trial": false,
+        "skill": "哀鸣",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot17s0p0"
+      },
+      {
+        "id": 18,
+        "name": "鹿蜀",
+        "trial": false,
+        "skill": "白首谣",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot18s0p0"
+      },
+      {
+        "id": 19,
+        "name": "横公鱼",
+        "trial": false,
+        "skill": "赤鳞盾",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot19s0p0"
+      },
+      {
+        "id": 20,
+        "name": "蜃龙",
+        "trial": false,
+        "skill": "千帆幻",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot20s0p0"
+      },
+      {
+        "id": 21,
+        "name": "沙鬼",
+        "trial": false,
+        "skill": "飞沙",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot21s0p0"
+      },
+      {
+        "id": 22,
+        "name": "鸣蛇",
+        "trial": false,
+        "skill": "磬音",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot22s0p0"
+      },
+      {
+        "id": 23,
+        "name": "当康",
+        "trial": false,
+        "skill": "丰年",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot23s0p0"
+      },
+      {
+        "id": 24,
+        "name": "驳",
+        "trial": false,
+        "skill": "裂石",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot24s0p0"
+      },
+      {
+        "id": 25,
+        "name": "穷奇",
+        "trial": false,
+        "skill": "逆风刃",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot25s0p0"
+      },
+      {
+        "id": 26,
+        "name": "肥遗",
+        "trial": false,
+        "skill": "旱火",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot26s0p0"
+      },
+      {
+        "id": 27,
+        "name": "溪鬼",
+        "trial": false,
+        "skill": "雨帘",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot27s0p0"
+      },
+      {
+        "id": 28,
+        "name": "夔牛",
+        "trial": false,
+        "skill": "雷鼓",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot28s0p0"
+      },
+      {
+        "id": 29,
+        "name": "巴蛇",
+        "trial": false,
+        "skill": "吞象",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot29s0p0"
+      },
+      {
+        "id": 30,
+        "name": "雷公",
+        "trial": false,
+        "skill": "震山雷",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot30s0p0"
+      },
+      {
+        "id": 31,
+        "name": "纸人",
+        "trial": false,
+        "skill": "剪影",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot31s0p0"
+      },
+      {
+        "id": 32,
+        "name": "画皮",
+        "trial": false,
+        "skill": "借容",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot32s0p0"
+      },
+      {
+        "id": 33,
+        "name": "鬼车",
+        "trial": false,
+        "skill": "九首焰",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot33s0p0"
+      },
+      {
+        "id": 34,
+        "name": "无常",
+        "trial": false,
+        "skill": "勾魂",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot34s0p0"
+      },
+      {
+        "id": 35,
+        "name": "夜叉",
+        "trial": false,
+        "skill": "巡夜戟",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot35s0p0"
+      },
+      {
+        "id": 36,
+        "name": "玉兔",
+        "trial": false,
+        "skill": "捣药",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot36s0p0"
+      },
+      {
+        "id": 37,
+        "name": "雪女",
+        "trial": false,
+        "skill": "凝霜",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot37s0p0"
+      },
+      {
+        "id": 38,
+        "name": "白泽",
+        "trial": false,
+        "skill": "万灵图",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot38s0p0"
+      },
+      {
+        "id": 39,
+        "name": "天狗",
+        "trial": false,
+        "skill": "食月",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot39s0p0"
+      },
+      {
+        "id": 40,
+        "name": "玄武",
+        "trial": false,
+        "skill": "北冥潮",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot40s0p0"
+      },
+      {
+        "id": 41,
+        "name": "祸斗",
+        "trial": false,
+        "skill": "吞焰",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot41s0p0"
+      },
+      {
+        "id": 42,
+        "name": "猰貐",
+        "trial": false,
+        "skill": "裂地",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot42s0p0"
+      },
+      {
+        "id": 43,
+        "name": "朱厌",
+        "trial": false,
+        "skill": "兵燹",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot43s0p0"
+      },
+      {
+        "id": 44,
+        "name": "火鸦",
+        "trial": false,
+        "skill": "金乌坠",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot44s0p0"
+      },
+      {
+        "id": 45,
+        "name": "烛龙",
+        "trial": false,
+        "skill": "开天",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot45s0p0"
+      },
+      {
+        "id": 46,
+        "name": "夫诸",
+        "trial": false,
+        "skill": "四角泽",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot46s0p0"
+      },
+      {
+        "id": 47,
+        "name": "英招",
+        "trial": false,
+        "skill": "游圃",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot47s0p0"
+      },
+      {
+        "id": 48,
+        "name": "麒麟",
+        "trial": false,
+        "skill": "麟角佑",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot48s0p0"
+      },
+      {
+        "id": 49,
+        "name": "凤凰",
+        "trial": false,
+        "skill": "涅槃炎",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot49s0p0"
+      },
+      {
+        "id": 50,
+        "name": "应龙",
+        "trial": false,
+        "skill": "翼雨破",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot50s0p0"
+      },
+      {
+        "id": 51,
+        "name": "河伯",
+        "trial": false,
+        "skill": "漩涡印",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot51s0p0"
+      },
+      {
+        "id": 52,
+        "name": "白猿",
+        "trial": false,
+        "skill": "松间月",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot52s0p0"
+      },
+      {
+        "id": 53,
+        "name": "精卫",
+        "trial": false,
+        "skill": "填海石",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot53s0p0"
+      },
+      {
+        "id": 54,
+        "name": "相柳",
+        "trial": false,
+        "skill": "九川缚",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot54s0p0"
+      },
+      {
+        "id": 55,
+        "name": "陆吾",
+        "trial": false,
+        "skill": "开明镇",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot55s0p0"
+      },
+      {
+        "id": 56,
+        "name": "风伯",
+        "trial": false,
+        "skill": "卷云诀",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot56s0p0"
+      },
+      {
+        "id": 57,
+        "name": "年兽",
+        "trial": false,
+        "skill": "爆竹响",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot57s0p0"
+      },
+      {
+        "id": 58,
+        "name": "月蟾",
+        "trial": false,
+        "skill": "桂子露",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot58s0p0"
+      },
+      {
+        "id": 59,
+        "name": "三足乌",
+        "trial": false,
+        "skill": "日轮斩",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot59s0p0"
+      },
+      {
+        "id": 60,
+        "name": "鲲鹏",
+        "trial": false,
+        "skill": "垂天翼",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot60s0p0"
+      },
+      {
+        "id": 61,
+        "name": "无相灵",
+        "trial": false,
+        "skill": "太初环",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot61s0p0"
+      },
+      {
+        "id": 62,
+        "name": "空桑客",
+        "trial": false,
+        "skill": "空桑回响",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot62s0p0"
+      },
+      {
+        "id": 63,
+        "name": "太虚鲸",
+        "trial": false,
+        "skill": "天游",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot63s0p0"
+      },
+      {
+        "id": 10,
+        "name": "九尾狐",
+        "trial": true,
+        "skill": "青丘梦",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot10s0p0"
+      },
+      {
+        "id": 55,
+        "name": "陆吾",
+        "trial": true,
+        "skill": "开明镇",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot55s0p0"
+      },
+      {
+        "id": 60,
+        "name": "鲲鹏",
+        "trial": true,
+        "skill": "垂天翼",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot60s0p0"
+      },
+      {
+        "id": 45,
+        "name": "烛龙",
+        "trial": true,
+        "skill": "开天",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot45s0p0"
+      },
+      {
+        "id": 50,
+        "name": "应龙",
+        "trial": true,
+        "skill": "翼雨破",
+        "count": 31,
+        "max": 0,
+        "avg": 0,
+        "frac": 0.029411764705882353,
+        "key": "mot50s0p0"
+      }
+    ],
+    "errors": []
+  },
+  "inputs": {
+    "game": "5408e5f143fabb17",
+    "browser": "158.0.8127.89",
+    "errors": [],
+    "tests": [
+      {
+        "name": "新档默认设置",
+        "passed": true,
+        "audio": true,
+        "music": true,
+        "lessons": [
+          "travel",
+          "save"
+        ]
+      },
+      {
+        "name": "未结契宠物可进入演武台",
+        "passed": true,
+        "notes": [
+          "dex"
+        ],
+        "basis": [
+          "pet",
+          "lotus",
+          "stone",
+          "neutral"
+        ],
+        "began": [],
+        "subtitle": "演武台　·　太虚鲸 · 待结契 · 初遇试演\n天游\n无相\n\n获得最大气血 18% 的护盾\n\n正常速度\n再看一次\n返回",
+        "tip": "选择招式试演\n已暂时停下背景乐，可单独试听招式　·　不消耗道具或改变星级\n试演外形\n初遇\n一星\n二星\n三星\n无相\n素光\n1 级\n无相\n天游\n专属\n无\n留爪\n1 级\n无\n安魂铃\n1 级\n无\n避凶\n1 级\n无相\n映月\n4 级\n无\n回春\n6 级\n",
+        "count": 13
+      },
+      {
+        "name": "太虚鲸四阶预览均调用对应动作帧，未写入未结契宠物",
+        "passed": true,
+        "forms": [
+          {
+            "id": 63,
+            "title": "天游",
+            "actual": null,
+            "shown": 1,
+            "requested": 1,
+            "selected": "一星",
+            "keys": [
+              "mot63s1w1",
+              "mot63s1p0",
+              "mot63s1p1"
+            ]
+          },
+          {
+            "id": 63,
+            "title": "天游",
+            "actual": null,
+            "shown": 2,
+            "requested": 2,
+            "selected": "二星",
+            "keys": [
+              "mot63s2w3",
+              "mot63s2p0",
+              "mot63s2p1"
+            ]
+          },
+          {
+            "id": 63,
+            "title": "天游",
+            "actual": null,
+            "shown": 3,
+            "requested": 3,
+            "selected": "三星",
+            "keys": [
+              "mot63s3w5",
+              "mot63s3p0",
+              "mot63s3p1"
+            ]
+          },
+          {
+            "id": 63,
+            "title": "天游",
+            "actual": null,
+            "shown": 0,
+            "requested": 0,
+            "selected": "初遇",
+            "keys": [
+              "mot63s0p0",
+              "mot63s0p1"
+            ]
+          },
+          {
+            "id": 63,
+            "title": "天游",
+            "actual": null,
+            "shown": 3,
+            "requested": 3,
+            "selected": "三星",
+            "keys": [
+              "mot63s3p0"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "慢放和换招后仍为预览形态",
+        "passed": true,
+        "star": 3,
+        "shown": 3,
+        "slow": true,
+        "actual": null
+      },
+      {
+        "name": "切换或退出演武时不叠加旧招式",
+        "passed": true,
+        "count": 20,
+        "ended": 20,
+        "overlap": 0,
+        "active": 0
+      },
+      {
+        "name": "退出试演后保留完整队伍、物品及见闻",
+        "passed": true
+      },
+      {
+        "name": "背景乐关闭时技能照常播放",
+        "passed": true
+      },
+      {
+        "name": "已结契讙试演三星时保留本体星级",
+        "passed": true,
+        "owned": {
+          "id": 0,
+          "title": "百声啸",
+          "actual": 0,
+          "shown": 3,
+          "requested": 3,
+          "selected": "三星",
+          "keys": [
+            "mot00s3p0",
+            "mot00s3p1"
+          ]
+        }
+      },
+      {
+        "name": "声音总开关闭后没有启动技能音源",
+        "passed": true
+      },
+      {
+        "name": "从标题静音后继续游戏不会突然恢复声音",
+        "passed": true,
+        "mutedHome": false,
+        "loaded": false
+      },
+      {
+        "name": "双击和右键不会在回合内多结算",
+        "passed": true,
+        "turn": 2,
+        "after": 2
+      },
+      {
+        "name": "全挡只显示减盾",
+        "passed": true,
+        "tip": "盾 −73",
+        "mark": {
+          "absorb": 73,
+          "damage": 0,
+          "shield": "盾 −73",
+          "hp": null
+        },
+        "status": "留爪至少留一点气血，安魂铃可提高落符率",
+        "rate": 15,
+        "soothe": 0
+      },
+      {
+        "name": "破盾同时展示盾和气血变化",
+        "passed": true,
+        "tip": "盾 −3　气血 −70",
+        "mark": {
+          "absorb": 3,
+          "damage": 70,
+          "shield": "盾 −3",
+          "hp": "−70"
+        },
+        "status": "留爪至少留一点气血，安魂铃可提高落符率",
+        "rate": 30,
+        "soothe": 0
+      },
+      {
+        "name": "安魂状态随落符率显示",
+        "passed": true,
+        "mark": {
+          "absorb": 0,
+          "damage": 0,
+          "shield": null,
+          "hp": null
+        },
+        "status": "安魂已生效 · 落符率 45%",
+        "rate": 45,
+        "soothe": 30
+      },
+      {
+        "name": "试听鼓谱可打断、退出后停播",
+        "passed": true,
+        "beats": 18,
+        "pending": 0,
+        "remainingSeconds": 0
+      }
+    ],
+    "findings": []
+  },
+  "listen-test": {
+    "browser": "158.0.8127.89",
+    "count": 91,
+    "tabs": [
+      64,
+      27,
+      33,
+      6,
+      91
+    ],
+    "tests": [
+      91,
+      91,
+      91
+    ],
+    "mobile": [
+      [
+        1440,
+        0
+      ],
+      [
+        1170,
+        0
+      ],
+      [
+        1080,
+        0
+      ],
+      [
+        960,
+        0
+      ],
+      [
+        880,
+        0
+      ],
+      [
+        768,
+        0
+      ],
+      [
+        684,
+        0
+      ],
+      [
+        570,
+        0
+      ],
+      [
+        430,
+        0
+      ],
+      [
+        393,
+        0
+      ],
+      [
+        360,
+        0
+      ]
+    ],
+    "errors": []
+  }
+}

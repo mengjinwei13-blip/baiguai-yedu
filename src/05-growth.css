@@ -1,0 +1,38 @@
+.invitation{display:grid;grid-template-columns:34% 66%;gap:0;align-items:center}
+.keeperStamp{height:414px;display:grid;place-items:center;position:relative}
+.keeperStamp:before{content:'';position:absolute;border-radius:50%;border:2px solid #99774080;background:radial-gradient(circle,#e9b95e99,#ab402826);width:296px;height:296px;outline:2px dashed #99663499;outline-offset:6px}
+.keeperStamp img{position:relative;width:100%;height:408px;filter:drop-shadow(0 8px 7px #48210b3d)}
+.keeperSays{font:25px/1.5 var(--brush);min-height:83px;color:#56291c}
+.relayTeam,.forms{display:flex;align-items:center;justify-content:space-evenly;gap:13px}
+.relayTeam article,.forms article{padding:11px 4px;border:1px solid #85623164;border-radius:5px;display:flex;align-items:center;flex-direction:column;gap:4px;flex:1;background:#cd9d5b14}
+.relayTeam img{width:186px;height:125px;filter:drop-shadow(0 4px 6px #65411655)}
+.relayTeam strong{font:26px var(--brush);display:flex;align-items:center;gap:8px}
+.relayTeam article.active,.forms .now{background:#7abc9a2e;border:2px solid #297263aa}
+.relayTeam .out{opacity:.64;filter:grayscale(.86)}
+.relayTeam .bar{height:7px;width:90%}
+.keeperRules{min-height:60px;margin-top:11px;color:#863123;font-size:18px}
+.keeperPanel .row{margin-top:9px}
+.enemyTeam{display:grid;place-items:center;background:linear-gradient(137deg,#652623,#371720);border:1px solid #db9960;border-radius:6px;color:#ffdf92}
+.enemyTeam b{font:22px var(--brush)}
+.enemyTeam span{display:flex;height:57px;gap:9px}
+.enemyTeam img{width:51px;height:51px;border-radius:50%;border:1px solid #ebc2828f;background:#260e1644}
+.enemyTeam img.active{border:2px solid #ffe4a8;background:#eaa54933;box-shadow:0 0 8px #ffb73870}
+.enemyTeam .out{filter:grayscale(1);opacity:.5}
+.battleInfo b{line-height:1.42}
+.el{white-space:nowrap}
+.el[style*="--el"]:has(+b){flex-shrink:0}
+.formPreview{position:relative;width:100%;height:100%;display:grid;place-items:center}
+.formPreview small{position:absolute;bottom:5px;right:-26px;font-size:16px;background:#0e3937e8;color:#ffedbd;padding:4px 10px;border-radius:4px}
+.forms article{padding:26px 0 22px;gap:8px}
+.forms .medal{width:239px;height:231px}
+.forms .medal:before{width:193px;height:193px}
+.forms img{width:226px;height:216px}
+.forms strong{font:30px var(--brush)}
+.forms small{font-size:17px}
+.forms.ascending .medal{width:365px;height:311px}
+.forms.ascending img{width:342px;height:294px;max-height:294px}
+.ascending .now img{animation:become 1.35s ease-out both}
+.ascending .now .medal:before{animation:starPulse 1.4s ease-out both}
+@keyframes become{0%{opacity:.05;transform:scale(.57) translateY(48px);filter:brightness(3)}60%{opacity:1;transform:scale(1.07) translateY(-4px);filter:brightness(1.25)}100%{transform:scale(1)}}
+@keyframes starPulse{0%{transform:rotate(-120deg) scale(.5);box-shadow:0 0 88px 47px #ffe69a}85%{box-shadow:0 0 24px 22px #ffe69a}100%{transform:rotate(0deg) scale(1.25)}}
+

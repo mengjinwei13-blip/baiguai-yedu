@@ -1,0 +1,161 @@
+{
+  "assets": {
+    "ui.css": "3142bb216fc0b907372c8f0744a33681c3b8db69a91efc0f218daaad5dd91ec8",
+    "play.js": "904b45eb778e43269edf868a49d41b25a46a3460a10bc09156d7dc70894c07ca",
+    "media.js": "26fdc116edef4015195ff8ff6531e64a507d2859a95ec85553b7945afd3ce3a3"
+  },
+  "clips": [
+    {
+      "start": 0,
+      "ms": 575,
+      "place": "落灯渡",
+      "pet": "讙",
+      "star": 0,
+      "move": "留爪",
+      "slow": false,
+      "beat": 0.6484166666666666,
+      "frames": 43
+    },
+    {
+      "start": 1.4333333333333333,
+      "ms": 680,
+      "place": "落灯渡",
+      "pet": "讙",
+      "star": 0,
+      "move": "安魂铃",
+      "slow": false,
+      "beat": 2.14612,
+      "frames": 46
+    },
+    {
+      "start": 2.966666666666667,
+      "ms": 1610,
+      "place": "落灯渡",
+      "pet": "讙",
+      "star": 3,
+      "move": "百声啸",
+      "slow": true,
+      "beat": 4.152823333333334,
+      "frames": 74
+    },
+    {
+      "start": 5.433333333333334,
+      "ms": 2280,
+      "place": "落灯渡",
+      "pet": "鲛人",
+      "star": 0,
+      "move": "泪成珠",
+      "slow": true,
+      "beat": 7.09276,
+      "frames": 94
+    },
+    {
+      "start": 8.566666666666666,
+      "ms": 2280,
+      "place": "沉灯栈",
+      "pet": "河伯",
+      "star": 3,
+      "move": "漩涡印",
+      "slow": true,
+      "beat": 10.093853333333334,
+      "frames": 94
+    },
+    {
+      "start": 11.7,
+      "ms": 1140,
+      "place": "回声林",
+      "pet": "九尾狐",
+      "star": 2,
+      "move": "青丘梦",
+      "slow": false,
+      "beat": 12.646926666666666,
+      "frames": 60
+    },
+    {
+      "start": 13.7,
+      "ms": 2280,
+      "place": "赤熔渊",
+      "pet": "烛龙",
+      "star": 3,
+      "move": "开天",
+      "slow": true,
+      "beat": 15.468866666666667,
+      "frames": 94
+    },
+    {
+      "start": 16.833333333333332,
+      "ms": 2280,
+      "place": "云中阙",
+      "pet": "应龙",
+      "star": 3,
+      "move": "翼雨破",
+      "slow": true,
+      "beat": 18.3172,
+      "frames": 94
+    },
+    {
+      "start": 19.966666666666665,
+      "ms": 2280,
+      "place": "沉灯栈",
+      "pet": "无相灵",
+      "star": 0,
+      "move": "太初环",
+      "slow": true,
+      "beat": 21.626093333333333,
+      "frames": 94
+    },
+    {
+      "start": 23.1,
+      "ms": 2280,
+      "place": "残垣宫",
+      "pet": "空桑客",
+      "star": 1,
+      "move": "空桑回响",
+      "slow": true,
+      "beat": 24.627186666666667,
+      "frames": 94
+    },
+    {
+      "start": 26.233333333333334,
+      "ms": 1894,
+      "place": "北冥隙",
+      "pet": "太虚鲸",
+      "star": 0,
+      "move": "空明",
+      "slow": true,
+      "beat": 27.613290000000003,
+      "frames": 82
+    },
+    {
+      "start": 28.966666666666665,
+      "ms": 2280,
+      "place": "北冥隙",
+      "pet": "太虚鲸",
+      "star": 3,
+      "move": "天游",
+      "slow": true,
+      "beat": 30.626093333333333,
+      "frames": 94
+    }
+  ],
+  "fps": 30,
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 1440,
+      "height": 810,
+      "duration": "32.100000",
+      "nb_frames": "963",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "duration": "32.100000",
+      "nb_frames": "1506"
+    }
+  ],
+  "hash": "096699300e8fc8ab18ba77f433ea679cf721b82f61d5f684c06e22372304de3d",
+  "bytes": 41475025
+}

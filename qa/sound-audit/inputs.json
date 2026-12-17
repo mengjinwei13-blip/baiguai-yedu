@@ -1,0 +1,207 @@
+{
+  "game": "5408e5f143fabb17",
+  "browser": "158.0.8127.89",
+  "errors": [],
+  "tests": [
+    {
+      "name": "新档默认设置",
+      "passed": true,
+      "audio": true,
+      "music": true,
+      "lessons": [
+        "travel",
+        "save"
+      ]
+    },
+    {
+      "name": "未结契宠物可进入演武台",
+      "passed": true,
+      "notes": [
+        "dex"
+      ],
+      "basis": [
+        "pet",
+        "lotus",
+        "stone",
+        "neutral"
+      ],
+      "began": [],
+      "subtitle": "演武台　·　太虚鲸 · 待结契 · 初遇试演\n天游\n无相\n\n获得最大气血 18% 的护盾\n\n正常速度\n再看一次\n返回",
+      "tip": "选择招式试演\n已暂时停下背景乐，可单独试听招式　·　不消耗道具或改变星级\n试演外形\n初遇\n一星\n二星\n三星\n无相\n素光\n1 级\n无相\n天游\n专属\n无\n留爪\n1 级\n无\n安魂铃\n1 级\n无\n避凶\n1 级\n无相\n映月\n4 级\n无\n回春\n6 级\n",
+      "count": 13
+    },
+    {
+      "name": "太虚鲸四阶预览均调用对应动作帧，未写入未结契宠物",
+      "passed": true,
+      "forms": [
+        {
+          "id": 63,
+          "title": "天游",
+          "actual": null,
+          "shown": 1,
+          "requested": 1,
+          "selected": "一星",
+          "keys": [
+            "mot63s1w1",
+            "mot63s1p0",
+            "mot63s1p1"
+          ]
+        },
+        {
+          "id": 63,
+          "title": "天游",
+          "actual": null,
+          "shown": 2,
+          "requested": 2,
+          "selected": "二星",
+          "keys": [
+            "mot63s2w3",
+            "mot63s2p0",
+            "mot63s2p1"
+          ]
+        },
+        {
+          "id": 63,
+          "title": "天游",
+          "actual": null,
+          "shown": 3,
+          "requested": 3,
+          "selected": "三星",
+          "keys": [
+            "mot63s3w5",
+            "mot63s3p0",
+            "mot63s3p1"
+          ]
+        },
+        {
+          "id": 63,
+          "title": "天游",
+          "actual": null,
+          "shown": 0,
+          "requested": 0,
+          "selected": "初遇",
+          "keys": [
+            "mot63s0p0",
+            "mot63s0p1"
+          ]
+        },
+        {
+          "id": 63,
+          "title": "天游",
+          "actual": null,
+          "shown": 3,
+          "requested": 3,
+          "selected": "三星",
+          "keys": [
+            "mot63s3p0"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "慢放和换招后仍为预览形态",
+      "passed": true,
+      "star": 3,
+      "shown": 3,
+      "slow": true,
+      "actual": null
+    },
+    {
+      "name": "切换或退出演武时不叠加旧招式",
+      "passed": true,
+      "count": 20,
+      "ended": 20,
+      "overlap": 0,
+      "active": 0
+    },
+    {
+      "name": "退出试演后保留完整队伍、物品及见闻",
+      "passed": true
+    },
+    {
+      "name": "背景乐关闭时技能照常播放",
+      "passed": true
+    },
+    {
+      "name": "已结契讙试演三星时保留本体星级",
+      "passed": true,
+      "owned": {
+        "id": 0,
+        "title": "百声啸",
+        "actual": 0,
+        "shown": 3,
+        "requested": 3,
+        "selected": "三星",
+        "keys": [
+          "mot00s3p0",
+          "mot00s3p1"
+        ]
+      }
+    },
+    {
+      "name": "声音总开关闭后没有启动技能音源",
+      "passed": true
+    },
+    {
+      "name": "从标题静音后继续游戏不会突然恢复声音",
+      "passed": true,
+      "mutedHome": false,
+      "loaded": false
+    },
+    {
+      "name": "双击和右键不会在回合内多结算",
+      "passed": true,
+      "turn": 2,
+      "after": 2
+    },
+    {
+      "name": "全挡只显示减盾",
+      "passed": true,
+      "tip": "盾 −73",
+      "mark": {
+        "absorb": 73,
+        "damage": 0,
+        "shield": "盾 −73",
+        "hp": null
+      },
+      "status": "留爪至少留一点气血，安魂铃可提高落符率",
+      "rate": 15,
+      "soothe": 0
+    },
+    {
+      "name": "破盾同时展示盾和气血变化",
+      "passed": true,
+      "tip": "盾 −3　气血 −70",
+      "mark": {
+        "absorb": 3,
+        "damage": 70,
+        "shield": "盾 −3",
+        "hp": "−70"
+      },
+      "status": "留爪至少留一点气血，安魂铃可提高落符率",
+      "rate": 30,
+      "soothe": 0
+    },
+    {
+      "name": "安魂状态随落符率显示",
+      "passed": true,
+      "mark": {
+        "absorb": 0,
+        "damage": 0,
+        "shield": null,
+        "hp": null
+      },
+      "status": "安魂已生效 · 落符率 45%",
+      "rate": 45,
+      "soothe": 30
+    },
+    {
+      "name": "试听鼓谱可打断、退出后停播",
+      "passed": true,
+      "beats": 18,
+      "pending": 0,
+      "remainingSeconds": 0
+    }
+  ],
+  "findings": []
+}

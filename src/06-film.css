@@ -1,0 +1,25 @@
+.cinema #labels,.cinema #hud,.cinema #notice{visibility:hidden}
+#panel.show.film{align-items:end;backdrop-filter:none;background:linear-gradient(#011323bc,transparent 26%,transparent 58%,#011521cc 82%,#02141c);cursor:pointer}
+.caption{position:absolute;left:64px;right:64px;top:36px;display:flex;align-items:start;justify-content:space-between;letter-spacing:3px;text-shadow:0 2px 5px #072634}
+.caption h2{font:52px var(--brush);letter-spacing:6px;color:var(--cream);margin-top:10px}
+.caption small{font-size:18px;color:#ffe4b0;padding:6px 0;border-bottom:1px solid #e3b76a85}
+.film .glass{justify-content:center;gap:9px;padding:6px 20px;color:#ffdfad;border-radius:3px;background:#092331a3}
+.storyText{display:flex;width:100%;height:237px;align-items:center;gap:37px;padding:12px 109px 16px 91px;border-top:2px solid #d1a65e88;position:relative;background:linear-gradient(99deg,#031d29ec,#041522fc)}
+.speaker{display:grid;place-items:center;width:212px;height:194px;position:relative}
+.speaker:before{content:'';position:absolute;border-radius:50%;border:1px solid #ffdc8a77;outline:1px dashed #d9b06180;outline-offset:7px;width:163px;height:163px;background:radial-gradient(circle,#ecb45f40,transparent)}
+.speaker img{position:relative;width:211px;height:218px;filter:drop-shadow(0 5px 6px #001121ab);margin-top:-22px;animation:floatIn .29s ease-out}
+.scripted{flex:1}
+.storyText h2{font:34px var(--brush);color:#ffd087}
+.storyText p{font:24px/1.73 'Microsoft YaHei UI',sans-serif;min-height:86px;color:#fff1d2;margin:6px 0 8px;animation:floatIn .23s ease-out}
+.chapterSteps{display:flex;align-items:center;justify-content:space-between}
+.chapterSteps span{display:flex;gap:12px}
+.chapterSteps i{width:8px;height:8px;transform:rotate(45deg);border:1px solid #edd299}
+.chapterSteps .lit{background:#ffe1a3}
+@keyframes floatIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.theatre{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px;margin-top:23px}
+.theatre article{display:flex;align-items:center;justify-content:space-between;padding:12px 15px 12px 24px;border:1px solid #8d623d63;background:#a9794611}
+.theatre strong{font:26px var(--brush);color:var(--red)}
+.memoryBtn{color:#145d56;font-size:17px;background:#267e6813;padding:6px 11px}
+.memoryBtn svg{margin-right:4px}
+.memoryBtn:hover:not(:disabled){background:#1a514c;color:#ffebbd;filter:none}
+.memoryBtn:disabled{color:#694a2a;background:#6a431b0a}

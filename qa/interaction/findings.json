@@ -1,0 +1,78 @@
+{
+  "log": [
+    [
+      "OK",
+      "new, NPC, right-click, bag, toggle and manual save"
+    ],
+    [
+      "OK",
+      "battle right click, return, victory"
+    ],
+    [
+      "OK",
+      "rest, controlled capture, formation"
+    ],
+    [
+      "OK",
+      "download, reload and reimport"
+    ],
+    [
+      "OK",
+      "withdraw/reload mid-battle/backup"
+    ],
+    [
+      "OK",
+      "quest delivery and reset"
+    ],
+    [
+      "OK",
+      "shrine wrong order retry and clear"
+    ],
+    [
+      "OK",
+      "loss reload"
+    ],
+    [
+      "OK",
+      "forced swap, right-click, retreat"
+    ],
+    [
+      "OK",
+      "formation and initial party consistency"
+    ],
+    [
+      "OK",
+      "peaceful branch and rematch"
+    ],
+    [
+      "OK",
+      "ending and postgame"
+    ],
+    [
+      "OK",
+      "navigation loop team & dex"
+    ],
+    [
+      "OK",
+      "travel lock and mouse-only inspection"
+    ],
+    [
+      "OK",
+      "ability loadout and price validation"
+    ],
+    [
+      "OK",
+      "bad import and cancel overwrite"
+    ],
+    [
+      "OK",
+      "side path, reloaded shrine, hidden spirit, opposite exit"
+    ],
+    [
+      "OK",
+      "finish modal survives reload and can be replayed"
+    ]
+  ],
+  "failures": [],
+  "errors": []
+}

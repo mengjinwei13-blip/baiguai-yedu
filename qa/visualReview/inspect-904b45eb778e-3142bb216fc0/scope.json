@@ -1,0 +1,231 @@
+{
+  "hashes": {
+    "play.js": "904b45eb778e",
+    "ui.css": "3142bb216fc0",
+    "media.js": "26fdc116edef"
+  },
+  "chrome": "158.0.8127.89",
+  "errors": [],
+  "layout": [
+    {
+      "width": 960,
+      "height": 540,
+      "checks": 1479,
+      "buttons": 12269,
+      "active": 10977,
+      "errors": [],
+      "warnings": [],
+      "wrapped": [],
+      "badgeChecked": 128,
+      "stage": [
+        0,
+        0,
+        960,
+        540
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "checks": 1479,
+      "buttons": 12269,
+      "active": 11068,
+      "errors": [],
+      "warnings": [],
+      "wrapped": [],
+      "badgeChecked": 128,
+      "stage": [
+        0,
+        0,
+        1280,
+        720
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 820,
+      "checks": 1479,
+      "buttons": 12269,
+      "active": 11068,
+      "errors": [],
+      "warnings": [],
+      "wrapped": [],
+      "badgeChecked": 128,
+      "stage": [
+        231.11114501953125,
+        0,
+        1457.77783203125,
+        820
+      ]
+    }
+  ],
+  "captures": [
+    "guide",
+    "handbook-all",
+    "hero-primer",
+    "settings",
+    "full-dex",
+    "filtered",
+    "reading",
+    "companion",
+    "map",
+    "neutral-map",
+    "tasks",
+    "history",
+    "all-memory",
+    "secret-page",
+    "found",
+    "pickups",
+    "journal",
+    "change-kit",
+    "star",
+    "river",
+    "crown",
+    "first-read",
+    "listen",
+    "long-spell",
+    "status",
+    "swap",
+    "task0",
+    "completed0",
+    "task1",
+    "completed1",
+    "task2",
+    "completed2",
+    "task3",
+    "completed3",
+    "task4",
+    "completed4",
+    "task5",
+    "completed5",
+    "task6",
+    "completed6",
+    "task7",
+    "completed7",
+    "task8",
+    "completed8",
+    "task9",
+    "completed9"
+  ],
+  "tasks": [
+    {
+      "z": 0,
+      "name": "落灯渡",
+      "steps": [
+        0,
+        2
+      ],
+      "hint": "aidTap:0"
+    },
+    {
+      "z": 1,
+      "name": "回声林",
+      "steps": [
+        1,
+        2,
+        3,
+        2,
+        6,
+        10,
+        11
+      ],
+      "hint": "aidTap:1"
+    },
+    {
+      "z": 2,
+      "name": "古烽台",
+      "steps": [
+        0,
+        3
+      ],
+      "hint": "aidTap:0"
+    },
+    {
+      "z": 3,
+      "name": "芦花洲",
+      "steps": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "hint": "aidTap:0"
+    },
+    {
+      "z": 4,
+      "name": "鸣沙关",
+      "steps": [
+        0,
+        3,
+        1,
+        5,
+        2,
+        4
+      ],
+      "hint": "aidTap:0"
+    },
+    {
+      "z": 5,
+      "name": "铜雨寨",
+      "steps": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      "hint": "aidTap:0"
+    },
+    {
+      "z": 6,
+      "name": "不夜坊",
+      "steps": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "hint": "aidTap:0"
+    },
+    {
+      "z": 7,
+      "name": "霜华岭",
+      "steps": [
+        1,
+        3,
+        4,
+        3,
+        1,
+        3
+      ],
+      "hint": "aidTap:1"
+    },
+    {
+      "z": 8,
+      "name": "赤熔渊",
+      "steps": [
+        0,
+        0,
+        1
+      ],
+      "hint": "aidTap:0"
+    },
+    {
+      "z": 9,
+      "name": "云中阙",
+      "steps": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "hint": "aidTap:1"
+    }
+  ]
+}

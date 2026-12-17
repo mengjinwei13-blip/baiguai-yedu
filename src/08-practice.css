@@ -1,0 +1,35 @@
+.folioB .row .btn{padding:7px 15px}
+#panel.show.rehearsal{display:flex;align-items:end;backdrop-filter:none;background:linear-gradient(#031826d1,transparent 30%,transparent 63%,#051825bc)}
+.rehearsalTop{position:absolute;top:36px;left:46px;right:46px;display:flex;align-items:start;justify-content:space-between;text-shadow:0 2px 4px #032337}
+.rehearsalTop>div:first-child{padding:14px 25px 16px;border-left:4px solid #ecbe6a;background:linear-gradient(110deg,#031e2fdb,#082335c1);min-width:408px}
+.rehearsalTop h2{font:46px var(--brush);color:var(--gold);display:flex;align-items:center;gap:18px}
+.rehearsalTop p{font-size:17px;margin-top:7px}
+.studyControls{display:flex;gap:10px}
+.studyControls .glass{padding:10px 18px;gap:8px}
+.demoMoves{width:100%;border-top:1px solid #cbb273aa;padding:15px 28px 28px;background:linear-gradient(#021825f5,#011625)}
+.demoMoves>div{display:flex;align-items:center;gap:24px;margin-left:7px}
+.demoMoves strong{font:25px var(--brush);color:var(--gold)}
+.demoMoves small{font-size:16px;color:#b4ddcf}
+.demoMoves section{display:grid;gap:7px;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(2,49px);margin-top:12px}
+.demoMove{border:1px solid #cba6586e;border-radius:5px;background:#0d313b;display:flex;align-items:center;gap:9px;justify-content:center}
+.demoMove b{font:23px var(--brush)}
+.demoMove small{font-size:14px}
+.demoMove.playing,.demoMove:hover{background:#6d2c1e;border-color:#fcc675}
+.demoMove.playing small{color:#ffe0a0}
+.rehearsalTop .el{font-size:29px;width:41px;height:41px}
+.rehearsalTop .wuxiang{width:73px}
+
+
+.demoMove b,.demoMove small,.energy>i,.energy small{white-space:nowrap}
+.demoMove:has(.wuxiang){gap:6px}
+.demoMove:has(.wuxiang) b{font-size:20px}
+.energy:has(>i+i+i){gap:5px}
+.energy:has(>i+i+i)>i,.energy:has(>i+i+i) small{font-size:14px}
+.energy:has(>i+i+i) .mp{gap:5px}
+
+.studyRanks{margin-left:auto;display:flex;gap:5px;align-items:center}
+.studyRanks small{margin-right:9px}
+.demoStar{padding:5px 16px;font-size:18px;line-height:1.25;border:1px solid #e7be7344;border-radius:4px;color:#badae0}
+.demoStar.current,.demoStar:hover{background:#e7c383;color:#18313a;border-color:#ffdf9c}
+.demoMoves:has(.studyRanks){padding-top:10px;padding-bottom:19px}
+.demoMoves:has(.studyRanks) section{margin-top:9px}

@@ -1,0 +1,2390 @@
+{
+  "spells": {
+    "藤刺": {
+      "pose": "spring",
+      "path": "lance",
+      "glyph": "thorn",
+      "voice": "bamboo",
+      "beat": 0.49,
+      "ms": 550,
+      "featured": false,
+      "gesture": "b58287b26335",
+      "effect": "fa8db36acd0e",
+      "standard": {
+        "pcm": "bcaff79a84217907",
+        "peak": 0.94,
+        "rms": 0.1112
+      },
+      "fast": {
+        "pcm": "56c405077c93079f",
+        "peak": 0.9248,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "c6baa386b564b931",
+        "peak": 0.94,
+        "rms": 0.1183
+      }
+    },
+    "百声啸": {
+      "pose": "rear",
+      "path": "echo",
+      "glyph": "chime",
+      "voice": "flute",
+      "beat": 0.509,
+      "ms": 805,
+      "featured": false,
+      "gesture": "15981a86374f",
+      "effect": "4499ec39f2ff",
+      "standard": {
+        "pcm": "2bef0db8373cb174",
+        "peak": 0.7207,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "cedcda2f54d8f7fa",
+        "peak": 0.563,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "9e17cd968057fe65",
+        "peak": 0.6814,
+        "rms": 0.124
+      }
+    },
+    "留爪": {
+      "pose": "pounce",
+      "path": "cut",
+      "glyph": "claw",
+      "voice": "skin",
+      "beat": 0.49,
+      "ms": 575,
+      "featured": false,
+      "gesture": "ffa917e51a9f",
+      "effect": "fa6772d8977f",
+      "standard": {
+        "pcm": "0b4ae1309a25910f",
+        "peak": 0.9362,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "35ef56780b6096ac",
+        "peak": 0.7595,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "bdae2aa56ad83b94",
+        "peak": 0.94,
+        "rms": 0.1236
+      }
+    },
+    "安魂铃": {
+      "pose": "bow",
+      "path": "chime",
+      "glyph": "bell",
+      "voice": "bell",
+      "beat": 0.509,
+      "ms": 680,
+      "featured": false,
+      "gesture": "3c90d5c60a30",
+      "effect": "d6d893b6cd9d",
+      "standard": {
+        "pcm": "eb33f080c4445e74",
+        "peak": 0.6503,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "d5e091dcbb073f59",
+        "peak": 0.6022,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "716e0e1c79327ce9",
+        "peak": 0.5918,
+        "rms": 0.124
+      }
+    },
+    "避凶": {
+      "pose": "brace",
+      "path": "shield",
+      "glyph": "jade",
+      "voice": "gong",
+      "beat": 0.546,
+      "ms": 535,
+      "featured": false,
+      "gesture": "f63c26420b81",
+      "effect": "d3e45e5d463c",
+      "standard": {
+        "pcm": "1282c6bb7adbfcf0",
+        "peak": 0.6185,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "a0318adbad3431a0",
+        "peak": 0.5496,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "38ea760f73d82d5a",
+        "peak": 0.6144,
+        "rms": 0.124
+      }
+    },
+    "细雨": {
+      "pose": "float",
+      "path": "rain",
+      "glyph": "drop",
+      "voice": "water",
+      "beat": 0.567,
+      "ms": 665,
+      "featured": false,
+      "gesture": "af89f1735e43",
+      "effect": "ce1150b9411d",
+      "standard": {
+        "pcm": "1f834c8e16c25115",
+        "peak": 0.7631,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "8f17b7dc0b04e4c6",
+        "peak": 0.773,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "d993c51ef9799234",
+        "peak": 0.7998,
+        "rms": 0.124
+      }
+    },
+    "回春": {
+      "pose": "bow",
+      "path": "heal",
+      "glyph": "petal",
+      "voice": "flute",
+      "beat": 0.615,
+      "ms": 730,
+      "featured": false,
+      "gesture": "0180161c670e",
+      "effect": "bac7f7683206",
+      "standard": {
+        "pcm": "c133c0499573e3bb",
+        "peak": 0.465,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "31df3158ee8594c4",
+        "peak": 0.4666,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "5d5b52db816ca9da",
+        "peak": 0.5167,
+        "rms": 0.124
+      }
+    },
+    "万木生": {
+      "pose": "rear",
+      "path": "vine",
+      "glyph": "thorn",
+      "voice": "bamboo",
+      "beat": 0.615,
+      "ms": 875,
+      "featured": false,
+      "gesture": "988d08913f84",
+      "effect": "7d7fa4c132ea",
+      "standard": {
+        "pcm": "f9e333cfe32feded",
+        "peak": 0.9,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "210e4463a6e91470",
+        "peak": 0.8494,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "e28d2b73242980bf",
+        "peak": 0.94,
+        "rms": 0.1221
+      }
+    },
+    "断念": {
+      "pose": "chant",
+      "path": "echo",
+      "glyph": "chime",
+      "voice": "flute",
+      "beat": 0.509,
+      "ms": 720,
+      "featured": false,
+      "gesture": "f3c727f2ab64",
+      "effect": "1c642b83c54a",
+      "standard": {
+        "pcm": "72ef8be3e709c95b",
+        "peak": 0.6394,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "99de8114d2a8d514",
+        "peak": 0.5351,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "a4659c59c74b47f7",
+        "peak": 0.7649,
+        "rms": 0.124
+      }
+    },
+    "护铃": {
+      "pose": "reel",
+      "path": "shield",
+      "glyph": "bell",
+      "voice": "bell",
+      "beat": 0.567,
+      "ms": 660,
+      "featured": false,
+      "gesture": "3df7bfc71734",
+      "effect": "27f94f16aad5",
+      "standard": {
+        "pcm": "96b98fa70d2554de",
+        "peak": 0.6323,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "68952ed25567d30c",
+        "peak": 0.5255,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "db443fb4cd090263",
+        "peak": 0.5815,
+        "rms": 0.124
+      }
+    },
+    "破晓": {
+      "pose": "flash",
+      "path": "lance",
+      "glyph": "sun",
+      "voice": "wind",
+      "beat": 0.449,
+      "ms": 560,
+      "featured": false,
+      "gesture": "f3881657f2b4",
+      "effect": "6f5af03cb473",
+      "standard": {
+        "pcm": "f53bb0d3cd5a0875",
+        "peak": 0.8653,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "d17c80bb056c11ad",
+        "peak": 0.5733,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "c5f1fe9f444df07e",
+        "peak": 0.9363,
+        "rms": 0.124
+      }
+    },
+    "蚀骨": {
+      "pose": "dive",
+      "path": "cut",
+      "glyph": "fang",
+      "voice": "steel",
+      "beat": 0.49,
+      "ms": 745,
+      "featured": false,
+      "gesture": "79930dd4f0cf",
+      "effect": "14fa7d2a836c",
+      "standard": {
+        "pcm": "7a8d67b2252f59eb",
+        "peak": 0.8965,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "be8371c838c2943d",
+        "peak": 0.7176,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "496e8eea21bab374",
+        "peak": 0.8503,
+        "rms": 0.124
+      }
+    },
+    "万灵归一": {
+      "pose": "ascend",
+      "path": "nova",
+      "glyph": "jade",
+      "voice": "gong",
+      "beat": 0.615,
+      "ms": 1080,
+      "featured": false,
+      "gesture": "4c2a789ede91",
+      "effect": "dc7e84089742",
+      "standard": {
+        "pcm": "e0332f31a1185683",
+        "peak": 0.6019,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "13982011e3fdabc9",
+        "peak": 0.5456,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "6f0a5979079d5036",
+        "peak": 0.7976,
+        "rms": 0.124
+      }
+    },
+    "飞刃": {
+      "pose": "sweep",
+      "path": "cut",
+      "glyph": "blade",
+      "voice": "steel",
+      "beat": 0.49,
+      "ms": 550,
+      "featured": false,
+      "gesture": "616033579fba",
+      "effect": "c59b3a1467f0",
+      "standard": {
+        "pcm": "529aca9a92ff9d01",
+        "peak": 0.9075,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "b757e8607ef97fbe",
+        "peak": 0.838,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "3edbdb924c21e516",
+        "peak": 0.889,
+        "rms": 0.124
+      }
+    },
+    "明珠照": {
+      "pose": "float",
+      "path": "orbit",
+      "glyph": "pearl",
+      "voice": "glass",
+      "beat": 0.567,
+      "ms": 805,
+      "featured": false,
+      "gesture": "e035ef2cf9ee",
+      "effect": "b2de7ecf1315",
+      "standard": {
+        "pcm": "ca72a15111a1a38b",
+        "peak": 0.875,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "08f26bade9397f74",
+        "peak": 0.7883,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "46d221233a388d2e",
+        "peak": 0.8994,
+        "rms": 0.124
+      }
+    },
+    "流沙": {
+      "pose": "reel",
+      "path": "cyclone",
+      "glyph": "sand",
+      "voice": "drum",
+      "beat": 0.567,
+      "ms": 665,
+      "featured": false,
+      "gesture": "a06f15869295",
+      "effect": "5d5df09100d6",
+      "standard": {
+        "pcm": "44603da98295a08c",
+        "peak": 0.7043,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "7726ddd5b45f06ff",
+        "peak": 0.5814,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "fb3505edf6dfb7a8",
+        "peak": 0.739,
+        "rms": 0.124
+      }
+    },
+    "千锋": {
+      "pose": "wind",
+      "path": "rain",
+      "glyph": "blade",
+      "voice": "steel",
+      "beat": 0.449,
+      "ms": 875,
+      "featured": false,
+      "gesture": "30a2d41e2667",
+      "effect": "1e06a480ded8",
+      "standard": {
+        "pcm": "c43769802bf92325",
+        "peak": 0.879,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "fc07ad18ed4d560a",
+        "peak": 0.6936,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "24489fb74b7099db",
+        "peak": 0.8296,
+        "rms": 0.124
+      }
+    },
+    "涌泉": {
+      "pose": "reel",
+      "path": "fountain",
+      "glyph": "drop",
+      "voice": "water",
+      "beat": 0.567,
+      "ms": 550,
+      "featured": false,
+      "gesture": "fb3cb7eed1f3",
+      "effect": "745baf7713eb",
+      "standard": {
+        "pcm": "57a5ca3be5b4d157",
+        "peak": 0.8809,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "39582aeb67cc66ad",
+        "peak": 0.7239,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "a04b08144755e648",
+        "peak": 0.8161,
+        "rms": 0.124
+      }
+    },
+    "旋甲击": {
+      "pose": "spin",
+      "path": "cut",
+      "glyph": "shell",
+      "voice": "gong",
+      "beat": 0.535,
+      "ms": 805,
+      "featured": false,
+      "gesture": "e85f94efd061",
+      "effect": "674a6df97993",
+      "standard": {
+        "pcm": "878b46eeb9ae6f86",
+        "peak": 0.713,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "6ae08dde46b9bc6d",
+        "peak": 0.5444,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "6fff21b0473cc374",
+        "peak": 0.739,
+        "rms": 0.124
+      }
+    },
+    "破阵": {
+      "pose": "sweep",
+      "path": "lance",
+      "glyph": "blade",
+      "voice": "steel",
+      "beat": 0.449,
+      "ms": 665,
+      "featured": false,
+      "gesture": "7764d26cc4bb",
+      "effect": "d74858679075",
+      "standard": {
+        "pcm": "f1bd7d0d432c265d",
+        "peak": 0.9165,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "01933ca3849b017a",
+        "peak": 0.7985,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "fa2fb3565ccb0353",
+        "peak": 0.9017,
+        "rms": 0.124
+      }
+    },
+    "沧浪": {
+      "pose": "dive",
+      "path": "surge",
+      "glyph": "wave",
+      "voice": "water",
+      "beat": 0.49,
+      "ms": 875,
+      "featured": false,
+      "gesture": "72d64ee4d109",
+      "effect": "52bdf60e4270",
+      "standard": {
+        "pcm": "79e190ec179a34c8",
+        "peak": 0.8645,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "8c850ae7bf4600b1",
+        "peak": 0.7777,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "961b8a7d949d712b",
+        "peak": 0.7933,
+        "rms": 0.124
+      }
+    },
+    "流火": {
+      "pose": "flick",
+      "path": "flame",
+      "glyph": "flame",
+      "voice": "fire",
+      "beat": 0.449,
+      "ms": 550,
+      "featured": false,
+      "gesture": "1fb4f6602d0f",
+      "effect": "be6199afcc8c",
+      "standard": {
+        "pcm": "ebe30d44368abd00",
+        "peak": 0.94,
+        "rms": 0.1165
+      },
+      "fast": {
+        "pcm": "a8090c6bfb2836ea",
+        "peak": 0.8523,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "745e18f88b4df733",
+        "peak": 0.9034,
+        "rms": 0.124
+      }
+    },
+    "燃芯": {
+      "pose": "flick",
+      "path": "flame",
+      "glyph": "flame",
+      "voice": "fire",
+      "beat": 0.449,
+      "ms": 805,
+      "featured": false,
+      "gesture": "0d8b0b311f6e",
+      "effect": "d16ea85e9784",
+      "standard": {
+        "pcm": "f87485cf57a3f0c7",
+        "peak": 0.94,
+        "rms": 0.0911
+      },
+      "fast": {
+        "pcm": "187e20fbca34780a",
+        "peak": 0.94,
+        "rms": 0.1071
+      },
+      "study": {
+        "pcm": "2ca6b41f4e7440ed",
+        "peak": 0.94,
+        "rms": 0.1102
+      }
+    },
+    "惊枝": {
+      "pose": "spring",
+      "path": "vine",
+      "glyph": "thorn",
+      "voice": "bamboo",
+      "beat": 0.49,
+      "ms": 665,
+      "featured": false,
+      "gesture": "67cd5a3d18f5",
+      "effect": "18f7284519b6",
+      "standard": {
+        "pcm": "0fe89d89b24497ef",
+        "peak": 0.94,
+        "rms": 0.1083
+      },
+      "fast": {
+        "pcm": "4445cc485f69feb0",
+        "peak": 0.822,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "268118d82d3804e1",
+        "peak": 0.94,
+        "rms": 0.1086
+      }
+    },
+    "燎原": {
+      "pose": "rise",
+      "path": "flame",
+      "glyph": "flame",
+      "voice": "fire",
+      "beat": 0.615,
+      "ms": 875,
+      "featured": false,
+      "gesture": "e9c47ac5279d",
+      "effect": "921cb2d9a391",
+      "standard": {
+        "pcm": "e0faa30edc677b13",
+        "peak": 0.9241,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "35e07e6933642e5d",
+        "peak": 0.872,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "c857af5fab3101b0",
+        "peak": 0.9278,
+        "rms": 0.124
+      }
+    },
+    "泪成珠": {
+      "pose": "float",
+      "path": "fountain",
+      "glyph": "pearl",
+      "voice": "water",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "ad113a3acc6a",
+      "effect": "c4bf2671648e",
+      "standard": {
+        "pcm": "6c4f59655774b781",
+        "peak": 0.8471,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "936383bdd689e5d6",
+        "peak": 0.7285,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "a55bee74132100b5",
+        "peak": 0.748,
+        "rms": 0.124
+      }
+    },
+    "回潮": {
+      "pose": "reel",
+      "path": "surge",
+      "glyph": "wave",
+      "voice": "water",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "d77362f5ec9d",
+      "effect": "03fa8a35a423",
+      "standard": {
+        "pcm": "5504ef8c7657f821",
+        "peak": 0.6325,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "298a70a2a01656e2",
+        "peak": 0.6713,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "0be35a46ef1b0711",
+        "peak": 0.6785,
+        "rms": 0.124
+      }
+    },
+    "碎岩": {
+      "pose": "stamp",
+      "path": "fall",
+      "glyph": "shard",
+      "voice": "drum",
+      "beat": 0.546,
+      "ms": 550,
+      "featured": false,
+      "gesture": "e1fa98a945a9",
+      "effect": "b961102d5148",
+      "standard": {
+        "pcm": "fdfd8dbdc28a8aa5",
+        "peak": 0.7606,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "b268b2a72f9d9206",
+        "peak": 0.7042,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "e67f18aace1c8998",
+        "peak": 0.7523,
+        "rms": 0.124
+      }
+    },
+    "垒石": {
+      "pose": "leap",
+      "path": "fall",
+      "glyph": "shard",
+      "voice": "drum",
+      "beat": 0.546,
+      "ms": 805,
+      "featured": false,
+      "gesture": "b0ab829ab445",
+      "effect": "5e78826d7c41",
+      "standard": {
+        "pcm": "d023d3d15ff674ad",
+        "peak": 0.728,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "ee4914d0df045b5c",
+        "peak": 0.6866,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "8530b615e82004fc",
+        "peak": 0.7066,
+        "rms": 0.124
+      }
+    },
+    "萤火": {
+      "pose": "wind",
+      "path": "fly",
+      "glyph": "flame",
+      "voice": "fire",
+      "beat": 0.509,
+      "ms": 665,
+      "featured": false,
+      "gesture": "94c6884e7221",
+      "effect": "655722c5bf39",
+      "standard": {
+        "pcm": "cf35442d4f6e864a",
+        "peak": 0.8595,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "d41ad67842637c51",
+        "peak": 0.8952,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "f58ad6872d9841c8",
+        "peak": 0.94,
+        "rms": 0.0833
+      }
+    },
+    "地崩": {
+      "pose": "leap",
+      "path": "crack",
+      "glyph": "shard",
+      "voice": "drum",
+      "beat": 0.546,
+      "ms": 875,
+      "featured": false,
+      "gesture": "b89d61b57466",
+      "effect": "11b379b47a9f",
+      "standard": {
+        "pcm": "38ec614cb189fef9",
+        "peak": 0.6827,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "e7ddb15e489b4e07",
+        "peak": 0.5262,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "0289dcc4207890de",
+        "peak": 0.7203,
+        "rms": 0.124
+      }
+    },
+    "迷花": {
+      "pose": "bow",
+      "path": "vine",
+      "glyph": "petal",
+      "voice": "bamboo",
+      "beat": 0.509,
+      "ms": 805,
+      "featured": false,
+      "gesture": "292fb4d23d2b",
+      "effect": "1029e200e2bd",
+      "standard": {
+        "pcm": "472960c13e1cb6c5",
+        "peak": 0.94,
+        "rms": 0.1095
+      },
+      "fast": {
+        "pcm": "075da8b199a21611",
+        "peak": 0.9237,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "62d5f2ffc0eab177",
+        "peak": 0.94,
+        "rms": 0.1087
+      }
+    },
+    "驰风": {
+      "pose": "flash",
+      "path": "fly",
+      "glyph": "gust",
+      "voice": "wind",
+      "beat": 0.49,
+      "ms": 805,
+      "featured": false,
+      "gesture": "446212673fca",
+      "effect": "89b22908f0df",
+      "standard": {
+        "pcm": "33dc165f38f6697a",
+        "peak": 0.7852,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "3daade0c4233e26c",
+        "peak": 0.6734,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "56273f77fd1c9a1c",
+        "peak": 0.9114,
+        "rms": 0.124
+      }
+    },
+    "传书": {
+      "pose": "dive",
+      "path": "fly",
+      "glyph": "letter",
+      "voice": "bamboo",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "f1108c53a0e2",
+      "effect": "751b4a9a38b8",
+      "standard": {
+        "pcm": "38f0879a1b2fc4d5",
+        "peak": 0.8419,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "8cdc4e9cdfff32f1",
+        "peak": 0.7305,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "03d04ec3c741c6b8",
+        "peak": 0.94,
+        "rms": 0.1156
+      }
+    },
+    "青丘梦": {
+      "pose": "wind",
+      "path": "orbit",
+      "glyph": "moon",
+      "voice": "flute",
+      "beat": 0.509,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "4e840bcdc00e",
+      "effect": "8a802afbe4a0",
+      "standard": {
+        "pcm": "4a140cb860337652",
+        "peak": 0.6617,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "f0c4a3bfa1cdb934",
+        "peak": 0.6715,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "fc0b3ea4fd9d59de",
+        "peak": 0.6925,
+        "rms": 0.124
+      }
+    },
+    "赤砂滚": {
+      "pose": "spin",
+      "path": "flame",
+      "glyph": "sand",
+      "voice": "fire",
+      "beat": 0.535,
+      "ms": 805,
+      "featured": false,
+      "gesture": "01295701431e",
+      "effect": "fee65ef1e2cb",
+      "standard": {
+        "pcm": "58259d53a4e69526",
+        "peak": 0.9354,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "f7408dbbf5e625e1",
+        "peak": 0.7929,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "03362d7de7196d66",
+        "peak": 0.94,
+        "rms": 0.1084
+      }
+    },
+    "飞叶斩": {
+      "pose": "sweep",
+      "path": "cut",
+      "glyph": "leaf",
+      "voice": "bamboo",
+      "beat": 0.49,
+      "ms": 805,
+      "featured": false,
+      "gesture": "c8a3b630368b",
+      "effect": "91d0ab85e027",
+      "standard": {
+        "pcm": "b05836dacdb9ef8e",
+        "peak": 0.8594,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "9fe095464ede3a58",
+        "peak": 0.8146,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "3228dbbe2d4900af",
+        "peak": 0.922,
+        "rms": 0.124
+      }
+    },
+    "五尾鸣": {
+      "pose": "rear",
+      "path": "lance",
+      "glyph": "claw",
+      "voice": "steel",
+      "beat": 0.449,
+      "ms": 805,
+      "featured": false,
+      "gesture": "fb87e58ec87c",
+      "effect": "2b6c3e8b8ee9",
+      "standard": {
+        "pcm": "ec985229a42f27db",
+        "peak": 0.8184,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "dd3cd5a0fa75e726",
+        "peak": 0.8701,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "7b00e190054d5b36",
+        "peak": 0.838,
+        "rms": 0.124
+      }
+    },
+    "独角裁": {
+      "pose": "rush",
+      "path": "lance",
+      "glyph": "fang",
+      "voice": "gong",
+      "beat": 0.449,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "02915c3b4c2e",
+      "effect": "4c61103bbb1a",
+      "standard": {
+        "pcm": "c68ce706209f2215",
+        "peak": 0.8507,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "517a18cffc5d0bbb",
+        "peak": 0.6529,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "6ac8fa60bd9e1143",
+        "peak": 0.8275,
+        "rms": 0.124
+      }
+    },
+    "赤羽烽": {
+      "pose": "rise",
+      "path": "rain",
+      "glyph": "feather",
+      "voice": "fire",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "a146965dc0c4",
+      "effect": "2654e8f60e0d",
+      "standard": {
+        "pcm": "d21c7a5bb5edd1bb",
+        "peak": 0.94,
+        "rms": 0.1186
+      },
+      "fast": {
+        "pcm": "2cc7d4429a077356",
+        "peak": 0.8368,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "fac3377fc3c759c1",
+        "peak": 0.8869,
+        "rms": 0.124
+      }
+    },
+    "凌波": {
+      "pose": "dive",
+      "path": "surge",
+      "glyph": "drop",
+      "voice": "water",
+      "beat": 0.567,
+      "ms": 805,
+      "featured": false,
+      "gesture": "68afd5f00833",
+      "effect": "96db0c348a6b",
+      "standard": {
+        "pcm": "7a8d61fd88c4aef3",
+        "peak": 0.7245,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "e47a2be42802f3ae",
+        "peak": 0.754,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "2333ec9ba16b04ca",
+        "peak": 0.8046,
+        "rms": 0.124
+      }
+    },
+    "哀鸣": {
+      "pose": "rear",
+      "path": "echo",
+      "glyph": "chime",
+      "voice": "flute",
+      "beat": 0.509,
+      "ms": 805,
+      "featured": false,
+      "gesture": "a134fb942d05",
+      "effect": "4725b2117289",
+      "standard": {
+        "pcm": "c3f728605fa65903",
+        "peak": 0.6336,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "072415b90d73c43f",
+        "peak": 0.5187,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "c162225befd52085",
+        "peak": 0.7242,
+        "rms": 0.124
+      }
+    },
+    "白首谣": {
+      "pose": "spring",
+      "path": "fly",
+      "glyph": "petal",
+      "voice": "flute",
+      "beat": 0.567,
+      "ms": 805,
+      "featured": false,
+      "gesture": "53242bdbcbc6",
+      "effect": "98cedbc45aee",
+      "standard": {
+        "pcm": "930751eeb21f0d27",
+        "peak": 0.6667,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "b8849b3f84ed0966",
+        "peak": 0.5665,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "1357cd6e057cea33",
+        "peak": 0.7435,
+        "rms": 0.124
+      }
+    },
+    "赤鳞盾": {
+      "pose": "spin",
+      "path": "orbit",
+      "glyph": "shell",
+      "voice": "gong",
+      "beat": 0.535,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "09e87065bf18",
+      "effect": "c66439385af9",
+      "standard": {
+        "pcm": "8531a63cd454840c",
+        "peak": 0.761,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "3f460ad51a6c199c",
+        "peak": 0.6813,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "7147347da28d7289",
+        "peak": 0.784,
+        "rms": 0.124
+      }
+    },
+    "千帆幻": {
+      "pose": "float",
+      "path": "surge",
+      "glyph": "boat",
+      "voice": "wind",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "850b6d36e70a",
+      "effect": "c62962e41a94",
+      "standard": {
+        "pcm": "798602bd3b02ba9a",
+        "peak": 0.6593,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "5d19840179e3bfd7",
+        "peak": 0.5765,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "d4c3a26c42d488b6",
+        "peak": 0.6853,
+        "rms": 0.124
+      }
+    },
+    "飞沙": {
+      "pose": "wind",
+      "path": "cyclone",
+      "glyph": "sand",
+      "voice": "drum",
+      "beat": 0.509,
+      "ms": 805,
+      "featured": false,
+      "gesture": "a25daa662b64",
+      "effect": "c699f9d30eee",
+      "standard": {
+        "pcm": "3de3d5044a431160",
+        "peak": 0.8648,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "cb29992762a6e4d2",
+        "peak": 0.8112,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "031e1862d51c588f",
+        "peak": 0.8249,
+        "rms": 0.124
+      }
+    },
+    "磬音": {
+      "pose": "reel",
+      "path": "echo",
+      "glyph": "bell",
+      "voice": "bell",
+      "beat": 0.509,
+      "ms": 805,
+      "featured": false,
+      "gesture": "589abcf24563",
+      "effect": "029a515aa1c5",
+      "standard": {
+        "pcm": "111c28b39629e7d2",
+        "peak": 0.7066,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "4e73d6af691e2abe",
+        "peak": 0.6444,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "25b9f6e6fb23505c",
+        "peak": 0.7868,
+        "rms": 0.124
+      }
+    },
+    "丰年": {
+      "pose": "stamp",
+      "path": "vine",
+      "glyph": "leaf",
+      "voice": "bamboo",
+      "beat": 0.546,
+      "ms": 805,
+      "featured": false,
+      "gesture": "eb59891a2ab2",
+      "effect": "b7be21b2a19c",
+      "standard": {
+        "pcm": "57cf06f27c0d6801",
+        "peak": 0.94,
+        "rms": 0.1078
+      },
+      "fast": {
+        "pcm": "4b6c0b10a87bff1d",
+        "peak": 0.923,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "79680e2ab7891640",
+        "peak": 0.94,
+        "rms": 0.1012
+      }
+    },
+    "裂石": {
+      "pose": "leap",
+      "path": "crack",
+      "glyph": "shard",
+      "voice": "drum",
+      "beat": 0.546,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "d691393ea0bd",
+      "effect": "07f392f411db",
+      "standard": {
+        "pcm": "b2520a48115d483e",
+        "peak": 0.747,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "8b799ddeacbbe509",
+        "peak": 0.6901,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "5ef6f5f590eb9d2a",
+        "peak": 0.7145,
+        "rms": 0.124
+      }
+    },
+    "逆风刃": {
+      "pose": "dive",
+      "path": "cut",
+      "glyph": "gust",
+      "voice": "wind",
+      "beat": 0.49,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "fad31fdff7de",
+      "effect": "51eb29136a84",
+      "standard": {
+        "pcm": "0bbfb01e7247f4dd",
+        "peak": 0.7689,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "e74127e37db43b22",
+        "peak": 0.6104,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "9814d573575efa88",
+        "peak": 0.8345,
+        "rms": 0.124
+      }
+    },
+    "旱火": {
+      "pose": "rise",
+      "path": "fork",
+      "glyph": "flame",
+      "voice": "fire",
+      "beat": 0.449,
+      "ms": 805,
+      "featured": false,
+      "gesture": "cd720a114560",
+      "effect": "38d79f9b4d9f",
+      "standard": {
+        "pcm": "9d30603a3e6de6b6",
+        "peak": 0.94,
+        "rms": 0.1231
+      },
+      "fast": {
+        "pcm": "f5c66da10f292cdc",
+        "peak": 0.9088,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "cf868f19e57cd992",
+        "peak": 0.94,
+        "rms": 0.1163
+      }
+    },
+    "雨帘": {
+      "pose": "bow",
+      "path": "rain",
+      "glyph": "drop",
+      "voice": "water",
+      "beat": 0.615,
+      "ms": 805,
+      "featured": false,
+      "gesture": "cc9f91b693dd",
+      "effect": "314b825c75e5",
+      "standard": {
+        "pcm": "b57ad26ce3bd6328",
+        "peak": 0.7054,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "f6d2cb1afc531da8",
+        "peak": 0.6709,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "1ed15bd65cc581a9",
+        "peak": 0.7011,
+        "rms": 0.124
+      }
+    },
+    "雷鼓": {
+      "pose": "stamp",
+      "path": "thunder",
+      "glyph": "bolt",
+      "voice": "drum",
+      "beat": 0.546,
+      "ms": 805,
+      "featured": false,
+      "gesture": "990cf3550767",
+      "effect": "4ade461b9aa1",
+      "standard": {
+        "pcm": "b19e0d4dc943f07f",
+        "peak": 0.7128,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "93b9491f6e7c43db",
+        "peak": 0.7053,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "0efa84d1d6b2a800",
+        "peak": 0.767,
+        "rms": 0.124
+      }
+    },
+    "吞象": {
+      "pose": "eclipse",
+      "path": "swallow",
+      "glyph": "fang",
+      "voice": "skin",
+      "beat": 0.509,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "009002474598",
+      "effect": "bf831cdf00cc",
+      "standard": {
+        "pcm": "2ca761be2c69c858",
+        "peak": 0.8457,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "06b1e5109dfc2f94",
+        "peak": 0.7968,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "52dc5a89601de6d2",
+        "peak": 0.7867,
+        "rms": 0.124
+      }
+    },
+    "震山雷": {
+      "pose": "ascend",
+      "path": "thunder",
+      "glyph": "bolt",
+      "voice": "gong",
+      "beat": 0.546,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "1b12467b72fc",
+      "effect": "7a6774f89306",
+      "standard": {
+        "pcm": "32f7555332fbb478",
+        "peak": 0.6029,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "1d5345252ca58b72",
+        "peak": 0.4847,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "62eed719e4724a75",
+        "peak": 0.6209,
+        "rms": 0.124
+      }
+    },
+    "剪影": {
+      "pose": "flick",
+      "path": "cut",
+      "glyph": "letter",
+      "voice": "bamboo",
+      "beat": 0.49,
+      "ms": 805,
+      "featured": false,
+      "gesture": "506e02d96f95",
+      "effect": "5cb0bf37a8ba",
+      "standard": {
+        "pcm": "1b1ed7a13b90d508",
+        "peak": 0.94,
+        "rms": 0.1033
+      },
+      "fast": {
+        "pcm": "a57acdb761426850",
+        "peak": 0.8942,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "593314839ad05d49",
+        "peak": 0.94,
+        "rms": 0.1189
+      }
+    },
+    "借容": {
+      "pose": "spin",
+      "path": "swallow",
+      "glyph": "mask",
+      "voice": "glass",
+      "beat": 0.535,
+      "ms": 805,
+      "featured": false,
+      "gesture": "521f8941ce50",
+      "effect": "f31a1046d5e2",
+      "standard": {
+        "pcm": "009bb7964fbb38a1",
+        "peak": 0.738,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "0bc164738271053e",
+        "peak": 0.6254,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "184f4183810add2e",
+        "peak": 0.7063,
+        "rms": 0.124
+      }
+    },
+    "九首焰": {
+      "pose": "rise",
+      "path": "rain",
+      "glyph": "flame",
+      "voice": "fire",
+      "beat": 0.509,
+      "ms": 805,
+      "featured": false,
+      "gesture": "fbb05ac4c136",
+      "effect": "0aab7b11ba78",
+      "standard": {
+        "pcm": "6820150647f634d7",
+        "peak": 0.94,
+        "rms": 0.1161
+      },
+      "fast": {
+        "pcm": "19c1433ac7716bee",
+        "peak": 0.9346,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "0c0365fae1fb83fa",
+        "peak": 0.8989,
+        "rms": 0.124
+      }
+    },
+    "勾魂": {
+      "pose": "reel",
+      "path": "swallow",
+      "glyph": "chain",
+      "voice": "steel",
+      "beat": 0.449,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "069786442f75",
+      "effect": "3e626215a365",
+      "standard": {
+        "pcm": "664e8bbd103135b4",
+        "peak": 0.7141,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "83a64897a96ed1d5",
+        "peak": 0.6795,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "bb2911a95e459c81",
+        "peak": 0.8711,
+        "rms": 0.124
+      }
+    },
+    "巡夜戟": {
+      "pose": "rush",
+      "path": "lance",
+      "glyph": "spear",
+      "voice": "steel",
+      "beat": 0.449,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "a36f635931cf",
+      "effect": "a6e4ae947c40",
+      "standard": {
+        "pcm": "1d321da2dc019036",
+        "peak": 0.8227,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "1d542fb889b2afda",
+        "peak": 0.7313,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "629296ef70ee5ba1",
+        "peak": 0.8719,
+        "rms": 0.124
+      }
+    },
+    "捣药": {
+      "pose": "leap",
+      "path": "fountain",
+      "glyph": "petal",
+      "voice": "bamboo",
+      "beat": 0.546,
+      "ms": 805,
+      "featured": false,
+      "gesture": "dc785462ac6e",
+      "effect": "1b68e7db004b",
+      "standard": {
+        "pcm": "fff4531622429db0",
+        "peak": 0.94,
+        "rms": 0.1167
+      },
+      "fast": {
+        "pcm": "44165d721c8ac1ef",
+        "peak": 0.7908,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "67f416d915f32969",
+        "peak": 0.94,
+        "rms": 0.1176
+      }
+    },
+    "凝霜": {
+      "pose": "chant",
+      "path": "rain",
+      "glyph": "snow",
+      "voice": "glass",
+      "beat": 0.567,
+      "ms": 805,
+      "featured": false,
+      "gesture": "1fd631d74bc2",
+      "effect": "f955bc78db73",
+      "standard": {
+        "pcm": "65e9f66aef4c0103",
+        "peak": 0.672,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "3e72a8bd5c74bb11",
+        "peak": 0.7476,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "e64df5c9888de151",
+        "peak": 0.7389,
+        "rms": 0.124
+      }
+    },
+    "万灵图": {
+      "pose": "wind",
+      "path": "constellation",
+      "glyph": "letter",
+      "voice": "bell",
+      "beat": 0.567,
+      "ms": 805,
+      "featured": false,
+      "gesture": "a56f19d95ca0",
+      "effect": "84e9e5dd7e14",
+      "standard": {
+        "pcm": "c0015a9ab8c8cec1",
+        "peak": 0.7361,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "1086dfafc7c3f375",
+        "peak": 0.6722,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "ab15ebe1652ecf09",
+        "peak": 0.7679,
+        "rms": 0.124
+      }
+    },
+    "食月": {
+      "pose": "eclipse",
+      "path": "swallow",
+      "glyph": "moon",
+      "voice": "skin",
+      "beat": 0.49,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "3cdc9f153dc5",
+      "effect": "2f0d2b535cd0",
+      "standard": {
+        "pcm": "cdfb30e09e6fce45",
+        "peak": 0.7762,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "ea1de28d489f9388",
+        "peak": 0.8725,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "3035e7fff7f5a0bc",
+        "peak": 0.6955,
+        "rms": 0.124
+      }
+    },
+    "北冥潮": {
+      "pose": "stamp",
+      "path": "surge",
+      "glyph": "shell",
+      "voice": "water",
+      "beat": 0.546,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "f925d7c8964a",
+      "effect": "d3c25765eab4",
+      "standard": {
+        "pcm": "64b5d2969af1d705",
+        "peak": 0.7404,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "0b9b885c71078a9c",
+        "peak": 0.6751,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "a5c55df5313616b9",
+        "peak": 0.6435,
+        "rms": 0.124
+      }
+    },
+    "吞焰": {
+      "pose": "rush",
+      "path": "swallow",
+      "glyph": "flame",
+      "voice": "fire",
+      "beat": 0.449,
+      "ms": 805,
+      "featured": false,
+      "gesture": "7cb228c845a5",
+      "effect": "d46ca2728758",
+      "standard": {
+        "pcm": "b4f0abf10bc04e6b",
+        "peak": 0.94,
+        "rms": 0.111
+      },
+      "fast": {
+        "pcm": "35c48f696dad54ff",
+        "peak": 0.7641,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "dbe8ce796cabe7c8",
+        "peak": 0.8038,
+        "rms": 0.124
+      }
+    },
+    "裂地": {
+      "pose": "stamp",
+      "path": "crack",
+      "glyph": "shard",
+      "voice": "drum",
+      "beat": 0.546,
+      "ms": 805,
+      "featured": false,
+      "gesture": "5c6aa8659207",
+      "effect": "85aed4e7799d",
+      "standard": {
+        "pcm": "795473edf94b8fa4",
+        "peak": 0.6698,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "81943645fdd2ad76",
+        "peak": 0.754,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "12e8d424c6a94937",
+        "peak": 0.7155,
+        "rms": 0.124
+      }
+    },
+    "兵燹": {
+      "pose": "pounce",
+      "path": "cut",
+      "glyph": "blade",
+      "voice": "steel",
+      "beat": 0.546,
+      "ms": 805,
+      "featured": false,
+      "gesture": "b5ba3867a9a3",
+      "effect": "923a3d9923f7",
+      "standard": {
+        "pcm": "25e2c11fa29755e1",
+        "peak": 0.7674,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "96e63e7b9eeb8150",
+        "peak": 0.7441,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "ccb0759af6348419",
+        "peak": 0.8263,
+        "rms": 0.124
+      }
+    },
+    "金乌坠": {
+      "pose": "dive",
+      "path": "fall",
+      "glyph": "sun",
+      "voice": "fire",
+      "beat": 0.49,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "62dc2a319dfe",
+      "effect": "d0f0147af9b1",
+      "standard": {
+        "pcm": "d487b37b149bba43",
+        "peak": 0.7789,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "ebebbe613db37825",
+        "peak": 0.7373,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "7a8c37a141e4bd9f",
+        "peak": 0.7793,
+        "rms": 0.124
+      }
+    },
+    "开天": {
+      "pose": "ascend",
+      "path": "beam",
+      "glyph": "sun",
+      "voice": "gong",
+      "beat": 0.615,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "33fa150352b1",
+      "effect": "812849854685",
+      "standard": {
+        "pcm": "800af656af63357a",
+        "peak": 0.6845,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "066571eeb5148453",
+        "peak": 0.5316,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "920b45a4867a7dfc",
+        "peak": 0.7497,
+        "rms": 0.124
+      }
+    },
+    "四角泽": {
+      "pose": "spring",
+      "path": "fountain",
+      "glyph": "thorn",
+      "voice": "water",
+      "beat": 0.49,
+      "ms": 805,
+      "featured": false,
+      "gesture": "906f6dc893d6",
+      "effect": "55bd3a8d17ad",
+      "standard": {
+        "pcm": "90e4f63f9a2873d9",
+        "peak": 0.8749,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "7bf194e999092449",
+        "peak": 0.7838,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "7cd54f76dce98d34",
+        "peak": 0.8828,
+        "rms": 0.124
+      }
+    },
+    "游圃": {
+      "pose": "flash",
+      "path": "fly",
+      "glyph": "petal",
+      "voice": "wind",
+      "beat": 0.49,
+      "ms": 805,
+      "featured": false,
+      "gesture": "02d28064d96e",
+      "effect": "d001b3a7134b",
+      "standard": {
+        "pcm": "0c976638546c37b8",
+        "peak": 0.7256,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "a679326b58d9a458",
+        "peak": 0.7189,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "6cb92cc62eec2cb9",
+        "peak": 0.94,
+        "rms": 0.113
+      }
+    },
+    "麟角佑": {
+      "pose": "leap",
+      "path": "constellation",
+      "glyph": "jade",
+      "voice": "bell",
+      "beat": 0.49,
+      "ms": 805,
+      "featured": false,
+      "gesture": "b2014899faa4",
+      "effect": "47a67163c7a0",
+      "standard": {
+        "pcm": "809ad0b01952549c",
+        "peak": 0.8646,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "4203cb7b39f8a0d4",
+        "peak": 0.7347,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "28db31b5a741a20f",
+        "peak": 0.8103,
+        "rms": 0.124
+      }
+    },
+    "涅槃炎": {
+      "pose": "ascend",
+      "path": "nova",
+      "glyph": "feather",
+      "voice": "fire",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "ce0ffa36821a",
+      "effect": "2a0ef2a3f272",
+      "standard": {
+        "pcm": "1644271e6632ef69",
+        "peak": 0.847,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "3e8be7b6cce9d952",
+        "peak": 0.7516,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "c10471cab694c8a9",
+        "peak": 0.7908,
+        "rms": 0.124
+      }
+    },
+    "翼雨破": {
+      "pose": "dive",
+      "path": "rain",
+      "glyph": "spear",
+      "voice": "steel",
+      "beat": 0.49,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "57f9394bfa29",
+      "effect": "54c4f6452164",
+      "standard": {
+        "pcm": "062381f56850080b",
+        "peak": 0.6598,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "6641d78f6eae73bc",
+        "peak": 0.6871,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "f79572f7c0aa600e",
+        "peak": 0.8532,
+        "rms": 0.124
+      }
+    },
+    "漩涡印": {
+      "pose": "reel",
+      "path": "cyclone",
+      "glyph": "wave",
+      "voice": "water",
+      "beat": 0.509,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "b9d2473e8aba",
+      "effect": "b1f09661f68a",
+      "standard": {
+        "pcm": "48c582744445bbce",
+        "peak": 0.7161,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "2897336a7f23c921",
+        "peak": 0.625,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "345c260990f43d4d",
+        "peak": 0.7338,
+        "rms": 0.124
+      }
+    },
+    "松间月": {
+      "pose": "flash",
+      "path": "cut",
+      "glyph": "moon",
+      "voice": "steel",
+      "beat": 0.449,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "7aea7e554d07",
+      "effect": "9ffc7d72f175",
+      "standard": {
+        "pcm": "746728b224f4298c",
+        "peak": 0.8387,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "3e252caf45b5e60d",
+        "peak": 0.7244,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "2a1f8057c30da8a3",
+        "peak": 0.8017,
+        "rms": 0.124
+      }
+    },
+    "填海石": {
+      "pose": "dive",
+      "path": "fall",
+      "glyph": "shard",
+      "voice": "bamboo",
+      "beat": 0.49,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "6b14d61fa248",
+      "effect": "196aa75a7223",
+      "standard": {
+        "pcm": "76ef12d48e98d9cb",
+        "peak": 0.7892,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "3e1af2290a29f26d",
+        "peak": 0.6582,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "aeab4670487a2771",
+        "peak": 0.7295,
+        "rms": 0.124
+      }
+    },
+    "九川缚": {
+      "pose": "wind",
+      "path": "vine",
+      "glyph": "wave",
+      "voice": "water",
+      "beat": 0.509,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "6fd856ae9740",
+      "effect": "37d7228eb0ab",
+      "standard": {
+        "pcm": "92e460bc2bf27548",
+        "peak": 0.7199,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "3447675157d08648",
+        "peak": 0.7694,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "ff84cd6f3973c928",
+        "peak": 0.7743,
+        "rms": 0.124
+      }
+    },
+    "开明镇": {
+      "pose": "stamp",
+      "path": "crack",
+      "glyph": "fang",
+      "voice": "gong",
+      "beat": 0.546,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "ad147cf63271",
+      "effect": "99e91459030d",
+      "standard": {
+        "pcm": "b3554f195f0cea93",
+        "peak": 0.5688,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "9afe2277ce5d2ca1",
+        "peak": 0.5417,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "f93f0152897fee16",
+        "peak": 0.7377,
+        "rms": 0.124
+      }
+    },
+    "卷云诀": {
+      "pose": "spin",
+      "path": "cyclone",
+      "glyph": "gust",
+      "voice": "wind",
+      "beat": 0.535,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "609d6a5fa87a",
+      "effect": "a027a29bc741",
+      "standard": {
+        "pcm": "4ab9070891636bf1",
+        "peak": 0.5601,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "7c18fcc015d26ce3",
+        "peak": 0.5426,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "4cef92c76901a682",
+        "peak": 0.9167,
+        "rms": 0.124
+      }
+    },
+    "爆竹响": {
+      "pose": "pounce",
+      "path": "flame",
+      "glyph": "letter",
+      "voice": "drum",
+      "beat": 0.49,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "c956f50c1bd0",
+      "effect": "ee90f2ce9b8f",
+      "standard": {
+        "pcm": "c442d08e106dedc3",
+        "peak": 0.6629,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "64988a98ac3ba87c",
+        "peak": 0.6765,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "cb77fa2049c12c20",
+        "peak": 0.6672,
+        "rms": 0.124
+      }
+    },
+    "桂子露": {
+      "pose": "leap",
+      "path": "fountain",
+      "glyph": "moon",
+      "voice": "glass",
+      "beat": 0.49,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "6fa33c6fa1b9",
+      "effect": "4e093ed044ba",
+      "standard": {
+        "pcm": "6654abcf7bc12a91",
+        "peak": 0.8322,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "deffc2b8f9672926",
+        "peak": 0.7299,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "74adbcb436440177",
+        "peak": 0.7766,
+        "rms": 0.124
+      }
+    },
+    "日轮斩": {
+      "pose": "spin",
+      "path": "cut",
+      "glyph": "sun",
+      "voice": "fire",
+      "beat": 0.535,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "b4331cdf177f",
+      "effect": "856c403611af",
+      "standard": {
+        "pcm": "03b350d25a836b49",
+        "peak": 0.94,
+        "rms": 0.1157
+      },
+      "fast": {
+        "pcm": "2a5c9dd86f1621cd",
+        "peak": 0.8143,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "145ee30f27355e7e",
+        "peak": 0.94,
+        "rms": 0.1178
+      }
+    },
+    "垂天翼": {
+      "pose": "ascend",
+      "path": "surge",
+      "glyph": "feather",
+      "voice": "wind",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "4b7f71f1fe10",
+      "effect": "959a98a8d7b5",
+      "standard": {
+        "pcm": "5ff029adcd23e1de",
+        "peak": 0.6935,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "5efaf03f5513ce8c",
+        "peak": 0.707,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "01b563424730b617",
+        "peak": 0.6608,
+        "rms": 0.124
+      }
+    },
+    "素光": {
+      "pose": "float",
+      "path": "beam",
+      "glyph": "comet",
+      "voice": "glass",
+      "beat": 0.615,
+      "ms": 622,
+      "featured": false,
+      "gesture": "418b64a41a76",
+      "effect": "bef20364d53b",
+      "standard": {
+        "pcm": "0c81ed22d4f410ec",
+        "peak": 0.6989,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "e306d63d05db5b77",
+        "peak": 0.6365,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "b5a1512b0858ca07",
+        "peak": 0.8462,
+        "rms": 0.124
+      }
+    },
+    "太初环": {
+      "pose": "eclipse",
+      "path": "orbit",
+      "glyph": "jade",
+      "voice": "glass",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "4b3deed65ca0",
+      "effect": "3bf7114edf23",
+      "standard": {
+        "pcm": "f0f326a1e8ff3e7a",
+        "peak": 0.6411,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "08ed730c6a55d9f4",
+        "peak": 0.5415,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "08f7c31dcded6171",
+        "peak": 0.6589,
+        "rms": 0.124
+      }
+    },
+    "映月": {
+      "pose": "eclipse",
+      "path": "orbit",
+      "glyph": "moon",
+      "voice": "glass",
+      "beat": 0.567,
+      "ms": 737,
+      "featured": false,
+      "gesture": "03fc5d1d350c",
+      "effect": "cb3e874deb4e",
+      "standard": {
+        "pcm": "de7372f28cb04cda",
+        "peak": 0.7397,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "2a21f8d1c51b4068",
+        "peak": 0.6767,
+        "rms": 0.1239
+      },
+      "study": {
+        "pcm": "2d0cf4f95eae1b47",
+        "peak": 0.9092,
+        "rms": 0.124
+      }
+    },
+    "空明": {
+      "pose": "spin",
+      "path": "constellation",
+      "glyph": "comet",
+      "voice": "glass",
+      "beat": 0.535,
+      "ms": 947,
+      "featured": false,
+      "gesture": "054d994a9158",
+      "effect": "dfb5759e061d",
+      "standard": {
+        "pcm": "86ac4601e195f358",
+        "peak": 0.7841,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "e44c9ca4eb4917af",
+        "peak": 0.7169,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "9e58678b6b4f20b5",
+        "peak": 0.8312,
+        "rms": 0.124
+      }
+    },
+    "空桑回响": {
+      "pose": "chant",
+      "path": "echo",
+      "glyph": "leaf",
+      "voice": "bamboo",
+      "beat": 0.509,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "59fc65395adf",
+      "effect": "e04d260a760e",
+      "standard": {
+        "pcm": "281ac07f9ed3e7de",
+        "peak": 0.94,
+        "rms": 0.1221
+      },
+      "fast": {
+        "pcm": "40ab035fc7e0c6a6",
+        "peak": 0.7616,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "3ffc1bc75344ed62",
+        "peak": 0.8865,
+        "rms": 0.124
+      }
+    },
+    "天游": {
+      "pose": "dive",
+      "path": "constellation",
+      "glyph": "moon",
+      "voice": "flute",
+      "beat": 0.567,
+      "ms": 1140,
+      "featured": true,
+      "gesture": "c5685aa01506",
+      "effect": "312e33781011",
+      "standard": {
+        "pcm": "b8b44c4b00c5b95f",
+        "peak": 0.602,
+        "rms": 0.124
+      },
+      "fast": {
+        "pcm": "97f2c191bc74e095",
+        "peak": 0.5849,
+        "rms": 0.124
+      },
+      "study": {
+        "pcm": "319ad6052c09e9b1",
+        "peak": 0.6797,
+        "rms": 0.124
+      }
+    }
+  },
+  "missing": [],
+  "samples": 273,
+  "casts": 832,
+  "picturedFrames": 3224,
+  "neutral": 36,
+  "dupes": [],
+  "motion": 3224,
+  "summary": {
+    "species": 64,
+    "skills": 91,
+    "signatures": 64,
+    "motion": 91,
+    "effects": 91,
+    "pcm": 273,
+    "featured": 33,
+    "files": 3224,
+    "expected": 3224,
+    "missing": 0,
+    "dupes": 0
+  }
+}

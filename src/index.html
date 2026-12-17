@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>百怪夜渡 · 归灯卷</title>
+<link rel="icon" href="data:,">
+<style>html,body{margin:0;background:#06151f;color:#ffe9ba}#boot{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,#1b4347,#071723 67%);font:24px KaiTi,serif;letter-spacing:.22em;z-index:45}#boot p{font:14px sans-serif;color:#b7d9c0;letter-spacing:4px;text-align:center}</style>
+<!--STYLES-->
+</head>
+<body>
+<div id="boot"><div>百 怪 夜 渡<p>点灯中…</p></div></div>
+<main id="stage">
+ <div id="scene"></div><div id="vignette"></div><div id="labels"></div><div id="hud"></div><div id="panel"></div><aside id="hover"></aside><div id="notice" role="status"></div><div id="curtain"></div>
+</main>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<script>window.addEventListener('error',e=>{const p=document.querySelector('#boot p');if(p&&e.message)p.textContent='启动遇到问题 · '+e.message})</script>
+<!--SCRIPTS-->
+</body>
+</html>

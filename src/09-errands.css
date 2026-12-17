@@ -1,0 +1,69 @@
+.commission{display:grid;grid-template-columns:345px 1fr;gap:36px;align-items:stretch}
+.aidPal{height:211px;background-size:cover;background-position:center;position:relative;display:grid;place-items:center;border:3px double #865e32}
+.aidPal:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 60%,#051c2abc);pointer-events:none}
+.aidPal img{position:relative;width:238px;height:175px;filter:drop-shadow(0 5px 8px #07171d88);z-index:1}
+.aidPal b{position:absolute;right:14px;bottom:6px;font:27px var(--brush);color:var(--cream);z-index:2}
+.commission p{margin:16px 0 9px;font-size:19px;line-height:1.7}
+.commission small{color:#943b21;font-size:17px}
+.aidBoard{height:431px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(ellipse,#214759,#07212f);border:3px double #e6c287;box-shadow:inset 0 0 23px #021825;color:#fbe3b0;position:relative;padding:12px 20px 53px}
+.assistMessage{position:absolute;bottom:14px;left:0;width:100%;text-align:center;color:#d4f4dd;font-size:18px}
+.assistMessage.advice{color:#ffd475}
+.aidGroup,.wick{display:flex;justify-content:center;align-items:center;gap:16px}
+.aidTile{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#15384a;border:1px solid #e3b76e8a;box-shadow:inset 0 0 0 4px #0b2434;border-radius:5px;color:#ffdf9f;padding:10px}
+.aidTile b{font:24px var(--brush)}
+.aidTile.chosen,.aidTile.turned,.aidTile:hover:not(:disabled){border-color:#ffdc98;background:#79391e;filter:none}
+.aidTile:disabled{opacity:.89}
+.aidTile.advisory{border-color:#fff09d;outline:3px solid #ffe27b;box-shadow:0 0 14px 5px #ffc43388}
+.wick img{height:119px;width:149px}
+.wick strong{font:42px var(--brush)}
+.wick small{color:#b7dddc;display:block}
+.pearlSet button{width:107px;height:144px}
+.pearlSet i{border-radius:50%;box-shadow:0 0 20px #f7cda974;background:radial-gradient(circle at 39% 28%,white 4%,#f9e4ca 18%,#9bcfd4 49%,#607194 68%,#f7e1c2 80%)}
+.bird,.embers,.chimes,.river,.cutout,.waterActions{display:grid;gap:8px}
+.bird{grid-template-columns:repeat(4,114px)}
+.bird button{height:99px}
+.bird em{position:absolute;right:7px;top:2px;color:#ffcb75}
+.bird img,.embers img,.chimes img{max-width:92px;height:74px}
+.bird .block{background:#23433e}
+.bird .current{background:#2f6560}
+.bird button:not(:disabled){color:#a8f8ef;border-color:#bdf3ca}
+.embers{grid-template-columns:repeat(3,116px)}
+.embers button{height:99px}
+.embers .burning{background:radial-gradient(#e46b24,#56271e)}
+.river{grid-template-columns:repeat(5,109px);gap:4px}
+.river span{height:72px;border:1px solid #89bec845;display:grid;place-items:center;color:#8bb8c8;background:#19435a}
+.river span.here{background:#8eb4bf47;border-color:#ffd17e}
+.river img{height:64px;width:98px}
+.helm button{width:137px}
+.chimes{grid-template-columns:repeat(3,137px);gap:16px}
+.chimes button{height:139px}
+.chimes .lockIn{background:#20605a}
+.drumNotes b{padding:6px 14px;font:28px var(--brush);border:1px solid #af955b66;border-radius:4px}
+.drumNotes .beat{color:#84cbb3}
+.drumNotes .current{color:#73301d;background:#ffe097}
+.rhythm{height:203px;gap:34px}
+.drum span{width:105px;height:105px;display:grid;place-items:center;border-radius:100%;border:4px dotted #80351e;font:36px var(--brush);color:#662b1c;background:#f7cd85}
+.drum{border-radius:100%;border:3px solid #f1ac53;background:#843322;box-shadow:0 10px #7b3721,0 14px #cf9c59}
+.drum1{background:#166453;box-shadow:0 10px #0a4a41,0 14px #cf9c59}
+.drum2{background:#2a5883;box-shadow:0 10px #10385d,0 14px #cf9c59}
+.drum:active{transform:translateY(5px)}
+.cutout{grid-template-columns:repeat(2,154px);gap:4px}
+.cutout button{border-radius:0;height:154px;padding:0;background:#e9bb80;box-shadow:inset 0 0 12px #6a431a44;overflow:hidden}
+.cutout .straight{background:#ffe3a6}
+.cutout span{height:100%;width:100%;background-size:200% 200%;background-repeat:no-repeat}
+.pour{height:170px;align-items:flex-end;gap:54px}
+.liquid{width:138px;height:157px;position:relative;display:grid;place-items:center;overflow:hidden;border:2px solid #f0da99;border-top:0;border-radius:0 0 42px 42px;box-shadow:inset 0 -12px 14px #09607477}
+.liquid:first-child{height:96px}
+.liquid i{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(#98f4e0,#388bba)}
+.liquid b{font:30px var(--brush);z-index:2;text-shadow:0 1px 6px #082234}
+.waterActions{grid-template-columns:repeat(2,162px)}
+.waterActions button{padding:6px 16px}
+.waterActions button:disabled{opacity:.55}
+.ovens button{height:257px;width:172px}
+.cinders{height:72px;display:flex;align-items:end}
+.cinders img{width:30px;height:57px;margin:0 -5px}
+.ovens button>img{width:135px;height:86px}
+.names button{width:173px;height:196px}
+.names img{width:155px;height:128px}
+.poem{font:24px var(--brush);color:#ffd49d}
+

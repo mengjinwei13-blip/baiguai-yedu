@@ -1,0 +1,36 @@
+{
+  "offline": {
+    "sha256": "3a12b2fd4d17ba818d9e583f6a65638491389fcddbac1b19bbfa586a784c7a6f",
+    "bytes": 84032933
+  },
+  "files": {
+    "玩法说明.txt": "0748adca6bba9b9967d0c7213a8e8f05c069a0fd3bc91432e41e06828129cd2b",
+    "百怪夜渡.html": "e08b4a6cc8e0097e7681374e537b3427015a443be925fe66614ef8e6cb24f9ea",
+    "授权说明\\MaShanZheng-OFL.txt": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+    "授权说明\\Three.js-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "授权说明\\ZhiMangXing-OFL.txt": "10947328199e369a3e6b4a67e8e5507ed99d5bbb264a1f156415aa9b665e4d15"
+  },
+  "program": "5408e5f143fabb176034e3e1f4f9cdbace7200d8298002018a02485a1b05cd98",
+  "media": "26fdc116edef4015195ff8ff6531e64a507d2859a95ec85553b7945afd3ce3a3",
+  "css": "3142bb216fc0b907372c8f0744a33681c3b8db69a91efc0f218daaad5dd91ec8",
+  "tourAssets": [
+    "26fdc116edef",
+    "904b45eb778e",
+    "3142bb216fc0"
+  ],
+  "tourSave": "19ba744b6eb4a7a04af39cb89551090e8428ab9408c325f9b3fd3058a471fdf6",
+  "reel": "096699300e8fc8ab18ba77f433ea679cf721b82f61d5f684c06e22372304de3d",
+  "verifiedReportHashes": {
+    "five-seals.json": "fe1d1783c496f8a7f00d3a1594eb5d909565171a27b40b5350aafaf7ed4d4b62",
+    "journey.json": "a6cde32bdbd914fc21e29561cff207157a6883ca53d0fe59536e436008e727fc",
+    "postgame.json": "7cbad6f90a399f6b4fc44312051b631edf7ce6091fc672536ccad7a7a67064b9",
+    "rehearsal-canvas.json": "31c758dfe071ce340f01b391f13b4d25a43598ffe6ce3527512f3c840e6f3346",
+    "rehearsal-webgl.json": "24cb1174971f8a9de01fde4f86d372c599f04730ce545b88aa5d9aef1ef11bf2",
+    "showreel.json": "92644353b04a33a2623cacd19154df4bd30caf6b696fa8831de6df890660e506",
+    "skills.json": "881aa7a1c7ff997e817915a7a0fe25d6d23fd50ff50bb2513d6365b9252f438e",
+    "sound-audit.json": "0b30f6d96b9051288561b4c458eafcf2d2479e0af11318216602069b011da1ff",
+    "standalone.json": "493dd4946bf6ab54ebe619f9a16ee77c82838d8f8537a15f6e10ef50e4a8f6d8",
+    "stress-canvas.json": "ced3eebd943bf9de509a95decc0525352f1eca4c7409e99f016700177af12a5f",
+    "stress-webgl.json": "0aac4609c7b8875e8b2d32727228659beaa2601b04ff44979ba48f2d86dfac15"
+  }
+}

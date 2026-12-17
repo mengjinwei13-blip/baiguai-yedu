@@ -1,0 +1,343 @@
+{
+  "summary": {
+    "lengths": [
+      6912,
+      4320
+    ],
+    "regions": 10,
+    "totalLength": 112320,
+    "maps": 100,
+    "ambientImages": 35,
+    "samples": 18760,
+    "minimumMainGap": 61,
+    "minimumInnerGap": 57,
+    "worldPixels": 112340,
+    "maxLowCost": 4,
+    "maxCost": 24
+  },
+  "report": [
+    {
+      "zone": "落灯渡",
+      "main": 23,
+      "travel": [
+        340,
+        408
+      ],
+      "spacing": 84.5,
+      "doors": [
+        1868,
+        5241
+      ],
+      "weather": [
+        12,
+        2
+      ],
+      "secret": "沉灯栈",
+      "innerBefore": 9,
+      "innerAfter": 9,
+      "secretTravel": [
+        340,
+        403
+      ],
+      "secretSpacing": 64.5,
+      "companions": [
+        "无相灵",
+        "河伯"
+      ],
+      "innerWeather": [
+        8,
+        2
+      ]
+    },
+    {
+      "zone": "回声林",
+      "main": 22,
+      "travel": [
+        340,
+        408
+      ],
+      "spacing": 86.5,
+      "doors": [
+        1895,
+        4900
+      ],
+      "weather": [
+        14,
+        2
+      ],
+      "secret": "听风径",
+      "innerBefore": 9,
+      "innerAfter": 8,
+      "secretTravel": [
+        340,
+        408
+      ],
+      "secretSpacing": 154,
+      "companions": [
+        "白猿"
+      ],
+      "innerWeather": [
+        14,
+        2
+      ]
+    },
+    {
+      "zone": "古烽台",
+      "main": 22,
+      "travel": [
+        340,
+        408
+      ],
+      "spacing": 72,
+      "doors": [
+        1820,
+        4647
+      ],
+      "weather": [
+        4,
+        3
+      ],
+      "secret": "衔石壁",
+      "innerBefore": 9,
+      "innerAfter": 8,
+      "secretTravel": [
+        346,
+        408
+      ],
+      "secretSpacing": 122,
+      "companions": [
+        "精卫"
+      ],
+      "innerWeather": [
+        4,
+        3
+      ]
+    },
+    {
+      "zone": "芦花洲",
+      "main": 23,
+      "travel": [
+        340,
+        408
+      ],
+      "spacing": 61,
+      "doors": [
+        2146,
+        5387
+      ],
+      "weather": [
+        4,
+        3
+      ],
+      "secret": "镜水窟",
+      "innerBefore": 9,
+      "innerAfter": 8,
+      "secretTravel": [
+        340,
+        401
+      ],
+      "secretSpacing": 160,
+      "companions": [
+        "相柳"
+      ],
+      "innerWeather": [
+        14,
+        4
+      ]
+    },
+    {
+      "zone": "鸣沙关",
+      "main": 22,
+      "travel": [
+        340,
+        403
+      ],
+      "spacing": 91,
+      "doors": [
+        1493,
+        4671
+      ],
+      "weather": [
+        8,
+        3
+      ],
+      "secret": "残垣宫",
+      "innerBefore": 9,
+      "innerAfter": 9,
+      "secretTravel": [
+        340,
+        403
+      ],
+      "secretSpacing": 89.5,
+      "companions": [
+        "空桑客",
+        "陆吾"
+      ],
+      "innerWeather": [
+        8,
+        3
+      ]
+    },
+    {
+      "zone": "铜雨寨",
+      "main": 22,
+      "travel": [
+        340,
+        408
+      ],
+      "spacing": 79.5,
+      "doors": [
+        2222,
+        4916
+      ],
+      "weather": [
+        18,
+        3
+      ],
+      "secret": "雨师台",
+      "innerBefore": 9,
+      "innerAfter": 8,
+      "secretTravel": [
+        344,
+        408
+      ],
+      "secretSpacing": 146,
+      "companions": [
+        "风伯"
+      ],
+      "innerWeather": [
+        18,
+        3
+      ]
+    },
+    {
+      "zone": "不夜坊",
+      "main": 22,
+      "travel": [
+        340,
+        408
+      ],
+      "spacing": 84.5,
+      "doors": [
+        2928,
+        5437
+      ],
+      "weather": [
+        8,
+        2
+      ],
+      "secret": "守岁街",
+      "innerBefore": 9,
+      "innerAfter": 8,
+      "secretTravel": [
+        340,
+        408
+      ],
+      "secretSpacing": 142,
+      "companions": [
+        "年兽"
+      ],
+      "innerWeather": [
+        12,
+        2
+      ]
+    },
+    {
+      "zone": "霜华岭",
+      "main": 22,
+      "travel": [
+        340,
+        408
+      ],
+      "spacing": 92,
+      "doors": [
+        2236,
+        4595
+      ],
+      "weather": [
+        6,
+        3
+      ],
+      "secret": "寒桂潭",
+      "innerBefore": 9,
+      "innerAfter": 8,
+      "secretTravel": [
+        340,
+        404
+      ],
+      "secretSpacing": 147,
+      "companions": [
+        "月蟾"
+      ],
+      "innerWeather": [
+        6,
+        3
+      ]
+    },
+    {
+      "zone": "赤熔渊",
+      "main": 22,
+      "travel": [
+        340,
+        407
+      ],
+      "spacing": 92,
+      "doors": [
+        1680,
+        5474
+      ],
+      "weather": [
+        24,
+        4
+      ],
+      "secret": "日坠炉",
+      "innerBefore": 9,
+      "innerAfter": 8,
+      "secretTravel": [
+        343,
+        407
+      ],
+      "secretSpacing": 166.5,
+      "companions": [
+        "三足乌"
+      ],
+      "innerWeather": [
+        24,
+        4
+      ]
+    },
+    {
+      "zone": "云中阙",
+      "main": 22,
+      "travel": [
+        341,
+        408
+      ],
+      "spacing": 100,
+      "doors": [
+        2014,
+        4733
+      ],
+      "weather": [
+        5,
+        3
+      ],
+      "secret": "北冥隙",
+      "innerBefore": 9,
+      "innerAfter": 9,
+      "secretTravel": [
+        341,
+        408
+      ],
+      "secretSpacing": 57,
+      "companions": [
+        "太虚鲸",
+        "鲲鹏"
+      ],
+      "innerWeather": [
+        8,
+        2
+      ]
+    }
+  ]
+}

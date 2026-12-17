@@ -1,0 +1,39 @@
+.el.wuxiang{width:auto;min-width:42px;border-radius:14px;padding:0 4px;white-space:nowrap;font-size:15px}
+.fighterSeal .el.wuxiang{font-size:27px;letter-spacing:1px}
+.actor .el.wuxiang,.intent .el.wuxiang{font-size:14px}
+.swapHint{font-size:16px}
+.lineup .mate:has(.swapHint){height:327px}
+.firstNotes article,.noteItem,.primer,.initialBag>div{display:flex;gap:20px;align-items:center}
+.firstNotes article{padding:12px 5px;border-bottom:1px solid #7f4c2744}
+.firstNotes article img{width:124px;height:124px}
+.firstNotes article h3,.primer h3{color:#8a2e20;margin-bottom:5px}
+.firstNotes article:last-child{border:0}
+.firstNotes p{font-size:19px}
+.firstNotes.compact article img{width:78px;height:78px}
+.firstNotes.compact article h3{font-size:23px;margin:0}
+.firstNotes.compact article p{font-size:18px;line-height:1.6}
+.firstNotes.compact article{padding:7px 14px;gap:24px}
+.noteGrid,.initialBag{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+.noteGrid{grid-template-rows:repeat(4,97px)}
+.noteItem,.initialBag>div{background:#ac67210e;border:1px solid #84512155;border-radius:5px;text-align:left;padding:7px 18px}
+.noteItem img{width:74px;height:74px}
+.noteItem strong{font:24px var(--brush)}
+.noteItem:hover{background:#d5ae6a42;color:#8a2e20}
+.noteItem svg{color:#326956;margin-left:auto}
+.initialBag{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.initialBag img{width:61px;height:61px}
+.initialBag small{display:block;font-size:17px}
+.initialBag b{font:24px var(--brush)}
+.primer>div:first-child{position:relative;width:334px;flex:none;display:flex;align-items:end;justify-content:center}
+.primer img:first-child{width:223px;height:237px}
+.primer img+img{width:129px;height:125px;margin-left:-37px}
+.primer p{margin:10px auto 0}
+.firstWalk .row small{font-size:17px;margin-right:auto}
+.notebook .row .text{margin-right:auto}
+#panel .settingBox{width:968px}
+
+
+.abroad{display:block;width:100%;text-align:center;margin:10px auto -10px;padding:6px 20px;color:#fff0c8;background:#18554e;font-size:18px}
+
+.noteItem img,.firstNotes article img{background:radial-gradient(ellipse,#11464722,transparent 73%)}
+.noteItem img.emblem,.firstNotes article img.emblem{background:radial-gradient(circle,#113b44,#385c59 62%,transparent 63%)}

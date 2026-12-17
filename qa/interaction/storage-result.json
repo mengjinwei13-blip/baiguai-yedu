@@ -1,0 +1,13 @@
+{
+  "start": {
+    "saveFailed": true,
+    "title": "自动存档不可用，可在设置里导出灯簿。"
+  },
+  "afterFight": {
+    "modal": "",
+    "combat": true
+  },
+  "exportedSlot": true,
+  "home": true,
+  "errors": []
+}

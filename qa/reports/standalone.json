@@ -1,0 +1,42 @@
+[
+  {
+    "gpu": false,
+    "chrome": "158.0.8127.89",
+    "hash": "e08b4a6cc8e0097e7681374e537b3427015a443be925fe66614ef8e6cb24f9ea",
+    "bytes": 111781378,
+    "errors": [],
+    "debug": false,
+    "online": false,
+    "urls": [],
+    "export": true,
+    "import": true,
+    "firstBattle": true,
+    "resume": true,
+    "gateLocked": true,
+    "gateOpened": true,
+    "dex": 64,
+    "ranks": true,
+    "keepers": true,
+    "commands": 128
+  },
+  {
+    "gpu": true,
+    "chrome": "158.0.8127.89",
+    "hash": "e08b4a6cc8e0097e7681374e537b3427015a443be925fe66614ef8e6cb24f9ea",
+    "bytes": 111781378,
+    "errors": [],
+    "debug": false,
+    "online": false,
+    "urls": [],
+    "export": true,
+    "import": true,
+    "firstBattle": true,
+    "resume": true,
+    "gateLocked": true,
+    "gateOpened": true,
+    "dex": 64,
+    "ranks": true,
+    "keepers": true,
+    "commands": 128
+  }
+]

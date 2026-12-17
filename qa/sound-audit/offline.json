@@ -1,0 +1,1959 @@
+{
+  "game": "5408e5f143fabb17",
+  "src": {
+    "performance": "e341e8a7b60f9a06",
+    "choreography": "46a76ca1a3cbe48f",
+    "forms": "a49b562812ade310",
+    "audio": "5ffba8815cdff488",
+    "voices": "51f5a7d4770282a6",
+    "combat": "940149f615f9e9fd",
+    "effects": "fd356ba29e18db39",
+    "vision": "fb62a17602d3c9da",
+    "main": "d90128fb94ffe3ab",
+    "stage": "b73f74d3c8672cc1",
+    "ui": "3fe64f4a070ec5a0",
+    "lore": "b340418bc3d6d145"
+  },
+  "maxPoseJump": 0.02383,
+  "rare": {
+    "count": 33,
+    "distinct": 33,
+    "scenes": [
+      {
+        "name": "泪成珠",
+        "species": "鲛人",
+        "items": 435,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_pearl",
+          "orb"
+        ],
+        "scene": "be9b38bde376e2eb"
+      },
+      {
+        "name": "回潮",
+        "species": "王六郎",
+        "items": 270,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_wave",
+          "boat",
+          "lotus"
+        ],
+        "scene": "34594718a477ad9f"
+      },
+      {
+        "name": "传书",
+        "species": "青鸟",
+        "items": 270,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_letter",
+          "ink_feather"
+        ],
+        "scene": "61ea9f7324770bf8"
+      },
+      {
+        "name": "青丘梦",
+        "species": "九尾狐",
+        "items": 195,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_moon",
+          "ink_flame"
+        ],
+        "scene": "ad1b404a19677237"
+      },
+      {
+        "name": "独角裁",
+        "species": "獬豸",
+        "items": 90,
+        "fx": [
+          "shadow",
+          "ink_fang"
+        ],
+        "scene": "babb33eb84e491ab"
+      },
+      {
+        "name": "赤羽烽",
+        "species": "毕方",
+        "items": 150,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_feather"
+        ],
+        "scene": "baeb7ec724c794d9"
+      },
+      {
+        "name": "赤鳞盾",
+        "species": "横公鱼",
+        "items": 120,
+        "fx": [
+          "shadow",
+          "gatefx",
+          "ink_pearl",
+          "ink_shell"
+        ],
+        "scene": "225cd79265748a46"
+      },
+      {
+        "name": "千帆幻",
+        "species": "蜃龙",
+        "items": 255,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_wave",
+          "ink_boat"
+        ],
+        "scene": "5650308ee28ddf32"
+      },
+      {
+        "name": "裂石",
+        "species": "驳",
+        "items": 165,
+        "fx": [
+          "shadow",
+          "ink_shard"
+        ],
+        "scene": "7947f18a126a3bba"
+      },
+      {
+        "name": "逆风刃",
+        "species": "穷奇",
+        "items": 75,
+        "fx": [
+          "shadow",
+          "ink_gust"
+        ],
+        "scene": "8263177a9d937146"
+      },
+      {
+        "name": "吞象",
+        "species": "巴蛇",
+        "items": 45,
+        "fx": [
+          "shadow",
+          "ink_fang"
+        ],
+        "scene": "23ebfa986de2a59d"
+      },
+      {
+        "name": "震山雷",
+        "species": "雷公",
+        "items": 120,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_bolt"
+        ],
+        "scene": "1bca805de51ab35c"
+      },
+      {
+        "name": "勾魂",
+        "species": "无常",
+        "items": 195,
+        "fx": [
+          "shadow",
+          "ink_chain"
+        ],
+        "scene": "cb505a65b3123259"
+      },
+      {
+        "name": "巡夜戟",
+        "species": "夜叉",
+        "items": 120,
+        "fx": [
+          "shadow",
+          "ink_spear"
+        ],
+        "scene": "fd194623172a5e77"
+      },
+      {
+        "name": "食月",
+        "species": "天狗",
+        "items": 90,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_moon",
+          "ink_fang"
+        ],
+        "scene": "021b7ab07c0e26d1"
+      },
+      {
+        "name": "北冥潮",
+        "species": "玄武",
+        "items": 285,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_wave",
+          "gatefx",
+          "ink_shell"
+        ],
+        "scene": "e54006c37d8ea7a1"
+      },
+      {
+        "name": "金乌坠",
+        "species": "火鸦",
+        "items": 60,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_sun"
+        ],
+        "scene": "1b21994caf411aea"
+      },
+      {
+        "name": "开天",
+        "species": "烛龙",
+        "items": 75,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_sun",
+          "orb"
+        ],
+        "scene": "97389c7909401ecb"
+      },
+      {
+        "name": "涅槃炎",
+        "species": "凤凰",
+        "items": 225,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_sun",
+          "ink_feather"
+        ],
+        "scene": "81f5321928fa260f"
+      },
+      {
+        "name": "翼雨破",
+        "species": "应龙",
+        "items": 780,
+        "fx": [
+          "shadow",
+          "halo",
+          "gatefx",
+          "door9",
+          "ink_feather",
+          "spark",
+          "orb",
+          "ink_spear"
+        ],
+        "scene": "d9c7ec00dfe2bde3"
+      },
+      {
+        "name": "漩涡印",
+        "species": "河伯",
+        "items": 330,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_wave",
+          "gatefx",
+          "ink_drop"
+        ],
+        "scene": "e64d5b1ecc24c676"
+      },
+      {
+        "name": "松间月",
+        "species": "白猿",
+        "items": 195,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_moon",
+          "ink_leaf"
+        ],
+        "scene": "f07a31cdc4ae78d1"
+      },
+      {
+        "name": "填海石",
+        "species": "精卫",
+        "items": 285,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_wave",
+          "ink_shard"
+        ],
+        "scene": "d177917feb95f557"
+      },
+      {
+        "name": "九川缚",
+        "species": "相柳",
+        "items": 300,
+        "fx": [
+          "shadow",
+          "halo",
+          "orb",
+          "ink_wave"
+        ],
+        "scene": "3a5cf905d9990cc8"
+      },
+      {
+        "name": "开明镇",
+        "species": "陆吾",
+        "items": 285,
+        "fx": [
+          "shadow",
+          "door4",
+          "spark"
+        ],
+        "scene": "b8a2321c8fbfea04"
+      },
+      {
+        "name": "卷云诀",
+        "species": "风伯",
+        "items": 90,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_gust"
+        ],
+        "scene": "f108fa1d5bf52dbb"
+      },
+      {
+        "name": "爆竹响",
+        "species": "年兽",
+        "items": 435,
+        "fx": [
+          "shadow",
+          "spark"
+        ],
+        "scene": "ccf9f0cf13174692"
+      },
+      {
+        "name": "桂子露",
+        "species": "月蟾",
+        "items": 225,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_moon",
+          "ink_drop",
+          "ink_petal"
+        ],
+        "scene": "4f65ebb45ff8c678"
+      },
+      {
+        "name": "日轮斩",
+        "species": "三足乌",
+        "items": 105,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_sun",
+          "ink_blade"
+        ],
+        "scene": "2ae4a9dd83ec0e0e"
+      },
+      {
+        "name": "垂天翼",
+        "species": "鲲鹏",
+        "items": 360,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_wave",
+          "ink_feather"
+        ],
+        "scene": "9909c00b62dce784"
+      },
+      {
+        "name": "太初环",
+        "species": "无相灵",
+        "items": 180,
+        "fx": [
+          "shadow",
+          "halo",
+          "gatefx",
+          "ink_jade",
+          "ink_comet"
+        ],
+        "scene": "e7e0f1f252d15338"
+      },
+      {
+        "name": "空桑回响",
+        "species": "空桑客",
+        "items": 525,
+        "fx": [
+          "shadow",
+          "halo",
+          "orb",
+          "ink_leaf",
+          "lotus"
+        ],
+        "scene": "526d071361062c55"
+      },
+      {
+        "name": "天游",
+        "species": "太虚鲸",
+        "items": 570,
+        "fx": [
+          "shadow",
+          "halo",
+          "ink_wave",
+          "spark",
+          "orb"
+        ],
+        "scene": "3a5f82b1e4472383"
+      }
+    ]
+  },
+  "demoTests": [
+    {
+      "name": "肥遗",
+      "a": "旱火",
+      "b": "破晓",
+      "ms": [
+        805,
+        560
+      ],
+      "px": 47.946,
+      "peak": 88.196,
+      "sameFrame": 1,
+      "pose": [
+        "rise",
+        "flash"
+      ],
+      "fx": [
+        "fork",
+        "lance"
+      ],
+      "voice": [
+        "fire",
+        "wind"
+      ]
+    },
+    {
+      "name": "鸣蛇",
+      "a": "磬音",
+      "b": "安魂铃",
+      "ms": [
+        805,
+        680
+      ],
+      "px": 50.105,
+      "peak": 79.628,
+      "sameFrame": 1,
+      "pose": [
+        "reel",
+        "bow"
+      ],
+      "fx": [
+        "echo",
+        "chime"
+      ],
+      "voice": [
+        "bell",
+        "bell"
+      ]
+    },
+    {
+      "name": "肥遗",
+      "a": "旱火",
+      "b": "护铃",
+      "ms": [
+        805,
+        660
+      ],
+      "px": 50.18,
+      "peak": 138.221,
+      "sameFrame": 0.767,
+      "pose": [
+        "rise",
+        "reel"
+      ],
+      "fx": [
+        "fork",
+        "shield"
+      ],
+      "voice": [
+        "fire",
+        "bell"
+      ]
+    },
+    {
+      "name": "蚌精",
+      "a": "明珠照",
+      "b": "护铃",
+      "ms": [
+        805,
+        660
+      ],
+      "px": 52.345,
+      "peak": 105.417,
+      "sameFrame": 1,
+      "pose": [
+        "float",
+        "reel"
+      ],
+      "fx": [
+        "orbit",
+        "shield"
+      ],
+      "voice": [
+        "glass",
+        "bell"
+      ]
+    },
+    {
+      "name": "麒麟",
+      "a": "麟角佑",
+      "b": "护铃",
+      "ms": [
+        805,
+        660
+      ],
+      "px": 57.424,
+      "peak": 116.026,
+      "sameFrame": 0.875,
+      "pose": [
+        "leap",
+        "reel"
+      ],
+      "fx": [
+        "constellation",
+        "shield"
+      ],
+      "voice": [
+        "bell",
+        "bell"
+      ]
+    },
+    {
+      "name": "朱厌",
+      "a": "兵燹",
+      "b": "留爪",
+      "ms": [
+        805,
+        575
+      ],
+      "px": 58.394,
+      "peak": 105.076,
+      "sameFrame": 0.783,
+      "pose": [
+        "pounce",
+        "pounce"
+      ],
+      "fx": [
+        "cut",
+        "cut"
+      ],
+      "voice": [
+        "steel",
+        "skin"
+      ]
+    },
+    {
+      "name": "麒麟",
+      "a": "麟角佑",
+      "b": "留爪",
+      "ms": [
+        805,
+        575
+      ],
+      "px": 60.525,
+      "peak": 127.358,
+      "sameFrame": 1,
+      "pose": [
+        "leap",
+        "pounce"
+      ],
+      "fx": [
+        "constellation",
+        "cut"
+      ],
+      "voice": [
+        "bell",
+        "skin"
+      ]
+    },
+    {
+      "name": "蚌精",
+      "a": "明珠照",
+      "b": "回春",
+      "ms": [
+        805,
+        730
+      ],
+      "px": 63.132,
+      "peak": 112.542,
+      "sameFrame": 0.825,
+      "pose": [
+        "float",
+        "bow"
+      ],
+      "fx": [
+        "orbit",
+        "heal"
+      ],
+      "voice": [
+        "glass",
+        "flute"
+      ]
+    },
+    {
+      "name": "鸣蛇",
+      "a": "磬音",
+      "b": "回春",
+      "ms": [
+        805,
+        730
+      ],
+      "px": 63.878,
+      "peak": 106.368,
+      "sameFrame": 0.742,
+      "pose": [
+        "reel",
+        "bow"
+      ],
+      "fx": [
+        "echo",
+        "heal"
+      ],
+      "voice": [
+        "bell",
+        "flute"
+      ]
+    },
+    {
+      "name": "麒麟",
+      "a": "麟角佑",
+      "b": "破晓",
+      "ms": [
+        805,
+        560
+      ],
+      "px": 73.148,
+      "peak": 146.441,
+      "sameFrame": 0.892,
+      "pose": [
+        "leap",
+        "flash"
+      ],
+      "fx": [
+        "constellation",
+        "lance"
+      ],
+      "voice": [
+        "bell",
+        "wind"
+      ]
+    },
+    {
+      "name": "蚌精",
+      "a": "明珠照",
+      "b": "安魂铃",
+      "ms": [
+        805,
+        680
+      ],
+      "px": 73.717,
+      "peak": 130.136,
+      "sameFrame": 0.683,
+      "pose": [
+        "float",
+        "bow"
+      ],
+      "fx": [
+        "orbit",
+        "chime"
+      ],
+      "voice": [
+        "glass",
+        "bell"
+      ]
+    },
+    {
+      "name": "肥遗",
+      "a": "旱火",
+      "b": "回春",
+      "ms": [
+        805,
+        730
+      ],
+      "px": 75.57,
+      "peak": 205.691,
+      "sameFrame": 0.842,
+      "pose": [
+        "rise",
+        "bow"
+      ],
+      "fx": [
+        "fork",
+        "heal"
+      ],
+      "voice": [
+        "fire",
+        "flute"
+      ]
+    },
+    {
+      "name": "肥遗",
+      "a": "旱火",
+      "b": "燎原",
+      "ms": [
+        805,
+        875
+      ],
+      "px": 76.625,
+      "peak": 155.891,
+      "sameFrame": 0.842,
+      "pose": [
+        "rise",
+        "rise"
+      ],
+      "fx": [
+        "fork",
+        "flame"
+      ],
+      "voice": [
+        "fire",
+        "fire"
+      ]
+    },
+    {
+      "name": "肥遗",
+      "a": "旱火",
+      "b": "留爪",
+      "ms": [
+        805,
+        575
+      ],
+      "px": 78.256,
+      "peak": 158.713,
+      "sameFrame": 0.892,
+      "pose": [
+        "rise",
+        "pounce"
+      ],
+      "fx": [
+        "fork",
+        "cut"
+      ],
+      "voice": [
+        "fire",
+        "skin"
+      ]
+    },
+    {
+      "name": "鸣蛇",
+      "a": "磬音",
+      "b": "护铃",
+      "ms": [
+        805,
+        660
+      ],
+      "px": 79.429,
+      "peak": 144.014,
+      "sameFrame": 0.683,
+      "pose": [
+        "reel",
+        "reel"
+      ],
+      "fx": [
+        "echo",
+        "shield"
+      ],
+      "voice": [
+        "bell",
+        "bell"
+      ]
+    },
+    {
+      "name": "麒麟",
+      "a": "麟角佑",
+      "b": "回春",
+      "ms": [
+        805,
+        730
+      ],
+      "px": 86.583,
+      "peak": 177.997,
+      "sameFrame": 0.917,
+      "pose": [
+        "leap",
+        "bow"
+      ],
+      "fx": [
+        "constellation",
+        "heal"
+      ],
+      "voice": [
+        "bell",
+        "flute"
+      ]
+    },
+    {
+      "name": "蚌精",
+      "a": "明珠照",
+      "b": "留爪",
+      "ms": [
+        805,
+        575
+      ],
+      "px": 88.062,
+      "peak": 198.243,
+      "sameFrame": 0.875,
+      "pose": [
+        "float",
+        "pounce"
+      ],
+      "fx": [
+        "orbit",
+        "cut"
+      ],
+      "voice": [
+        "glass",
+        "skin"
+      ]
+    },
+    {
+      "name": "乘黄",
+      "a": "驰风",
+      "b": "留爪",
+      "ms": [
+        805,
+        575
+      ],
+      "px": 88.535,
+      "peak": 128.139,
+      "sameFrame": 1,
+      "pose": [
+        "flash",
+        "pounce"
+      ],
+      "fx": [
+        "fly",
+        "cut"
+      ],
+      "voice": [
+        "wind",
+        "skin"
+      ]
+    },
+    {
+      "name": "蚌精",
+      "a": "明珠照",
+      "b": "破晓",
+      "ms": [
+        805,
+        560
+      ],
+      "px": 93.758,
+      "peak": 237.393,
+      "sameFrame": 0.767,
+      "pose": [
+        "float",
+        "flash"
+      ],
+      "fx": [
+        "orbit",
+        "lance"
+      ],
+      "voice": [
+        "glass",
+        "wind"
+      ]
+    },
+    {
+      "name": "肥遗",
+      "a": "旱火",
+      "b": "安魂铃",
+      "ms": [
+        805,
+        680
+      ],
+      "px": 100.354,
+      "peak": 206.009,
+      "sameFrame": 0.8,
+      "pose": [
+        "rise",
+        "bow"
+      ],
+      "fx": [
+        "fork",
+        "chime"
+      ],
+      "voice": [
+        "fire",
+        "bell"
+      ]
+    },
+    {
+      "name": "麒麟",
+      "a": "麟角佑",
+      "b": "安魂铃",
+      "ms": [
+        805,
+        680
+      ],
+      "px": 101.895,
+      "peak": 219.193,
+      "sameFrame": 0.792,
+      "pose": [
+        "leap",
+        "bow"
+      ],
+      "fx": [
+        "constellation",
+        "chime"
+      ],
+      "voice": [
+        "bell",
+        "bell"
+      ]
+    },
+    {
+      "name": "朱厌",
+      "a": "兵燹",
+      "b": "护铃",
+      "ms": [
+        805,
+        660
+      ],
+      "px": 108.221,
+      "peak": 201.56,
+      "sameFrame": 0.725,
+      "pose": [
+        "pounce",
+        "reel"
+      ],
+      "fx": [
+        "cut",
+        "shield"
+      ],
+      "voice": [
+        "steel",
+        "bell"
+      ]
+    },
+    {
+      "name": "鸣蛇",
+      "a": "磬音",
+      "b": "破晓",
+      "ms": [
+        805,
+        560
+      ],
+      "px": 110.196,
+      "peak": 274.728,
+      "sameFrame": 0.8,
+      "pose": [
+        "reel",
+        "flash"
+      ],
+      "fx": [
+        "echo",
+        "lance"
+      ],
+      "voice": [
+        "bell",
+        "wind"
+      ]
+    },
+    {
+      "name": "朱厌",
+      "a": "兵燹",
+      "b": "破晓",
+      "ms": [
+        805,
+        560
+      ],
+      "px": 115.557,
+      "peak": 229.185,
+      "sameFrame": 0.7,
+      "pose": [
+        "pounce",
+        "flash"
+      ],
+      "fx": [
+        "cut",
+        "lance"
+      ],
+      "voice": [
+        "steel",
+        "wind"
+      ]
+    },
+    {
+      "name": "鸣蛇",
+      "a": "磬音",
+      "b": "留爪",
+      "ms": [
+        805,
+        575
+      ],
+      "px": 139.982,
+      "peak": 280.497,
+      "sameFrame": 0.792,
+      "pose": [
+        "reel",
+        "pounce"
+      ],
+      "fx": [
+        "echo",
+        "cut"
+      ],
+      "voice": [
+        "bell",
+        "skin"
+      ]
+    },
+    {
+      "name": "朱厌",
+      "a": "兵燹",
+      "b": "安魂铃",
+      "ms": [
+        805,
+        680
+      ],
+      "px": 143.561,
+      "peak": 330.019,
+      "sameFrame": 0.592,
+      "pose": [
+        "pounce",
+        "bow"
+      ],
+      "fx": [
+        "cut",
+        "chime"
+      ],
+      "voice": [
+        "steel",
+        "bell"
+      ]
+    },
+    {
+      "name": "乘黄",
+      "a": "驰风",
+      "b": "破晓",
+      "ms": [
+        805,
+        560
+      ],
+      "px": 143.578,
+      "peak": 246.375,
+      "sameFrame": 0.892,
+      "pose": [
+        "flash",
+        "flash"
+      ],
+      "fx": [
+        "fly",
+        "lance"
+      ],
+      "voice": [
+        "wind",
+        "wind"
+      ]
+    },
+    {
+      "name": "乘黄",
+      "a": "驰风",
+      "b": "护铃",
+      "ms": [
+        805,
+        660
+      ],
+      "px": 147.137,
+      "peak": 249.002,
+      "sameFrame": 0.875,
+      "pose": [
+        "flash",
+        "reel"
+      ],
+      "fx": [
+        "fly",
+        "shield"
+      ],
+      "voice": [
+        "wind",
+        "bell"
+      ]
+    },
+    {
+      "name": "朱厌",
+      "a": "兵燹",
+      "b": "回春",
+      "ms": [
+        805,
+        730
+      ],
+      "px": 147.467,
+      "peak": 280.614,
+      "sameFrame": 0.85,
+      "pose": [
+        "pounce",
+        "bow"
+      ],
+      "fx": [
+        "cut",
+        "heal"
+      ],
+      "voice": [
+        "steel",
+        "flute"
+      ]
+    },
+    {
+      "name": "乘黄",
+      "a": "驰风",
+      "b": "安魂铃",
+      "ms": [
+        805,
+        680
+      ],
+      "px": 182.62,
+      "peak": 357.586,
+      "sameFrame": 0.792,
+      "pose": [
+        "flash",
+        "bow"
+      ],
+      "fx": [
+        "fly",
+        "chime"
+      ],
+      "voice": [
+        "wind",
+        "bell"
+      ]
+    },
+    {
+      "name": "乘黄",
+      "a": "驰风",
+      "b": "回春",
+      "ms": [
+        805,
+        730
+      ],
+      "px": 183.148,
+      "peak": 319.647,
+      "sameFrame": 0.917,
+      "pose": [
+        "flash",
+        "bow"
+      ],
+      "fx": [
+        "fly",
+        "heal"
+      ],
+      "voice": [
+        "wind",
+        "flute"
+      ]
+    }
+  ],
+  "mechanics": {
+    "species": 64,
+    "neutralPets": [
+      "无相灵",
+      "空桑客",
+      "太虚鲸"
+    ],
+    "attributes": [
+      "木",
+      "土",
+      "水",
+      "火",
+      "金",
+      "无相"
+    ],
+    "damageCases": 36864,
+    "neutralDamageCases": 3375,
+    "skills": 91
+  },
+  "motion": {
+    "samples": 120,
+    "pairs": 4992,
+    "min": 32.622,
+    "median": 86.487,
+    "nearest": [
+      {
+        "name": "耳鼠",
+        "a": "飞叶斩",
+        "b": "蚀骨",
+        "ms": [
+          805,
+          745
+        ],
+        "px": 32.622,
+        "peak": 47.448,
+        "sameFrame": 1,
+        "pose": [
+          "sweep",
+          "dive"
+        ],
+        "fx": [
+          "cut",
+          "cut"
+        ],
+        "voice": [
+          "bamboo",
+          "steel"
+        ]
+      },
+      {
+        "name": "讙",
+        "a": "留爪",
+        "b": "蚀骨",
+        "ms": [
+          575,
+          745
+        ],
+        "px": 32.648,
+        "peak": 55.419,
+        "sameFrame": 1,
+        "pose": [
+          "pounce",
+          "dive"
+        ],
+        "fx": [
+          "cut",
+          "cut"
+        ],
+        "voice": [
+          "skin",
+          "steel"
+        ]
+      },
+      {
+        "name": "空桑客",
+        "a": "空桑回响",
+        "b": "安魂铃",
+        "ms": [
+          1140,
+          752
+        ],
+        "px": 34.867,
+        "peak": 59.018,
+        "sameFrame": 1,
+        "pose": [
+          "chant",
+          "bow"
+        ],
+        "fx": [
+          "echo",
+          "chime"
+        ],
+        "voice": [
+          "bamboo",
+          "bell"
+        ]
+      },
+      {
+        "name": "耳鼠",
+        "a": "飞叶斩",
+        "b": "留爪",
+        "ms": [
+          805,
+          575
+        ],
+        "px": 35.939,
+        "peak": 67.54,
+        "sameFrame": 1,
+        "pose": [
+          "sweep",
+          "pounce"
+        ],
+        "fx": [
+          "cut",
+          "cut"
+        ],
+        "voice": [
+          "bamboo",
+          "skin"
+        ]
+      },
+      {
+        "name": "当康",
+        "a": "丰年",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 36.534,
+        "peak": 65.934,
+        "sameFrame": 0.725,
+        "pose": [
+          "stamp",
+          "reel"
+        ],
+        "fx": [
+          "vine",
+          "shield"
+        ],
+        "voice": [
+          "bamboo",
+          "bell"
+        ]
+      },
+      {
+        "name": "讙",
+        "a": "百声啸",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 36.851,
+        "peak": 78.735,
+        "sameFrame": 0.708,
+        "pose": [
+          "rear",
+          "bow"
+        ],
+        "fx": [
+          "echo",
+          "heal"
+        ],
+        "voice": [
+          "flute",
+          "flute"
+        ]
+      },
+      {
+        "name": "毕方",
+        "a": "赤羽烽",
+        "b": "万灵归一",
+        "ms": [
+          1140,
+          1080
+        ],
+        "px": 37.094,
+        "peak": 78.467,
+        "sameFrame": 0.708,
+        "pose": [
+          "rise",
+          "ascend"
+        ],
+        "fx": [
+          "rain",
+          "nova"
+        ],
+        "voice": [
+          "fire",
+          "gong"
+        ]
+      },
+      {
+        "name": "山魈",
+        "a": "萤火",
+        "b": "断念",
+        "ms": [
+          665,
+          720
+        ],
+        "px": 37.249,
+        "peak": 58.25,
+        "sameFrame": 1,
+        "pose": [
+          "wind",
+          "chant"
+        ],
+        "fx": [
+          "fly",
+          "echo"
+        ],
+        "voice": [
+          "fire",
+          "flute"
+        ]
+      },
+      {
+        "name": "当康",
+        "a": "丰年",
+        "b": "回春",
+        "ms": [
+          805,
+          730
+        ],
+        "px": 37.311,
+        "peak": 97.84,
+        "sameFrame": 0.85,
+        "pose": [
+          "stamp",
+          "bow"
+        ],
+        "fx": [
+          "vine",
+          "heal"
+        ],
+        "voice": [
+          "bamboo",
+          "flute"
+        ]
+      },
+      {
+        "name": "烛龙",
+        "a": "开天",
+        "b": "回春",
+        "ms": [
+          1140,
+          730
+        ],
+        "px": 37.57,
+        "peak": 53.966,
+        "sameFrame": 1,
+        "pose": [
+          "ascend",
+          "bow"
+        ],
+        "fx": [
+          "beam",
+          "heal"
+        ],
+        "voice": [
+          "gong",
+          "flute"
+        ]
+      },
+      {
+        "name": "陆吾",
+        "a": "开明镇",
+        "b": "地崩",
+        "ms": [
+          1140,
+          947
+        ],
+        "px": 37.602,
+        "peak": 60.504,
+        "sameFrame": 1,
+        "pose": [
+          "stamp",
+          "leap"
+        ],
+        "fx": [
+          "crack",
+          "crack"
+        ],
+        "voice": [
+          "gong",
+          "drum"
+        ]
+      },
+      {
+        "name": "山魈",
+        "a": "碎岩",
+        "b": "断念",
+        "ms": [
+          550,
+          720
+        ],
+        "px": 38.912,
+        "peak": 85.498,
+        "sameFrame": 0.592,
+        "pose": [
+          "stamp",
+          "chant"
+        ],
+        "fx": [
+          "fall",
+          "echo"
+        ],
+        "voice": [
+          "drum",
+          "flute"
+        ]
+      },
+      {
+        "name": "迷谷",
+        "a": "迷花",
+        "b": "避凶",
+        "ms": [
+          805,
+          535
+        ],
+        "px": 40.117,
+        "peak": 62.159,
+        "sameFrame": 0.592,
+        "pose": [
+          "bow",
+          "brace"
+        ],
+        "fx": [
+          "vine",
+          "shield"
+        ],
+        "voice": [
+          "bamboo",
+          "gong"
+        ]
+      },
+      {
+        "name": "陆吾",
+        "a": "开明镇",
+        "b": "蚀骨",
+        "ms": [
+          1140,
+          817
+        ],
+        "px": 40.346,
+        "peak": 89.213,
+        "sameFrame": 0.692,
+        "pose": [
+          "stamp",
+          "dive"
+        ],
+        "fx": [
+          "crack",
+          "cut"
+        ],
+        "voice": [
+          "gong",
+          "steel"
+        ]
+      },
+      {
+        "name": "纸人",
+        "a": "藤刺",
+        "b": "剪影",
+        "ms": [
+          550,
+          805
+        ],
+        "px": 41.175,
+        "peak": 82.989,
+        "sameFrame": 1,
+        "pose": [
+          "spring",
+          "flick"
+        ],
+        "fx": [
+          "lance",
+          "cut"
+        ],
+        "voice": [
+          "bamboo",
+          "bamboo"
+        ]
+      },
+      {
+        "name": "灯花鬼",
+        "a": "流火",
+        "b": "断念",
+        "ms": [
+          550,
+          720
+        ],
+        "px": 41.327,
+        "peak": 85.011,
+        "sameFrame": 0.8,
+        "pose": [
+          "flick",
+          "chant"
+        ],
+        "fx": [
+          "flame",
+          "echo"
+        ],
+        "voice": [
+          "fire",
+          "flute"
+        ]
+      },
+      {
+        "name": "讙",
+        "a": "百声啸",
+        "b": "断念",
+        "ms": [
+          805,
+          720
+        ],
+        "px": 41.369,
+        "peak": 76.175,
+        "sameFrame": 1,
+        "pose": [
+          "rear",
+          "chant"
+        ],
+        "fx": [
+          "echo",
+          "echo"
+        ],
+        "voice": [
+          "flute",
+          "flute"
+        ]
+      },
+      {
+        "name": "鹿蜀",
+        "a": "白首谣",
+        "b": "护铃",
+        "ms": [
+          805,
+          660
+        ],
+        "px": 41.389,
+        "peak": 68.336,
+        "sameFrame": 1,
+        "pose": [
+          "spring",
+          "reel"
+        ],
+        "fx": [
+          "fly",
+          "shield"
+        ],
+        "voice": [
+          "flute",
+          "bell"
+        ]
+      }
+    ]
+  },
+  "audio": {
+    "standard": {
+      "fast": false,
+      "unique": 91,
+      "pairs": 4095,
+      "rms": [
+        0.091,
+        0.124
+      ],
+      "peak": 0.94,
+      "median": 0.38525,
+      "max": 0.82316,
+      "closest": [
+        {
+          "a": "驰风",
+          "b": "游圃",
+          "voices": [
+            "wind",
+            "wind"
+          ],
+          "ms": [
+            995.042,
+            995.042
+          ],
+          "cosine": 0.82316
+        },
+        {
+          "a": "避凶",
+          "b": "震山雷",
+          "voices": [
+            "gong",
+            "gong"
+          ],
+          "ms": [
+            725.042,
+            1460
+          ],
+          "cosine": 0.77629
+        },
+        {
+          "a": "千锋",
+          "b": "破阵",
+          "voices": [
+            "steel",
+            "steel"
+          ],
+          "ms": [
+            1065,
+            855
+          ],
+          "cosine": 0.76047
+        },
+        {
+          "a": "吞象",
+          "b": "食月",
+          "voices": [
+            "skin",
+            "skin"
+          ],
+          "ms": [
+            1460,
+            1460
+          ],
+          "cosine": 0.73967
+        },
+        {
+          "a": "垒石",
+          "b": "地崩",
+          "voices": [
+            "drum",
+            "drum"
+          ],
+          "ms": [
+            995.042,
+            1065
+          ],
+          "cosine": 0.7318
+        },
+        {
+          "a": "翼雨破",
+          "b": "填海石",
+          "voices": [
+            "steel",
+            "bamboo"
+          ],
+          "ms": [
+            1460,
+            1460
+          ],
+          "cosine": 0.73088
+        },
+        {
+          "a": "赤鳞盾",
+          "b": "卷云诀",
+          "voices": [
+            "gong",
+            "wind"
+          ],
+          "ms": [
+            1460,
+            1460
+          ],
+          "cosine": 0.72709
+        },
+        {
+          "a": "勾魂",
+          "b": "巡夜戟",
+          "voices": [
+            "steel",
+            "steel"
+          ],
+          "ms": [
+            1460,
+            1460
+          ],
+          "cosine": 0.72609
+        },
+        {
+          "a": "蚀骨",
+          "b": "勾魂",
+          "voices": [
+            "steel",
+            "steel"
+          ],
+          "ms": [
+            935,
+            1460
+          ],
+          "cosine": 0.72405
+        },
+        {
+          "a": "破阵",
+          "b": "勾魂",
+          "voices": [
+            "steel",
+            "steel"
+          ],
+          "ms": [
+            855,
+            1460
+          ],
+          "cosine": 0.71668
+        },
+        {
+          "a": "垒石",
+          "b": "裂地",
+          "voices": [
+            "drum",
+            "drum"
+          ],
+          "ms": [
+            995.042,
+            995.042
+          ],
+          "cosine": 0.71645
+        },
+        {
+          "a": "燃芯",
+          "b": "萤火",
+          "voices": [
+            "fire",
+            "fire"
+          ],
+          "ms": [
+            995.042,
+            855
+          ],
+          "cosine": 0.71348
+        }
+      ]
+    },
+    "fast": {
+      "fast": true,
+      "unique": 91,
+      "pairs": 4095,
+      "rms": [
+        0.107,
+        0.124
+      ],
+      "peak": 0.94,
+      "median": 0.43031,
+      "max": 0.84131,
+      "closest": [
+        {
+          "a": "驰风",
+          "b": "游圃",
+          "voices": [
+            "wind",
+            "wind"
+          ],
+          "ms": [
+            404,
+            404
+          ],
+          "cosine": 0.84131
+        },
+        {
+          "a": "蚀骨",
+          "b": "勾魂",
+          "voices": [
+            "steel",
+            "steel"
+          ],
+          "ms": [
+            381,
+            535
+          ],
+          "cosine": 0.82212
+        },
+        {
+          "a": "千锋",
+          "b": "破阵",
+          "voices": [
+            "steel",
+            "steel"
+          ],
+          "ms": [
+            431.042,
+            349
+          ],
+          "cosine": 0.81072
+        },
+        {
+          "a": "吞象",
+          "b": "食月",
+          "voices": [
+            "skin",
+            "skin"
+          ],
+          "ms": [
+            535,
+            535
+          ],
+          "cosine": 0.79387
+        },
+        {
+          "a": "燃芯",
+          "b": "萤火",
+          "voices": [
+            "fire",
+            "fire"
+          ],
+          "ms": [
+            404,
+            349
+          ],
+          "cosine": 0.79326
+        },
+        {
+          "a": "燎原",
+          "b": "赤羽烽",
+          "voices": [
+            "fire",
+            "fire"
+          ],
+          "ms": [
+            431.042,
+            535
+          ],
+          "cosine": 0.78017
+        },
+        {
+          "a": "地崩",
+          "b": "雷鼓",
+          "voices": [
+            "drum",
+            "drum"
+          ],
+          "ms": [
+            431.042,
+            404
+          ],
+          "cosine": 0.77679
+        },
+        {
+          "a": "避凶",
+          "b": "震山雷",
+          "voices": [
+            "gong",
+            "gong"
+          ],
+          "ms": [
+            299,
+            535
+          ],
+          "cosine": 0.77577
+        },
+        {
+          "a": "燎原",
+          "b": "千帆幻",
+          "voices": [
+            "fire",
+            "wind"
+          ],
+          "ms": [
+            431.042,
+            535
+          ],
+          "cosine": 0.7659
+        },
+        {
+          "a": "磬音",
+          "b": "万灵图",
+          "voices": [
+            "bell",
+            "bell"
+          ],
+          "ms": [
+            404,
+            404
+          ],
+          "cosine": 0.76483
+        },
+        {
+          "a": "流沙",
+          "b": "雷鼓",
+          "voices": [
+            "drum",
+            "drum"
+          ],
+          "ms": [
+            349,
+            404
+          ],
+          "cosine": 0.76352
+        },
+        {
+          "a": "垒石",
+          "b": "地崩",
+          "voices": [
+            "drum",
+            "drum"
+          ],
+          "ms": [
+            404,
+            431.042
+          ],
+          "cosine": 0.76236
+        }
+      ]
+    }
+  }
+}

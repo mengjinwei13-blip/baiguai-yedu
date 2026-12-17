@@ -1,0 +1,27 @@
+{
+  "name": "baiguai-yedu",
+  "version": "0.1.0",
+  "description": "百怪夜渡 · 归灯卷 | 中国志怪题材的单人离线回合制 RPG",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mengjinwei13-blip/baiguai-yedu.git"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node qa/check.mjs",
+    "test": "npm run check",
+    "release": "node build.mjs --release",
+    "balance": "node qa/balance.mjs && node qa/campaign.mjs",
+    "tour": "node qa/mouse-tour.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11",
+    "playwright-core": "1.56.1"
+  }
+}
